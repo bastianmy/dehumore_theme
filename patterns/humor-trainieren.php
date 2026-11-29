@@ -94,7 +94,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			</div>
 			<aside class="tr-aside dh-rise">
 				<b>Reframing heißt nicht schönreden.</b>
-				<p>Reframing bedeutet, weitere Perspektiven zu entdecken. Es ersetzt weder die Anerkennung eines Problems noch eine notwendige Lösung.</p>
+				<p><a class="dh-begriff" href="/glossar/#reframing" data-begriff="reframing">Reframing</a> bedeutet, weitere Perspektiven zu entdecken. Es ersetzt weder die Anerkennung eines Problems noch eine notwendige Lösung.</p>
 			</aside>
 		</div>
 	</section>
@@ -135,8 +135,8 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<div class="tr-diff">
 				<p class="dh-kicker dh-rise">Welche Methode was zeigt</p>
 				<div class="dh-rise"><b>Humorvolle Neubewertung im Labor</b><p><span class="tr-tag bef">Befund</span>Teilnehmende sollten belastende Bilder humorvoll umdeuten. Danach berichteten sie kurzfristig weniger negative Gefühle als ohne diese Umdeutung, vor allem bei wohlwollendem statt spöttischem Humor. <span class="ref">(<a href="#q6">Samson &amp; Gross, 2012</a>; <a href="#q7">Kugler &amp; Kuhbandner, 2015</a>)</span> Untersucht wurden kurze Laborsituationen, nicht Stress im Alltag.</p></div>
-				<div class="dh-rise"><b>Interventionen, die Lachen auslösen</b><p><span class="tr-tag bef">Befund</span>Etwa Lachyoga, Lachübungen oder Comedy-Filme. Eine Meta-Analyse findet Hinweise auf positive Effekte auf das psychische Befinden. <span class="ref">(<a href="#q1">van der Wal &amp; Kok, 2019</a>)</span> Eine weitere fand nach Interventionen mit spontanem Lachen eine stärkere Abnahme des Stresshormons Cortisol als in Kontrollgruppen. <span class="ref">(<a href="#q2">Kramer &amp; Leitão, 2023</a>)</span> Die Studien unterscheiden sich stark in Methode und Qualität.</p></div>
-				<div class="dh-rise"><b>Humor als tägliche Praxis</b><p><span class="tr-tag off">Offen</span>Humorvolle Seiten wahrnehmen und Situationen neu rahmen, wie mit den Impulsen oben. Programme, die solche Gewohnheiten üben, werden untersucht. <span class="ref">(<a href="#q3">Ruch et al., 2018</a>)</span> Ihre Wirkung auf Stress und Resilienz ist noch wenig erforscht.</p></div>
+				<div class="dh-rise"><b>Interventionen, die Lachen auslösen</b><p><span class="tr-tag bef">Befund</span>Etwa Lachyoga, Lachübungen oder Comedy-Filme. Eine <a class="dh-begriff" href="/glossar/#metaanalyse" data-begriff="metaanalyse">Meta-Analyse</a> findet Hinweise auf positive Effekte auf das psychische Befinden. <span class="ref">(<a href="#q1">van der Wal &amp; Kok, 2019</a>)</span> Eine weitere fand nach Interventionen mit spontanem Lachen eine stärkere Abnahme des Stresshormons Cortisol als in Kontrollgruppen. <span class="ref">(<a href="#q2">Kramer &amp; Leitão, 2023</a>)</span> Die Studien unterscheiden sich stark in Methode und Qualität.</p></div>
+				<div class="dh-rise"><b>Humor als tägliche Praxis</b><p><span class="tr-tag off">Offen</span>Humorvolle Seiten wahrnehmen und Situationen neu rahmen, wie mit den Impulsen oben. Programme, die solche Gewohnheiten üben, werden untersucht. <span class="ref">(<a href="#q3">Ruch et al., 2018</a>)</span> Ihre Wirkung auf Stress und <a class="dh-begriff" href="/glossar/#resilienz" data-begriff="resilienz">Resilienz</a> ist noch wenig erforscht.</p></div>
 				<div class="no-card dh-rise"><b>Konkrete Wirkversprechen</b><p><span class="tr-tag no">Nicht belegt</span>Dass ein bestimmtes Humortraining Stress reduziert, Resilienz erhöht oder vor Burnout schützt, versprechen wir nicht.</p></div>
 			</div>
 		</div>
@@ -148,7 +148,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 				<p class="dh-kicker">Humor, Persönlichkeit und eigener Stil</p>
 				<h2 id="h-stil">Du musst nicht wie jemand anderes witzig sein.</h2>
 				<p>Menschen unterscheiden sich darin, welche Art von Humor sie mögen, wie sie Humor einsetzen und in welchen Situationen sie sich damit wohlfühlen. Ein Training soll deshalb nicht alle auf denselben Stil festlegen.</p>
-				<p>Humor-Stile und Persönlichkeitsmodelle können als Reflexions- und Gesprächswerkzeuge dienen. <span class="ref">(<a href="#q5">Martin et al., 2003</a>)</span> Sie helfen, Vorlieben und Unterschiede zu besprechen. Sie sind keine Diagnose und sagen nicht zuverlässig voraus, wie eine bestimmte Person in jeder Situation reagieren wird.</p>
+				<p><a class="dh-begriff" href="/glossar/#humorstile" data-begriff="humorstile">Humor-Stile</a> und Persönlichkeitsmodelle können als Reflexions- und Gesprächswerkzeuge dienen. <span class="ref">(<a href="#q5">Martin et al., 2003</a>)</span> Sie helfen, Vorlieben und Unterschiede zu besprechen. Sie sind keine Diagnose und sagen nicht zuverlässig voraus, wie eine bestimmte Person in jeder Situation reagieren wird.</p>
 				<a class="dh-link" href="/humor-und-persoenlichkeit/">Die vier Humorstile im Alltag</a>
 			</div>
 			<div class="tr-card peach dh-rise">
@@ -199,7 +199,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<details><summary>Muss ich schon witzig sein, um Humor zu trainieren?</summary><div>Nein. Du musst nicht spontan Pointen erzählen können. Ein Einstieg kann sein, alltägliche Situationen genauer wahrzunehmen, andere Perspektiven zu entwickeln und deinen eigenen Humor besser kennenzulernen.</div></details>
 			<details><summary>Bedeutet Humortraining, immer einen passenden Witz parat zu haben?</summary><div>Nein. Es geht nicht darum, in jeder Situation lustig zu sein. Regelmäßiges Üben kann dein Repertoire an Beobachtungen und Perspektiven erweitern. Ob und wann du etwas davon teilst, entscheidest du im jeweiligen Kontext.</div></details>
 			<details><summary>Kann man Humor wirklich trainieren?</summary><div>Trainieren lassen sich unter anderem Wahrnehmung, Perspektivwechsel, das Entwickeln alternativer Lesarten und die Reflexion der eigenen Wirkung. Das bedeutet nicht, dass sich Humor jederzeit planen oder garantieren lässt.</div></details>
-			<details><summary>Hilft Humor gegen Stress?</summary><div>Humor kann für manche Menschen eine Möglichkeit sein, Abstand zu gewinnen oder eine Situation anders zu betrachten. Studien zu Interventionen, die Lachen auslösen, und Laborstudien zur humorvollen Neubewertung liefern Hinweise auf kurzfristige Entlastung. <span class="ref">(<a href="#q1">van der Wal &amp; Kok, 2019</a>; <a href="#q2">Kramer &amp; Leitão, 2023</a>; <a href="#q6">Samson &amp; Gross, 2012</a>)</span> Daraus folgt aber nicht, dass jedes Humortraining Stress reduziert oder Humor eine notwendige Unterstützung ersetzt.</div></details>
+			<details><summary>Hilft Humor gegen Stress?</summary><div>Humor kann für manche Menschen eine Möglichkeit sein, Abstand zu gewinnen oder eine Situation anders zu betrachten. Studien zu Interventionen, die Lachen auslösen, und Laborstudien zur humorvollen <a class="dh-begriff" href="/glossar/#neubewertung" data-begriff="neubewertung">Neubewertung</a> liefern Hinweise auf kurzfristige Entlastung. <span class="ref">(<a href="#q1">van der Wal &amp; Kok, 2019</a>; <a href="#q2">Kramer &amp; Leitão, 2023</a>; <a href="#q6">Samson &amp; Gross, 2012</a>)</span> Daraus folgt aber nicht, dass jedes Humortraining Stress reduziert oder Humor eine notwendige Unterstützung ersetzt.</div></details>
 			<details><summary>Macht Humor resilient?</summary><div>Humor wird als eine mögliche Ressource im Umgang mit Belastungen untersucht. Resilienz ist jedoch komplex und hängt von vielen Faktoren ab. Die Seite verspricht deshalb nicht, dass Humortraining Resilienz automatisch steigert.</div></details>
 			<details><summary>Geht es darum, Probleme positiv zu sehen?</summary><div>Nein. Perspektivwechsel bedeutet nicht, Probleme kleinzureden oder schwierige Gefühle zu übergehen. Er kann eine zusätzliche Sichtweise eröffnen, wenn sie zur Situation passt.</div></details>
 			<details><summary>Ist Humortraining auch für Teams geeignet?</summary><div>Ja. Teams können gemeinsam reflektieren, welche Rolle Humor in ihrer Kommunikation spielt, wie unterschiedliche Reaktionen entstehen und welche Möglichkeiten im jeweiligen Arbeitskontext passen.</div></details>
@@ -233,8 +233,8 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<a class="dh-post" href="/2026/08/26/prokrastination-ueberwinden-wie-humor-motivation-veraendern-kann/">
 				<?php echo dehumore_beitragsbild( "/2026/08/26/prokrastination-ueberwinden-wie-humor-motivation-veraendern-kann/", "var(--indigo)", "#c9c9f4" ); ?>
 				<span class="meta"><i style="background: var(--indigo)"></i>Motivation</span>
-				<h3>Prokrastination überwinden: Wie Humor Motivation verändern kann</h3>
-				<p>Was Dopamin, Reframing und Humor damit zu tun haben, überhaupt erst ins Tun zu kommen.</p>
+				<h3>Aufschieben überwinden: Wie Humor Motivation verändern kann</h3>
+				<p>Was Dopamin, ein anderer Blick auf die Aufgabe und Humor damit zu tun haben, überhaupt erst ins Tun zu kommen.</p>
 				<span class="use">Für dich, wenn eine Aufgabe schon zu lange liegt.</span>
 			</a>
 			<a class="dh-post" href="/2025/12/19/wenn-20-ernst-reichen-pareto-verbissenheit-und-die-kunst-nicht-hoeher-zu-springen-als-noetig/">

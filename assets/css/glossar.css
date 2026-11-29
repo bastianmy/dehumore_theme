@@ -1,0 +1,37 @@
+/* ================= Glossar ================= */
+:root body .gl-hero { padding-block: clamp(40px, 6vw, 88px) clamp(24px, 3vw, 40px); }
+:root body .gl-hero h1 { font-size: clamp(40px, 5.4vw, 72px); line-height: 1.03; letter-spacing: -0.035em; }
+:root body .gl-hero h1 .hl { background: linear-gradient(transparent 62%, var(--lime) 62%, var(--lime) 94%, transparent 94%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+:root body .gl-hero .dh-lead { max-width: 56ch; }
+:root body .gl-inhalt { padding-bottom: var(--section); display: flex; flex-direction: column; gap: 28px; }
+:root body .gl-werkzeuge { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; padding-block: 0 18px; border-bottom: 1.5px solid var(--ink); }
+:root body .gl-az { display: flex; flex-wrap: wrap; gap: 4px; }
+:root body .gl-az a, :root body .gl-az span { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 7px; font-family: var(--display); font-weight: 700; font-size: 14px; text-decoration: none; color: var(--ink); }
+:root body .gl-az a { background: var(--white); border: 1.5px solid var(--ink); transition: background .15s; }
+:root body .gl-az a:hover, :root body .gl-az a:focus-visible { background: var(--lime); }
+:root body .gl-az span { color: #8fa1a7; }
+:root body .gl-suche { display: flex; align-items: center; gap: 10px; }
+:root body .gl-suche label { font-size: 15px; color: var(--muted); }
+:root body .gl-suche input { font: inherit; font-size: 16px; padding: 9px 14px; border: 1.5px solid var(--ink); border-radius: 8px; background: var(--white); color: var(--ink); width: min(260px, 58vw); }
+:root body .gl-suche input:focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; }
+:root body .gl-liste { display: flex; flex-direction: column; max-width: 820px; }
+:root body .gl-buchstabe { font-family: var(--display); font-weight: 800; font-size: 30px; line-height: 1; color: var(--ink); padding: 32px 0 10px; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--head-h) + 24px); }
+:root body .gl-buchstabe::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--peach); margin-right: 12px; vertical-align: 3px; }
+:root body .gl-eintrag { padding: 20px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; min-width: 0; scroll-margin-top: calc(var(--head-h) + 24px); border-radius: 4px; transition: background .4s; }
+:root body .gl-eintrag h3 { font-size: 20px; line-height: 1.25; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+:root body .gl-eintrag h3:focus { outline: none; }
+:root body .gl-eintrag p { font-size: 17px; line-height: 1.6; }
+:root body .gl-eintrag .gl-mehr { font-size: 16px; line-height: 1.6; color: var(--muted); }
+:root body .gl-eintrag .gl-quelle { font-size: 14px; color: var(--muted); }
+:root body .gl-eintrag:target, :root body .gl-eintrag.is-ziel { background: linear-gradient(90deg, rgba(226, 253, 199, .9), rgba(226, 253, 199, 0)); box-shadow: -12px 0 0 rgba(226, 253, 199, .9); }
+:root body .gl-st { font-family: var(--display); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; border-radius: 5px; background: var(--lime); color: var(--ink); }
+:root body .gl-st--theorie, :root body .gl-st--modell { background: #e3e3f8; }
+:root body .gl-st--methode { background: #ffe1cc; }
+:root body .gl-st--fachgebiet { background: #e2edef; }
+:root body .gl-nichts { font-size: 17px; color: var(--muted); }
+:root body .gl-legende { font-size: 15px; color: var(--muted); max-width: 70ch; }
+:root body .gl-eintrag p, :root body .gl-eintrag .gl-mehr { max-width: 68ch; }
+@media (max-width: 720px) {
+	:root body .gl-az a, :root body .gl-az span { width: 30px; height: 30px; }
+}
+:root body .gl-eintrag[hidden], :root body .gl-buchstabe[hidden] { display: none; }

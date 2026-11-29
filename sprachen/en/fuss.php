@@ -13,7 +13,7 @@
 			</div>
 			<div>
 				<h3>Explore</h3>
-				<ul><li><a href="<?php dehumore_href( '/blog/' ); ?>">Humour Insights</a></li><li><a href="<?php dehumore_href( '/humor-risk-check/' ); ?>">Humour Risk Check</a></li><li><a href="<?php dehumore_href( '/humor-kann-man-trainieren/' ); ?>">Training Humour</a></li><li><a href="<?php dehumore_href( '/humor-und-persoenlichkeit/' ); ?>">Humour and Personality</a></li></ul>
+				<ul><li><a href="<?php dehumore_href( '/blog/' ); ?>">Humour Insights</a></li><li><a href="<?php dehumore_href( '/glossar/' ); ?>">Glossary</a></li><li><a href="<?php dehumore_href( '/humor-risk-check/' ); ?>">Humour Risk Check</a></li><li><a href="<?php dehumore_href( '/humor-kann-man-trainieren/' ); ?>">Training Humour</a></li><li><a href="<?php dehumore_href( '/humor-und-persoenlichkeit/' ); ?>">Humour and Personality</a></li></ul>
 			</div>
 			<div>
 				<h3>De:Humore</h3>

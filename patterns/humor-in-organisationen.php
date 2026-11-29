@@ -79,7 +79,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 			<div class="dh-stack">
 				<p class="dh-kicker">Forschungsstand</p>
 				<h2 id="h-forschung">Was die Forschung zeigt – und was nicht.</h2>
-				<p>Meta-Analysen finden Zusammenhänge zwischen positivem Humor und Merkmalen wie Arbeitszufriedenheit, Commitment oder Teamleistung. Das sind Korrelationen. Sie zeigen nicht, dass ein Training diese Werte automatisch erzeugt.</p>
+				<p><a class="dh-begriff" href="/glossar/#metaanalyse" data-begriff="metaanalyse">Meta-Analysen</a> finden Zusammenhänge zwischen positivem Humor und Merkmalen wie Arbeitszufriedenheit, Commitment oder Teamleistung. Das sind Korrelationen. Sie zeigen nicht, dass ein Training diese Werte automatisch erzeugt.</p>
 				<ul class="dh-effects">
 					<li>Humor kann verbinden.</li>
 					<li>Humor kann Status markieren.</li>
@@ -95,7 +95,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 					<div class="dh-stat"><b>–36%</b><span>Stress und Burnout-Tendenzen</span><small>niedriger bei mehr positivem Humor</small></div>
 					<div class="dh-stat"><b>+21%</b><span>Teamleistung</span><small>höher bei mehr positivem Humor</small></div>
 				</div>
-				<p class="dh-stats-explain"><b>So sind die Werte zu lesen:</b> Untersucht wurde, wie positiver Humor am Arbeitsplatz mit diesen Merkmalen zusammenhängt. Die Prozentzahlen entsprechen transformierten Effektstärken. Sie beschreiben Zusammenhänge, keine Ursache und keine garantierten Effekte eines Trainings.</p>
+				<p class="dh-stats-explain"><b>So sind die Werte zu lesen:</b> Untersucht wurde, wie positiver Humor am Arbeitsplatz mit diesen Merkmalen zusammenhängt. Die Prozentzahlen entsprechen transformierten <a class="dh-begriff" href="/glossar/#effektstaerke" data-begriff="effektstaerke">Effektstärken</a>. Sie beschreiben Zusammenhänge, keine Ursache und keine garantierten Effekte eines Trainings.</p>
 				<p class="dh-stats-src">Werte basieren auf Meta-Analysen und Reviews der Organisationspsychologie (u. a. Mesmer-Magnus et al., 2012; Martin, 2007; Cann &amp; Kuiper, 2014).</p>
 				<p class="og-caveat">Welche Wirkung Humor in Ihrer Organisation hat, hängt von Personen, Beziehungen, Ziel, Situation und Kultur ab. Genau dort setzen die Formate an.</p>
 			</div>
@@ -134,7 +134,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 				<p class="dh-small dh-muted dh-rise">Welche Ziele im Mittelpunkt stehen, hängt vom Format und von Ihrem Anliegen ab.</p>
 			</div>
 			<ol class="og-learn-list">
-				<li class="dh-rise">Verschiedene Humor-Stile und ihre möglichen Funktionen reflektieren.</li>
+				<li class="dh-rise">Verschiedene <a class="dh-begriff" href="/glossar/#humorstile" data-begriff="humorstile">Humor-Stile</a> und ihre möglichen Funktionen reflektieren.</li>
 				<li class="dh-rise">Eigene Vorlieben und Reaktionen auf Humor erkunden.</li>
 				<li class="dh-rise">Ziel, Publikum, Beziehung, Machtverhältnisse und Situation mitdenken.</li>
 				<li class="dh-rise">Humorvolle und nicht humorvolle Reaktionen auf berufliche Situationen vergleichen.</li>

@@ -11,7 +11,7 @@
 			<div class="dh-stack" style="gap:24px">
 				<p class="dh-kicker">Humour and personality</p>
 				<h1 id="h-hp">What we find funny, and how we <span class="hl">use</span> humour</h1>
-				<p class="dh-lead">Some people love puns, others dry sarcasm or absurd humour. We also differ in how we use humour ourselves. Humour research looks at how humour preferences and humour styles relate to personality, and why that still does not add up to a simple humour-type test.</p>
+				<p class="dh-lead">Some people love puns, others dry sarcasm or absurd humour. We also differ in how we use humour ourselves. Humour research looks at how humour preferences and <a class="dh-begriff" href="/glossar/#humorstile" data-begriff="humorstile">humour styles</a> relate to personality, and why that still does not add up to a simple humour-type test.</p>
 				<div class="dh-actions">
 					<a class="dh-btn" href="#reflexion">Reflect on my humour</a>
 					<a class="dh-link" href="#organisationen">Humour at work</a>
@@ -89,7 +89,7 @@
 				<article class="hp-style cost"><span class="en">Self-defeating</span><h3>Self-defeating humour</h3><p>Making yourself the butt of the humour to entertain others or secure social belonging. Depending on how often and in what context, this can be experienced in different ways.</p></article>
 			</div>
 		</div>
-		<p class="hp-note2 dh-rise"><b>Self-irony is not automatically self-defeating.</b> Joking about the tea you forgot can be playful self-irony. The self-defeating humour style is about a recurring way of making yourself the target at your own expense, for example to gain recognition or belonging. <span class="ref">(<a href="#q1">Martin et al., 2003</a>)</span></p>
+		<p class="hp-note2 dh-rise"><b>Self-irony is not automatically self-defeating.</b> Joking about the tea you forgot can be playful self-irony. The <a class="dh-begriff" href="/glossar/#selbstabwertender-humor" data-begriff="selbstabwertender-humor">self-defeating humour</a> style is about a recurring way of making yourself the target at your own expense, for example to gain recognition or belonging. <span class="ref">(<a href="#q1">Martin et al., 2003</a>)</span></p>
 		<p class="hp-note dh-rise">People do not use just one style. The dimensions are there to help reflect on typical patterns, not to label people once and for all.</p>
 	</section>
 
@@ -117,8 +117,8 @@
 				<p class="dh-kicker dh-rise">What does personality have to do with it?</p>
 				<h2 class="dh-h2 dh-rise" id="h-pers">Associations are interesting, but they are no personality formula</h2>
 				<div class="hp-prose dh-rise">
-					<p>Studies examine how humour preferences and humour styles relate to personality traits such as the Big Five. <span class="ref">(<a href="#q2">Ruch et al., 2018</a>; <a href="#q4">Plessen et al., 2020</a>)</span> They find statistical relationships, but no simple key that reliably infers an individual’s humour from a personality trait.</p>
-					<p>One example: in a Czech study with 509 participants, greater open-mindedness was associated with a relative preference for nonsense over humour with resolvable incongruity. <span class="ref">(<a href="#q6">Current Psychology, 2023</a>)</span> That describes a tendency in this sample.</p>
+					<p>Studies examine how humour preferences and humour styles relate to personality traits such as the <a class="dh-begriff" href="/glossar/#big-five" data-begriff="big-five">Big Five</a>. <span class="ref">(<a href="#q2">Ruch et al., 2018</a>; <a href="#q4">Plessen et al., 2020</a>)</span> They find statistical relationships, but no simple key that reliably infers an individual’s humour from a personality trait.</p>
+					<p>One example: in a Czech study with 509 participants, greater open-mindedness was associated with a relative preference for nonsense over humour with resolvable <a class="dh-begriff" href="/glossar/#inkongruenz" data-begriff="inkongruenz">incongruity</a>. <span class="ref">(<a href="#q6">Current Psychology, 2023</a>)</span> That describes a tendency in this sample.</p>
 					<p>The findings depend on, among other things, which kind of humour is measured, which scale is used and which people are studied. That is why a cautious statement makes more sense than a rigid scheme: personality can be related to humour preferences and humour use, but it does not fully determine them.</p>
 				</div>
 			</div>
@@ -129,7 +129,7 @@
 					<li>Conscientiousness<span>organised, reliable</span></li>
 					<li>Extraversion<span>sociable, energetic</span></li>
 					<li>Agreeableness<span>cooperative, compassionate</span></li>
-					<li>Neuroticism<span>emotionally sensitive</span></li>
+					<li><a class="dh-begriff" href="/glossar/#neurotizismus" data-begriff="neurotizismus">Neuroticism</a><span>emotionally sensitive</span></li>
 				</ul>
 				<p class="hp-formula"><s>Trait X = humour type Y</s><br>Tendencies at group level, not predictions for individuals.</p>
 			</div>
@@ -279,7 +279,7 @@
 			<div class="dh-stack" style="gap:14px">
 				<p class="dh-kicker dh-rise">About Dr Bastian Mayerhofer</p>
 				<h2 class="dh-h2 dh-rise" id="h-autor" style="font-size:clamp(28px,3vw,38px)">Looking at humour research with nuance and in practice</h2>
-				<p class="dh-rise">Dr Bastian Mayerhofer holds a doctorate in psychology and is a humour researcher and trainer. With De:Humore, he connects research on humour and cognition with questions that arise in everyday life and in organisations: what do people find funny? How do they use humour? And what changes when different humour preferences meet?</p>
+				<p class="dh-rise">Dr Bastian Mayerhofer holds a doctorate in psychology and is a humour researcher and trainer. With De:Humore, he connects research on humour and <a class="dh-begriff" href="/glossar/#kognition" data-begriff="kognition">cognition</a> with questions that arise in everyday life and in organisations: what do people find funny? How do they use humour? And what changes when different humour preferences meet?</p>
 				<a class="dh-link dh-rise" href="https://bastianmayerhofer.com/ueber-mich/" hreflang="de">More about Dr Bastian Mayerhofer (in German)</a>
 			</div>
 		</div>

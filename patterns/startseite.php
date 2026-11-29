@@ -79,7 +79,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'startseite'
 				<p class="dh-lead">Ein guter Witz nutzt genau das aus. Hier noch einmal langsam, Schritt für Schritt.</p>
 				<div class="dh-gp">
 					<h3>Wie eine gute Pointe funktioniert</h3>
-					<p>Ein Garden-Path-Witz führt dich wortwörtlich auf einen Gartenweg. Dein Kopf wählt die wahrscheinlichste Deutung und malt sofort ein Bild dazu, mit Ort, Stimmung und Gefühl. Die Pointe zeigt: Der Weg führt woanders hin. Gut ist sie, wenn sie überrascht und trotzdem passt. Alles, was du gelesen hast, ergibt plötzlich einen zweiten Sinn.</p>
+					<p>Ein <a class="dh-begriff" href="/glossar/#garden-path" data-begriff="garden-path">Garden-Path-Witz</a> führt dich wortwörtlich auf einen Gartenweg. Dein Kopf wählt die wahrscheinlichste Deutung und malt sofort ein Bild dazu, mit Ort, Stimmung und Gefühl. Die Pointe zeigt: Der Weg führt woanders hin. Gut ist sie, wenn sie überrascht und trotzdem passt. Alles, was du gelesen hast, ergibt plötzlich einen zweiten Sinn.</p>
 					<h3>Was das über dein Denken verrät</h3>
 					<p>Dein Kopf sagt ständig voraus, was als Nächstes kommt, und korrigiert sich blitzschnell, wenn es nicht passt. Meist merkst du davon nichts. Ein Witz macht diesen Moment spürbar. Deshalb ist Humor ein Fenster in die Art, wie wir denken. Genau dazu hat Dr. Bastian Mayerhofer geforscht.</p>
 				</div>
@@ -161,7 +161,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'startseite'
 					<div class="dh-stat"><b>–36%</b><span>Stress und Burnout-Tendenzen</span><small>niedriger bei mehr positivem Humor</small></div>
 					<div class="dh-stat"><b>+21%</b><span>Teamleistung</span><small>höher bei mehr positivem Humor</small></div>
 				</div>
-				<p class="dh-stats-explain"><b>So sind die Werte zu lesen:</b> Untersucht wurde, wie positiver Humor am Arbeitsplatz mit diesen Merkmalen zusammenhängt. Die Prozentzahlen entsprechen transformierten Effektstärken. Sie beschreiben Zusammenhänge, keine Ursache und keine garantierten Effekte eines Trainings.</p>
+				<p class="dh-stats-explain"><b>So sind die Werte zu lesen:</b> Untersucht wurde, wie positiver Humor am Arbeitsplatz mit diesen Merkmalen zusammenhängt. Die Prozentzahlen entsprechen transformierten <a class="dh-begriff" href="/glossar/#effektstaerke" data-begriff="effektstaerke">Effektstärken</a>. Sie beschreiben Zusammenhänge, keine Ursache und keine garantierten Effekte eines Trainings.</p>
 				<p class="dh-stats-src">Werte basieren auf Meta-Analysen und Reviews der Organisationspsychologie (u. a. Mesmer-Magnus et al., 2012; Martin, 2007; Cann &amp; Kuiper, 2014).</p>
 				<ul class="dh-effects">
 					<li>Humor kann verbinden.</li>

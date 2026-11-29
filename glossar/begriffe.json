@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "hinweis": "Startbestand des Glossars. Wird einmalig in WordPress angelegt (Inhaltstyp dh_begriff); danach wird in WordPress gepflegt.",
+ "begriffe": [
+  {
+   "schluessel": "inkongruenz",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Inkongruenz",
+    "slug": "inkongruenz",
+    "kurz": "Etwas passt nicht zu dem, was man erwartet hat. In der Humorforschung der Moment, in dem Erwartung und Wirklichkeit auseinanderfallen."
+   },
+   "en": {
+    "titel": "Incongruity",
+    "slug": "incongruity",
+    "kurz": "Something does not fit what one expected. In humour research, the moment when expectation and reality part ways."
+   }
+  },
+  {
+   "schluessel": "predictive-processing",
+   "status": "theorie",
+   "quelle": "",
+   "de": {
+    "titel": "Predictive Processing",
+    "slug": "predictive-processing",
+    "kurz": "Theorie, nach der das Gehirn ständig vorhersagt, was als Nächstes passiert, und diese Vorhersagen mit dem abgleicht, was tatsächlich ankommt."
+   },
+   "en": {
+    "titel": "Predictive processing",
+    "slug": "predictive-processing",
+    "kurz": "A theory that the brain constantly predicts what will happen next and compares these predictions with what actually arrives."
+   }
+  },
+  {
+   "schluessel": "vorhersagefehler",
+   "status": "theorie",
+   "quelle": "",
+   "de": {
+    "titel": "Vorhersagefehler (Prediction Error)",
+    "slug": "vorhersagefehler",
+    "kurz": "Der Unterschied zwischen dem, was erwartet wurde, und dem, was tatsächlich passiert. Je größer er ist, desto eher wird die Erwartung angepasst."
+   },
+   "en": {
+    "titel": "Prediction error",
+    "slug": "prediction-error",
+    "kurz": "The difference between what was expected and what actually happens. The larger it is, the more likely the expectation is updated."
+   }
+  },
+  {
+   "schluessel": "belief-revision",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Belief Revision",
+    "slug": "belief-revision",
+    "kurz": "Das Anpassen einer Annahme, wenn neue Informationen nicht mehr dazu passen. Beim Witz: Die erste Deutung muss über Bord."
+   },
+   "en": {
+    "titel": "Belief revision",
+    "slug": "belief-revision",
+    "kurz": "Updating an assumption when new information no longer fits it. In a joke, the first interpretation has to go."
+   }
+  },
+  {
+   "schluessel": "garden-path",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Garden-Path-Witz",
+    "slug": "garden-path",
+    "kurz": "Ein Witz, der erst auf eine naheliegende Deutung führt (auf den Holzweg) und am Ende zeigt, dass etwas anderes gemeint war."
+   },
+   "en": {
+    "titel": "Garden-path joke",
+    "slug": "garden-path-joke",
+    "kurz": "A joke that first leads towards an obvious interpretation (up the garden path) and in the end reveals that something else was meant."
+   }
+  },
+  {
+   "schluessel": "benign-violation",
+   "status": "theorie",
+   "quelle": "McGraw & Warren, 2010",
+   "de": {
+    "titel": "Benign-Violation-Theorie",
+    "slug": "benign-violation",
+    "kurz": "Theorie, nach der etwas komisch wirkt, wenn es eine Erwartung oder Norm verletzt und zugleich als harmlos erlebt wird."
+   },
+   "en": {
+    "titel": "Benign violation theory",
+    "slug": "benign-violation-theory",
+    "kurz": "A theory that something seems funny when it violates an expectation or norm and is at the same time experienced as harmless."
+   }
+  },
+  {
+   "schluessel": "metaanalyse",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Metaanalyse",
+    "slug": "metaanalyse",
+    "kurz": "Eine Studie, die viele Einzelstudien zur selben Frage zusammenfasst und gemeinsam auswertet."
+   },
+   "en": {
+    "titel": "Meta-analysis",
+    "slug": "meta-analysis",
+    "kurz": "A study that pools many individual studies on the same question and analyses them together."
+   }
+  },
+  {
+   "schluessel": "effektstaerke",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Effektstärke",
+    "slug": "effektstaerke",
+    "kurz": "Eine Zahl dafür, wie groß ein Zusammenhang oder Unterschied ist, nicht nur ob es ihn gibt."
+   },
+   "en": {
+    "titel": "Effect size",
+    "slug": "effect-size",
+    "kurz": "A number for how large a relationship or difference is, not just whether it exists."
+   }
+  },
+  {
+   "schluessel": "korrelation",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Korrelation",
+    "slug": "korrelation",
+    "kurz": "Zwei Dinge treten gemeinsam auf oder verändern sich gemeinsam. Daraus folgt nicht, dass das eine das andere verursacht."
+   },
+   "en": {
+    "titel": "Correlation",
+    "slug": "correlation",
+    "kurz": "Two things occur together or change together. That does not mean one causes the other."
+   }
+  },
+  {
+   "schluessel": "humorstile",
+   "status": "modell",
+   "quelle": "Martin et al., 2003",
+   "de": {
+    "titel": "Humorstile",
+    "slug": "humorstile",
+    "kurz": "Typische Arten, Humor einzusetzen. Ein verbreitetes Modell unterscheidet vier: verbindend, selbststärkend, aggressiv und selbstabwertend."
+   },
+   "en": {
+    "titel": "Humour styles",
+    "slug": "humour-styles",
+    "kurz": "Typical ways of using humour. A widely used model distinguishes four: affiliative, self-enhancing, aggressive and self-defeating."
+   }
+  },
+  {
+   "schluessel": "selbstabwertender-humor",
+   "status": "modell",
+   "quelle": "Martin et al., 2003",
+   "de": {
+    "titel": "Selbstabwertender Humor",
+    "slug": "selbstabwertender-humor",
+    "kurz": "Humor, der sich wiederkehrend auf eigene Kosten macht, oft um dazuzugehören. Nicht dasselbe wie gelegentliche Selbstironie."
+   },
+   "en": {
+    "titel": "Self-defeating humour",
+    "slug": "self-defeating-humour",
+    "kurz": "Humour that repeatedly comes at one’s own expense, often in order to fit in. Not the same as occasional self-irony."
+   }
+  },
+  {
+   "schluessel": "selbstironie",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Selbstironie",
+    "slug": "selbstironie",
+    "kurz": "Über eigene Schwächen schmunzeln können, ohne sich dabei kleinzumachen."
+   },
+   "en": {
+    "titel": "Self-irony",
+    "slug": "self-irony",
+    "kurz": "Being able to smile at one’s own weaknesses without putting oneself down."
+   }
+  },
+  {
+   "schluessel": "big-five",
+   "status": "modell",
+   "quelle": "",
+   "de": {
+    "titel": "Big Five",
+    "slug": "big-five",
+    "kurz": "Das in der Forschung meistgenutzte Persönlichkeitsmodell mit fünf Eigenschaften: Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Neurotizismus."
+   },
+   "en": {
+    "titel": "Big Five",
+    "slug": "big-five",
+    "kurz": "The most widely used personality model in research, with five traits: openness, conscientiousness, extraversion, agreeableness and neuroticism."
+   }
+  },
+  {
+   "schluessel": "neurotizismus",
+   "status": "modell",
+   "quelle": "",
+   "de": {
+    "titel": "Neurotizismus",
+    "slug": "neurotizismus",
+    "kurz": "Eine der Big Five: die Neigung, häufiger und stärker Gefühle wie Sorge, Anspannung oder Ärger zu erleben. Keine Diagnose."
+   },
+   "en": {
+    "titel": "Neuroticism",
+    "slug": "neuroticism",
+    "kurz": "One of the Big Five: the tendency to experience feelings such as worry, tension or anger more often and more strongly. Not a diagnosis."
+   }
+  },
+  {
+   "schluessel": "resilienz",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Resilienz",
+    "slug": "resilienz",
+    "kurz": "Die Fähigkeit, mit Belastungen umzugehen und sich davon wieder zu erholen. Kein festes Merkmal, sie hängt von vielen Faktoren ab."
+   },
+   "en": {
+    "titel": "Resilience",
+    "slug": "resilience",
+    "kurz": "The ability to cope with strain and recover from it. Not a fixed trait; it depends on many factors."
+   }
+  },
+  {
+   "schluessel": "neubewertung",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Neubewertung (Reappraisal)",
+    "slug": "neubewertung",
+    "kurz": "Eine Situation bewusst anders deuten und dadurch anders erleben. Humorvolle Neubewertung heißt, eine komische Seite darin zu sehen."
+   },
+   "en": {
+    "titel": "Reappraisal",
+    "slug": "reappraisal",
+    "kurz": "Deliberately interpreting a situation differently and thereby experiencing it differently. Humorous reappraisal means seeing a funny side to it."
+   }
+  },
+  {
+   "schluessel": "reframing",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Reframing",
+    "slug": "reframing",
+    "kurz": "Etwas in einen anderen Rahmen stellen, damit es eine andere Bedeutung bekommt. Im Alltag oft gleichbedeutend mit Neubewertung."
+   },
+   "en": {
+    "titel": "Reframing",
+    "slug": "reframing",
+    "kurz": "Putting something in a different frame so that it takes on a different meaning. In everyday use often the same as reappraisal."
+   }
+  },
+  {
+   "schluessel": "prokrastination",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Prokrastination",
+    "slug": "prokrastination",
+    "kurz": "Aufschieben von Dingen, die man eigentlich tun will oder muss, obwohl man ahnt, dass es dadurch eher schwerer wird."
+   },
+   "en": {
+    "titel": "Procrastination",
+    "slug": "procrastination",
+    "kurz": "Putting off things one actually wants or needs to do, despite sensing that this tends to make them harder."
+   }
+  },
+  {
+   "schluessel": "kognition",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Kognition",
+    "slug": "kognition",
+    "kurz": "Alles, was mit Wahrnehmen, Denken, Erinnern, Lernen und Verstehen zu tun hat."
+   },
+   "en": {
+    "titel": "Cognition",
+    "slug": "cognition",
+    "kurz": "Everything to do with perceiving, thinking, remembering, learning and understanding."
+   }
+  },
+  {
+   "schluessel": "psycholinguistik",
+   "status": "fachgebiet",
+   "quelle": "",
+   "de": {
+    "titel": "Psycholinguistik",
+    "slug": "psycholinguistik",
+    "kurz": "Forschungsfeld zwischen Psychologie und Sprachwissenschaft: wie Menschen Sprache verstehen, verarbeiten und hervorbringen."
+   },
+   "en": {
+    "titel": "Psycholinguistics",
+    "slug": "psycholinguistics",
+    "kurz": "A field between psychology and linguistics: how people understand, process and produce language."
+   }
+  },
+  {
+   "schluessel": "pragmatik",
+   "status": "fachgebiet",
+   "quelle": "",
+   "de": {
+    "titel": "Pragmatik",
+    "slug": "pragmatik",
+    "kurz": "Der Teil der Sprachwissenschaft, der untersucht, was Menschen in einer Situation mit Worten meinen, über deren wörtliche Bedeutung hinaus."
+   },
+   "en": {
+    "titel": "Pragmatics",
+    "slug": "pragmatics",
+    "kurz": "The branch of linguistics that studies what people mean by their words in a given situation, beyond the literal meaning."
+   }
+  },
+  {
+   "schluessel": "salienz",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Salienz",
+    "slug": "salienz",
+    "kurz": "Wie stark etwas heraussticht und Aufmerksamkeit auf sich zieht."
+   },
+   "en": {
+    "titel": "Salience",
+    "slug": "salience",
+    "kurz": "How strongly something stands out and draws attention."
+   }
+  },
+  {
+   "schluessel": "dopamin",
+   "status": "befund",
+   "quelle": "",
+   "de": {
+    "titel": "Dopamin",
+    "slug": "dopamin",
+    "kurz": "Ein Botenstoff im Gehirn, der unter anderem am Lernen aus Erwartung und Belohnung beteiligt ist. Kein „Glückshormon“."
+   },
+   "en": {
+    "titel": "Dopamine",
+    "slug": "dopamine",
+    "kurz": "A messenger substance in the brain that is involved, among other things, in learning from expectation and reward. Not a ‘happiness hormone’."
+   }
+  },
+  {
+   "schluessel": "spiegelneuronen",
+   "status": "befund",
+   "quelle": "",
+   "de": {
+    "titel": "Spiegelneuronen",
+    "slug": "spiegelneuronen",
+    "kurz": "Nervenzellen, zuerst bei Affen gefunden, die aktiv sind, wenn man eine Handlung ausführt und wenn man sie nur beobachtet. Ihre Rolle für Empathie beim Menschen ist umstritten."
+   },
+   "en": {
+    "titel": "Mirror neurons",
+    "slug": "mirror-neurons",
+    "kurz": "Nerve cells, first found in monkeys, that are active both when performing an action and when merely observing it. Their role in human empathy is disputed."
+   }
+  }
+ ]
+}

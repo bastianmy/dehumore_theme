@@ -151,6 +151,7 @@ function dehumore_seite() {
 		array( 'humor-und-persoenlichkeit', true, dehumore_ist_seite( 'humor-und-persoenlichkeit' ) ),
 		array( 'humor-in-organisationen', true, dehumore_ist_seite( 'humor-in-organisationen' ) ),
 		array( 'ueber', true, dehumore_ist_seite( 'ueber' ) ),
+		array( 'glossar', true, dehumore_ist_seite( 'glossar' ) ),
 		array( 'beitrag', true, is_singular( 'post' ) ),
 		array( 'blog', true, dehumore_ist_seite( 'blog' ) || is_home() || is_archive() || is_search() ),
 		array( 'ueber-mich', false, dehumore_ist_seite( 'ueber-mich' ) ),
@@ -243,6 +244,7 @@ function dehumore_meta_beschreibung() {
 		'kontakt'                   => 'Kontakt zu Dr. Bastian Mayerhofer und De:Humore: Anfragen zu Workshops, Keynotes und Humortraining per E-Mail oder im kostenlosen 15-Minuten-Gespräch.',
 		'wissenschaftliche-publikationen' => 'Wissenschaftliche Publikationen von Dr. Bastian Mayerhofer zu Humor, Garden-Path-Witzen, Mehrdeutigkeit und probabilistischem Denken.',
 		'presse'                    => 'Dr. Bastian Mayerhofer in Presse und Podcasts: Interviews über Humorforschung, Humortraining und warum wir worüber lachen.',
+		'glossar'                   => 'Das Humor-Glossar von De:Humore: Fachbegriffe aus Humorforschung und Psychologie wie Inkongruenz, Humorstile oder Effektstärke, kurz und verständlich erklärt.',
 		'blog'                      => 'Der Blog von De:Humore: Beiträge aus Humorforschung und Kognitionswissenschaft, verständlich erklärt und mit Impulsen für Kommunikation und Alltag.',
 	);
 	if ( dehumore_en() ) {
@@ -254,6 +256,7 @@ function dehumore_meta_beschreibung() {
 			'humor-und-persoenlichkeit' => 'What does our humour say about us? How humour styles, humour preferences and personality are related, and why humour does not reveal fixed personality types.',
 			'humor-in-organisationen'   => 'Training, workshops and keynotes on humour in leadership, communication and teams: research-based and practical, with Dr Bastian Mayerhofer.',
 			'blog'                      => 'Humour Insights from De:Humore: articles on humour research and cognitive science, clearly explained, with ideas for communication and everyday life.',
+			'glossar'                   => 'The De:Humore humour glossary: terms from humour research and psychology such as incongruity, humour styles or effect size, explained briefly and clearly.',
 			'ueber'                     => 'De:Humore is Dr Bastian Mayerhofer’s platform for humour research and how to apply it: clear, nuanced and made to try out.',
 		);
 	}
@@ -832,3 +835,6 @@ add_action( 'init', function () {
 		pll_save_term_translations( array( 'de' => $de->term_id, 'en' => $en->term_id ) );
 	}
 }, 120 );
+
+/* ---------- Glossar (Begriffe mit Popover, Glossar-Seite) ---------- */
+require_once get_theme_file_path( 'glossar.php' );

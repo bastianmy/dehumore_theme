@@ -3,7 +3,7 @@ Theme Name: De:Humore
 Theme URI: https://dehumore.com
 Author: Dr. Bastian Mayerhofer
 Description: Block-Theme für De:Humore. Dark Teal, Soft White, Lime, Peach und Indigo, Montserrat und Nunito (lokal eingebunden). Aus dem freigegebenen Prototyp (Übergabe 22.11.2026) erzeugt.
-Version: 0.4.5
+Version: 0.4.6
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
@@ -419,3 +419,33 @@ html:not(.js) .dh-frog { --a: 1; --b: 1; --c: 1; --d: 1; }
 }
 /* Seiten ohne eigenen Abschluss-Abstand: Luft vor der Fußzeile. */
 html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-bottom"]) { padding-bottom: var(--section); }
+
+/* ---------- Glossar-Begriffe im Text (Popover, mobil als Karte unten) ---------- */
+:root body .dh-begriff { color: inherit; text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--peach); }
+:root body .dh-bg { position: relative; display: inline; }
+:root body .dh-bg-btn { font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0; padding: 0 1px; margin: 0 -1px; cursor: help; text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--peach); border-radius: 3px; text-align: inherit; }
+:root body .dh-bg-btn:hover, :root body .dh-bg-btn[aria-expanded="true"] { background: rgba(255, 156, 97, .22); }
+:root body .dh-bg-btn:focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; }
+:root body .dh-bg-box { position: absolute; left: 0; top: calc(100% + 10px); z-index: 60; width: min(320px, 80vw); padding: 14px 16px; background: var(--ink); color: var(--paper); border-radius: 10px; box-shadow: 4px 4px 0 var(--lime); font-family: var(--text); font-size: 15px; font-weight: 400; font-style: normal; line-height: 1.5; letter-spacing: normal; text-transform: none; text-align: left; display: flex; flex-direction: column; gap: 6px; white-space: normal; }
+:root body .dh-bg-box[hidden] { display: none; }
+:root body .dh-bg-box.is-rechts { left: auto; right: 0; }
+:root body .dh-bg-box.is-oben { top: auto; bottom: calc(100% + 10px); }
+:root body .dh-bg-box::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+:root body .dh-bg-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding-right: 0; }
+:root body .dh-bg-kopf b { font-family: var(--display); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); }
+:root body .dh-bg-st { font-family: var(--display); font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); background: var(--lime); border-radius: 5px; padding: 2px 6px; }
+:root body .dh-bg-q { color: #c4d7db; font-size: 13px; }
+:root body .dh-bg-box a { color: var(--peach); font-weight: 700; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
+:root body .dh-bg-box a:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+:root body .dh-bg-x { display: none; }
+@media (max-width: 720px) {
+	:root body .dh-bg-box, :root body .dh-bg-box.is-rechts, :root body .dh-bg-box.is-oben { position: fixed; top: auto; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: auto; z-index: 1000; padding: 18px 18px 16px; border-radius: 16px; font-size: 16px; box-shadow: 0 -2px 0 var(--lime), 4px 4px 0 var(--lime); }
+	:root body .dh-bg-kopf { padding-right: 40px; }
+	:root body .dh-bg-x { display: grid; place-items: center; position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid rgba(226, 237, 239, .5); background: none; color: var(--paper); font-size: 20px; line-height: 1; cursor: pointer; padding: 0; }
+	:root body .dh-bg-x:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+	:root body .dh-bg-box:not([hidden]) { animation: dh-bg-auf .14s ease-out; }
+	@keyframes dh-bg-auf { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+}
+@media print { :root body .dh-bg-box { display: none !important; } }

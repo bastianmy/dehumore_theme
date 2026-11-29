@@ -16,7 +16,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-und-p
 			<div class="dh-stack" style="gap:24px">
 				<p class="dh-kicker">Humor und Persönlichkeit</p>
 				<h1 id="h-hp">Was wir lustig finden – und wie wir Humor <span class="hl">verwenden</span></h1>
-				<p class="dh-lead">Manche lieben Wortspiele, andere trockenen Sarkasmus oder absurden Humor. Auch darin, wie wir selbst Humor einsetzen, unterscheiden wir uns. Die Humorforschung untersucht, wie Humorpräferenzen und Humorstile mit Persönlichkeit zusammenhängen – und warum daraus trotzdem kein einfacher Humortyp-Test wird.</p>
+				<p class="dh-lead">Manche lieben Wortspiele, andere trockenen Sarkasmus oder absurden Humor. Auch darin, wie wir selbst Humor einsetzen, unterscheiden wir uns. Die Humorforschung untersucht, wie Humorpräferenzen und <a class="dh-begriff" href="/glossar/#humorstile" data-begriff="humorstile">Humorstile</a> mit Persönlichkeit zusammenhängen – und warum daraus trotzdem kein einfacher Humortyp-Test wird.</p>
 				<div class="dh-actions">
 					<a class="dh-btn" href="#reflexion">Meinen Humor reflektieren</a>
 					<a class="dh-link" href="#organisationen">Humor im Arbeitskontext</a>
@@ -94,7 +94,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-und-p
 				<article class="hp-style cost"><span class="en">Self-defeating</span><h3>Selbstabwertender Humor</h3><p>Sich selbst zum Gegenstand des Humors zu machen, um andere zu unterhalten oder soziale Zugehörigkeit zu sichern. Je nach Häufigkeit und Kontext kann das unterschiedlich erlebt werden.</p></article>
 			</div>
 		</div>
-		<p class="hp-note2 dh-rise"><b>Selbstironie ist nicht automatisch selbstabwertend.</b> Über den eigenen vergessenen Tee zu scherzen, kann spielerische Selbstironie sein. Beim selbstabwertenden Humorstil geht es um eine wiederkehrende Art, sich auf eigene Kosten zum Ziel zu machen, etwa um Anerkennung oder Zugehörigkeit zu gewinnen. <span class="ref">(<a href="#q1">Martin et al., 2003</a>)</span></p>
+		<p class="hp-note2 dh-rise"><b>Selbstironie ist nicht automatisch selbstabwertend.</b> Über den eigenen vergessenen Tee zu scherzen, kann spielerische <a class="dh-begriff" href="/glossar/#selbstironie" data-begriff="selbstironie">Selbstironie</a> sein. Beim selbstabwertenden Humorstil geht es um eine wiederkehrende Art, sich auf eigene Kosten zum Ziel zu machen, etwa um Anerkennung oder Zugehörigkeit zu gewinnen. <span class="ref">(<a href="#q1">Martin et al., 2003</a>)</span></p>
 		<p class="hp-note dh-rise">Menschen nutzen nicht nur einen Stil. Die Dimensionen dienen dazu, typische Muster zu reflektieren – nicht dazu, Personen abschließend zu etikettieren.</p>
 	</section>
 
@@ -122,8 +122,8 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-und-p
 				<p class="dh-kicker dh-rise">Was hat Persönlichkeit damit zu tun?</p>
 				<h2 class="dh-h2 dh-rise" id="h-pers">Zusammenhänge sind interessant – aber keine Persönlichkeitsformel</h2>
 				<div class="hp-prose dh-rise">
-					<p>Studien untersuchen, wie Humorpräferenzen und Humorstile mit Persönlichkeitsmerkmalen wie den Big Five zusammenhängen. <span class="ref">(<a href="#q2">Ruch et al., 2018</a>; <a href="#q4">Plessen et al., 2020</a>)</span> Dabei finden sich statistische Beziehungen, aber kein einfacher Schlüssel, der aus einem Persönlichkeitsmerkmal zuverlässig auf den Humor einer einzelnen Person schließen lässt.</p>
-					<p>Ein Beispiel: In einer tschechischen Studie mit 509 Teilnehmenden hing größere Aufgeschlossenheit mit einer relativen Vorliebe für Nonsense gegenüber Humor mit auflösbarer Inkongruenz zusammen. <span class="ref">(<a href="#q6">Current Psychology, 2023</a>)</span> Das beschreibt eine Tendenz in dieser Stichprobe.</p>
+					<p>Studien untersuchen, wie Humorpräferenzen und Humorstile mit Persönlichkeitsmerkmalen wie den <a class="dh-begriff" href="/glossar/#big-five" data-begriff="big-five">Big Five</a> zusammenhängen. <span class="ref">(<a href="#q2">Ruch et al., 2018</a>; <a href="#q4">Plessen et al., 2020</a>)</span> Dabei finden sich statistische Beziehungen, aber kein einfacher Schlüssel, der aus einem Persönlichkeitsmerkmal zuverlässig auf den Humor einer einzelnen Person schließen lässt.</p>
+					<p>Ein Beispiel: In einer tschechischen Studie mit 509 Teilnehmenden hing größere Aufgeschlossenheit mit einer relativen Vorliebe für Nonsense gegenüber Humor mit auflösbarer <a class="dh-begriff" href="/glossar/#inkongruenz" data-begriff="inkongruenz">Inkongruenz</a> zusammen. <span class="ref">(<a href="#q6">Current Psychology, 2023</a>)</span> Das beschreibt eine Tendenz in dieser Stichprobe.</p>
 					<p>Die Befunde hängen unter anderem davon ab, welche Art von Humor gemessen wird, welche Skala verwendet wird und welche Personen untersucht werden. Deshalb ist eine vorsichtige Aussage sinnvoller als ein starres Schema: Persönlichkeit kann mit Humorpräferenzen und Humorverwendung zusammenhängen, bestimmt sie aber nicht vollständig.</p>
 				</div>
 			</div>
@@ -134,7 +134,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-und-p
 					<li>Gewissenhaftigkeit<span>organisiert, zuverlässig</span></li>
 					<li>Extraversion<span>gesellig, energiegeladen</span></li>
 					<li>Verträglichkeit<span>kooperativ, mitfühlend</span></li>
-					<li>Neurotizismus<span>emotional empfindlich</span></li>
+					<li><a class="dh-begriff" href="/glossar/#neurotizismus" data-begriff="neurotizismus">Neurotizismus</a><span>emotional empfindlich</span></li>
 				</ul>
 				<p class="hp-formula"><s>Eigenschaft X = Humorart Y</s><br>Tendenzen auf Gruppenebene, keine Vorhersage für Einzelne.</p>
 			</div>
@@ -284,7 +284,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-und-p
 			<div class="dh-stack" style="gap:14px">
 				<p class="dh-kicker dh-rise">Über Dr. Bastian Mayerhofer</p>
 				<h2 class="dh-h2 dh-rise" id="h-autor" style="font-size:clamp(28px,3vw,38px)">Humorforschung differenziert und praktisch betrachten</h2>
-				<p class="dh-rise">Dr. Bastian Mayerhofer ist promovierter Psychologe, Humorforscher und Trainer. Mit De:Humore verbindet er Forschung zu Humor und Kognition mit Fragen, die im Alltag und in Organisationen entstehen: Was finden Menschen lustig? Wie setzen sie Humor ein? Und was verändert sich, wenn unterschiedliche Humorvorlieben aufeinandertreffen?</p>
+				<p class="dh-rise">Dr. Bastian Mayerhofer ist promovierter Psychologe, Humorforscher und Trainer. Mit De:Humore verbindet er Forschung zu Humor und <a class="dh-begriff" href="/glossar/#kognition" data-begriff="kognition">Kognition</a> mit Fragen, die im Alltag und in Organisationen entstehen: Was finden Menschen lustig? Wie setzen sie Humor ein? Und was verändert sich, wenn unterschiedliche Humorvorlieben aufeinandertreffen?</p>
 				<a class="dh-link dh-rise" href="https://bastianmayerhofer.com/ueber-mich/">Mehr über Dr. Bastian Mayerhofer</a>
 			</div>
 		</div>

@@ -36,7 +36,7 @@
 			<div class="dh-stack" style="gap:22px">
 				<p class="dh-kicker dh-rise">The mind behind De:Humore</p>
 				<h2 class="dh-h2 dh-rise" id="h-kopf">Dr Bastian Mayerhofer</h2>
-				<p class="dh-lead dh-rise">Cognitive psychologist and psycholinguist. At the University of Göttingen, he researched what happens in the mind when we understand garden-path jokes: jokes that first lure us into one interpretation and then make us think again. At De:Humore, he is the author, the scientific mind and the visible voice behind it.</p>
+				<p class="dh-lead dh-rise">Cognitive psychologist and psycholinguist. At the University of Göttingen, he researched what happens in the mind when we understand <a class="dh-begriff" href="/glossar/#garden-path" data-begriff="garden-path">garden-path jokes</a>: jokes that first lure us into one interpretation and then make us think again. At De:Humore, he is the author, the scientific mind and the visible voice behind it.</p>
 				<figure class="dh-frog" id="frog">
 					<blockquote>
 						<p class="q1">“Analysing humour is like dissecting a frog.</p>

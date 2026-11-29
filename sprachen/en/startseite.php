@@ -74,7 +74,7 @@
 				<p class="dh-lead">A good joke exploits exactly that. Here it is again, slowly, step by step.</p>
 				<div class="dh-gp">
 					<h3>How a good punchline works</h3>
-					<p>A garden-path joke quite literally leads you up the garden path. Your mind picks the most likely interpretation and instantly paints a picture to go with it, complete with place, mood and feeling. The punchline reveals that the path leads somewhere else. It works when it surprises you and still fits. Everything you have just read suddenly takes on a second meaning.</p>
+					<p>A <a class="dh-begriff" href="/glossar/#garden-path" data-begriff="garden-path">garden-path joke</a> quite literally leads you up the garden path. Your mind picks the most likely interpretation and instantly paints a picture to go with it, complete with place, mood and feeling. The punchline reveals that the path leads somewhere else. It works when it surprises you and still fits. Everything you have just read suddenly takes on a second meaning.</p>
 					<h3>What this reveals about your thinking</h3>
 					<p>Your mind is constantly predicting what comes next and corrects itself in a flash when something does not fit. Most of the time you notice none of this. A joke makes that moment tangible. That is why humour is a window into the way we think. It is exactly what Dr Bastian Mayerhofer researched.</p>
 				</div>
@@ -156,7 +156,7 @@
 					<div class="dh-stat"><b>–36%</b><span>Stress and burnout tendencies</span><small>lower with more positive humour</small></div>
 					<div class="dh-stat"><b>+21%</b><span>Team performance</span><small>higher with more positive humour</small></div>
 				</div>
-				<p class="dh-stats-explain"><b>How to read these figures:</b> the studies examined how positive humour at work is related to these characteristics. The percentages correspond to transformed effect sizes. They describe associations, not causes, and not guaranteed effects of a training programme.</p>
+				<p class="dh-stats-explain"><b>How to read these figures:</b> the studies examined how positive humour at work is related to these characteristics. The percentages correspond to transformed <a class="dh-begriff" href="/glossar/#effektstaerke" data-begriff="effektstaerke">effect sizes</a>. They describe associations, not causes, and not guaranteed effects of a training programme.</p>
 				<p class="dh-stats-src">Figures based on meta-analyses and reviews in organisational psychology (including Mesmer-Magnus et al., 2012; Martin, 2007; Cann &amp; Kuiper, 2014).</p>
 				<ul class="dh-effects">
 					<li>Humour can connect.</li>

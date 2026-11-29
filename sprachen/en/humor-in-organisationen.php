@@ -74,7 +74,7 @@
 			<div class="dh-stack">
 				<p class="dh-kicker">State of research</p>
 				<h2 id="h-forschung">What the research shows, and what it does not.</h2>
-				<p>Meta-analyses find associations between positive humour and characteristics such as job satisfaction, commitment and team performance. These are correlations. They do not show that a training programme automatically produces these outcomes.</p>
+				<p><a class="dh-begriff" href="/glossar/#metaanalyse" data-begriff="metaanalyse">Meta-analyses</a> find associations between positive humour and characteristics such as job satisfaction, commitment and team performance. These are correlations. They do not show that a training programme automatically produces these outcomes.</p>
 				<ul class="dh-effects">
 					<li>Humour can connect.</li>
 					<li>Humour can signal status.</li>
@@ -90,7 +90,7 @@
 					<div class="dh-stat"><b>–36%</b><span>Stress and burnout tendencies</span><small>lower with more positive humour</small></div>
 					<div class="dh-stat"><b>+21%</b><span>Team performance</span><small>higher with more positive humour</small></div>
 				</div>
-				<p class="dh-stats-explain"><b>How to read these figures:</b> the studies examined how positive humour at work is related to these characteristics. The percentages correspond to transformed effect sizes. They describe associations, not causes, and not guaranteed effects of a training programme.</p>
+				<p class="dh-stats-explain"><b>How to read these figures:</b> the studies examined how positive humour at work is related to these characteristics. The percentages correspond to transformed <a class="dh-begriff" href="/glossar/#effektstaerke" data-begriff="effektstaerke">effect sizes</a>. They describe associations, not causes, and not guaranteed effects of a training programme.</p>
 				<p class="dh-stats-src">Figures based on meta-analyses and reviews in organisational psychology (including Mesmer-Magnus et al., 2012; Martin, 2007; Cann &amp; Kuiper, 2014).</p>
 				<p class="og-caveat">The effect humour has in your organisation depends on the people, relationships, aims, situation and culture. That is exactly where the formats come in.</p>
 			</div>
@@ -129,7 +129,7 @@
 				<p class="dh-small dh-muted dh-rise">Which objectives take centre stage depends on the format and on what you need.</p>
 			</div>
 			<ol class="og-learn-list">
-				<li class="dh-rise">Reflect on different humour styles and their possible functions.</li>
+				<li class="dh-rise">Reflect on different <a class="dh-begriff" href="/glossar/#humorstile" data-begriff="humorstile">humour styles</a> and their possible functions.</li>
 				<li class="dh-rise">Explore your own preferences and reactions to humour.</li>
 				<li class="dh-rise">Take aim, audience, relationship, power relations and situation into account.</li>
 				<li class="dh-rise">Compare humorous and non-humorous responses to work situations.</li>

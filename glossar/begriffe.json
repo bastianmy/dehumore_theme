@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "hinweis": "Startbestand des Glossars. Wird einmalig in WordPress angelegt (Inhaltstyp dh_begriff); danach wird in WordPress gepflegt.",
  "begriffe": [
   {
@@ -1305,6 +1305,81 @@
     "titel": "Trait and state",
     "slug": "trait-and-state",
     "kurz": "A trait is a stable characteristic of a person, such as cheerfulness as part of character; a state is a passing condition, such as a cheerful mood at the moment."
+   }
+  },
+  {
+   "schluessel": "antizipation",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Antizipation",
+    "slug": "antizipation",
+    "kurz": "Das Vorwegnehmen dessen, was gleich passiert, um rechtzeitig zu handeln, etwa wenn eine Spielerin dorthin läuft, wo der Ball gleich sein wird."
+   },
+   "en": {
+    "titel": "Anticipation",
+    "slug": "anticipation",
+    "kurz": "Foreseeing what is about to happen in order to act in time, for example when a player runs to where the ball is about to be."
+   }
+  },
+  {
+   "schluessel": "predictive-coding",
+   "status": "modell",
+   "quelle": "Rao & Ballard, 1999",
+   "de": {
+    "titel": "Predictive Coding",
+    "slug": "predictive-coding",
+    "kurz": "Modell dafür, wie das Gehirn Vorhersagen verarbeitet: Höhere Ebenen senden Erwartungen nach unten, weitergeleitet wird vor allem die Abweichung davon, der Vorhersagefehler."
+   },
+   "en": {
+    "titel": "Predictive coding",
+    "slug": "predictive-coding-en",
+    "kurz": "A model of how the brain processes predictions: higher levels send expectations downwards, and mainly the deviation from them, the prediction error, is passed on."
+   }
+  },
+  {
+   "schluessel": "rigiditaet",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Rigidität",
+    "slug": "rigiditaet",
+    "kurz": "Starres Festhalten an einer Erwartung, Regel oder Strategie, auch wenn sich die Lage geändert hat. Das Gegenteil von kognitiver Flexibilität."
+   },
+   "en": {
+    "titel": "Rigidity",
+    "slug": "rigidity",
+    "kurz": "Rigidly holding on to an expectation, rule or strategy even when the situation has changed. The opposite of cognitive flexibility."
+   }
+  },
+  {
+   "schluessel": "kohaerenz",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Kohärenz",
+    "slug": "kohaerenz",
+    "kurz": "Stimmiger Zusammenhang: Die Teile einer Geschichte, eines Witzes oder einer Situation ergeben zusammen Sinn. Eine Pointe stellt oft eine neue Kohärenz her."
+   },
+   "en": {
+    "titel": "Coherence",
+    "slug": "coherence",
+    "kurz": "Meaningful consistency: the parts of a story, a joke or a situation make sense together. A punchline often creates a new coherence."
+   }
+  },
+  {
+   "schluessel": "morfizierung",
+   "status": "modell",
+   "quelle": "",
+   "de": {
+    "titel": "Morfizierung",
+    "slug": "morfizierung",
+    "kurz": "Ein Arbeitsbegriff von De:Humore, kein etablierter Fachbegriff: die aktive Formung von Wahrnehmung, Bedeutung und Handlungsmustern durch ein System, etwa wenn ein Team Raum gestaltet."
+   },
+   "en": {
+    "titel": "Morphification",
+    "slug": "morphification",
+    "kurz": "A working term coined by De:Humore, not an established technical term: the active shaping of perception, meaning and patterns of action by a system, for example when a team shapes space."
    }
   }
  ]

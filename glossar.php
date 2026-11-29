@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const DEHUMORE_GLOSSAR_SETUP = '1';
+const DEHUMORE_GLOSSAR_SETUP = '2';
 
 /* ---------- Inhaltstyp und Felder ---------- */
 
@@ -174,8 +174,25 @@ function dehumore_glossar( $sprache = null ) {
 	return $daten;
 }
 
+/* Welche Begriffe auf der Seite markiert sind (nur deren Daten kommen in den Fuß). */
+function dehumore_glossar_sammeln( $html ) {
+	global $dehumore_glossar_auf_seite;
+	if ( is_string( $html ) && false !== strpos( $html, 'data-begriff=' ) && preg_match_all( '/data-begriff="([a-z0-9-]+)"/', $html, $m ) ) {
+		foreach ( $m[1] as $k ) {
+			$dehumore_glossar_auf_seite[ $k ] = true;
+		}
+	}
+	return $html;
+}
+add_filter( 'render_block', 'dehumore_glossar_sammeln', 99 );
+add_filter( 'the_content', 'dehumore_glossar_sammeln', 99 );
+
 /* Popover-Daten der aktuellen Sprache, einmal pro Seite im Fuß. */
 add_action( 'wp_footer', function () {
+	global $dehumore_glossar_auf_seite;
+	if ( empty( $dehumore_glossar_auf_seite ) ) {
+		return;
+	}
 	$daten = dehumore_glossar();
 	if ( ! $daten ) {
 		return;
@@ -183,7 +200,7 @@ add_action( 'wp_footer', function () {
 	$en      = dehumore_en();
 	$eintrag = array();
 	foreach ( $daten as $k => $e ) {
-		if ( '' === $e['kurz'] ) {
+		if ( '' === $e['kurz'] || empty( $dehumore_glossar_auf_seite[ $k ] ) ) {
 			continue;
 		}
 		$eintrag[ $k ] = array( $e['titel'], dehumore_glossar_status_text( $e['status'], $en ), $e['kurz'], $e['quelle'] );

@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "hinweis": "Startbestand des Glossars. Wird einmalig in WordPress angelegt (Inhaltstyp dh_begriff); danach wird in WordPress gepflegt.",
  "begriffe": [
   {
@@ -360,6 +360,951 @@
     "titel": "Mirror neurons",
     "slug": "mirror-neurons",
     "kurz": "Nerve cells, first found in monkeys, that are active both when performing an action and when merely observing it. Their role in human empathy is disputed."
+   }
+  },
+  {
+   "schluessel": "hypothese",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Hypothese",
+    "slug": "hypothese",
+    "kurz": "Eine prüfbare Vermutung über einen Zusammenhang. Sie gilt erst als gestützt, wenn Daten zu ihr passen, und kann durch Daten auch widerlegt werden."
+   },
+   "en": {
+    "titel": "Hypothesis",
+    "slug": "hypothesis",
+    "kurz": "A testable assumption about a relationship. It only counts as supported once data fit it, and data can also refute it."
+   }
+  },
+  {
+   "schluessel": "heuristik",
+   "status": "fachbegriff",
+   "quelle": "Tversky & Kahneman, 1974",
+   "de": {
+    "titel": "Heuristik",
+    "slug": "heuristik",
+    "kurz": "Eine Faustregel des Denkens: Wir urteilen schnell, ohne alle Informationen abzuwägen. Meist hilfreich, manchmal Quelle systematischer Fehler."
+   },
+   "en": {
+    "titel": "Heuristic",
+    "slug": "heuristic",
+    "kurz": "A rule of thumb for thinking: we judge quickly without weighing all the information. Usually helpful, sometimes a source of systematic errors."
+   }
+  },
+  {
+   "schluessel": "mentales-modell",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Mentales Modell",
+    "slug": "mentales-modell",
+    "kurz": "Eine vereinfachte innere Vorstellung davon, wie etwas funktioniert oder wie eine Situation gemeint ist. Mit ihr bilden wir Erwartungen und handeln."
+   },
+   "en": {
+    "titel": "Mental model",
+    "slug": "mental-model",
+    "kurz": "A simplified inner picture of how something works or what a situation means. We use it to form expectations and to act."
+   }
+  },
+  {
+   "schluessel": "bayes",
+   "status": "modell",
+   "quelle": "",
+   "de": {
+    "titel": "Bayessches Denken",
+    "slug": "bayessches-denken",
+    "kurz": "Lernen als schrittweises Anpassen von Überzeugungen: Eine Vorannahme wird mit neuen Hinweisen verrechnet und je nach deren Stärke mehr oder weniger verändert."
+   },
+   "en": {
+    "titel": "Bayesian reasoning",
+    "slug": "bayesian-reasoning",
+    "kurz": "Learning as gradually updating beliefs: a prior assumption is combined with new evidence and changes more or less depending on how strong that evidence is."
+   }
+  },
+  {
+   "schluessel": "prior",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Prior (Vorannahme)",
+    "slug": "prior",
+    "kurz": "Im bayesschen Denken die Annahme, mit der man in eine Situation geht, bevor neue Hinweise eintreffen. Ein starker Prior ändert sich nur bei starker Gegenevidenz."
+   },
+   "en": {
+    "titel": "Prior",
+    "slug": "prior-belief",
+    "kurz": "In Bayesian reasoning, the assumption one brings to a situation before new evidence arrives. A strong prior only changes in the face of strong counter-evidence."
+   }
+  },
+  {
+   "schluessel": "aktive-inferenz",
+   "status": "theorie",
+   "quelle": "Friston",
+   "de": {
+    "titel": "Aktive Inferenz",
+    "slug": "aktive-inferenz",
+    "kurz": "Erweiterung des Predictive Processing: Das Gehirn verringert Vorhersagefehler nicht nur, indem es umlernt, sondern auch, indem es handelt und so die Situation verändert."
+   },
+   "en": {
+    "titel": "Active inference",
+    "slug": "active-inference",
+    "kurz": "An extension of predictive processing: the brain reduces prediction errors not only by updating its model but also by acting and so changing the situation."
+   }
+  },
+  {
+   "schluessel": "belohnungssystem",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Belohnungssystem",
+    "slug": "belohnungssystem",
+    "kurz": "Netzwerk im Gehirn, das bewertet, ob sich etwas lohnt, und so Lernen und Antrieb mitsteuert. Zentral sind Dopamin-Neuronen im Mittelhirn und der Nucleus accumbens."
+   },
+   "en": {
+    "titel": "Reward system",
+    "slug": "reward-system",
+    "kurz": "A brain network that evaluates whether something is worthwhile and so helps steer learning and drive. Dopamine neurons in the midbrain and the nucleus accumbens are central to it."
+   }
+  },
+  {
+   "schluessel": "nucleus-accumbens",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Nucleus accumbens",
+    "slug": "nucleus-accumbens",
+    "kurz": "Kerngebiet im Vorderhirn und wichtiger Teil des Belohnungssystems. Er ist an Motivation, Belohnungslernen und der Bewertung angenehmer Reize beteiligt."
+   },
+   "en": {
+    "titel": "Nucleus accumbens",
+    "slug": "nucleus-accumbens-en",
+    "kurz": "A cluster of neurons in the forebrain and a key part of the reward system. It is involved in motivation, reward learning and the evaluation of pleasant stimuli."
+   }
+  },
+  {
+   "schluessel": "vta",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Ventrales tegmentales Areal (VTA)",
+    "slug": "ventrales-tegmentales-areal",
+    "kurz": "Kerngebiet im Mittelhirn, dessen Dopamin-Neuronen unter anderem den Nucleus accumbens versorgen. Ein wichtiger Ausgangspunkt des Belohnungssystems."
+   },
+   "en": {
+    "titel": "Ventral tegmental area (VTA)",
+    "slug": "ventral-tegmental-area",
+    "kurz": "A region in the midbrain whose dopamine neurons project to the nucleus accumbens, among other areas. An important starting point of the reward system."
+   }
+  },
+  {
+   "schluessel": "amygdala",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Amygdala (Mandelkern)",
+    "slug": "amygdala",
+    "kurz": "Kerngebiet tief im Schläfenlappen, das bewertet, wie bedeutsam ein Reiz emotional ist, besonders bei Bedrohung, aber auch bei positiven Reizen. Ein „Angstzentrum“ allein ist sie nicht."
+   },
+   "en": {
+    "titel": "Amygdala",
+    "slug": "amygdala-en",
+    "kurz": "A cluster of neurons deep in the temporal lobe that evaluates how emotionally significant a stimulus is, especially threats but also positive stimuli. It is not simply a 'fear centre'."
+   }
+  },
+  {
+   "schluessel": "praefrontaler-kortex",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Präfrontaler Kortex",
+    "slug": "praefrontaler-kortex",
+    "kurz": "Der vorderste Teil der Großhirnrinde. Er ist an Planung, Impulskontrolle, Arbeitsgedächtnis und am flexiblen Wechsel zwischen Strategien beteiligt."
+   },
+   "en": {
+    "titel": "Prefrontal cortex",
+    "slug": "prefrontal-cortex",
+    "kurz": "The foremost part of the cerebral cortex. It is involved in planning, impulse control, working memory and flexibly switching between strategies."
+   }
+  },
+  {
+   "schluessel": "limbisches-system",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Limbisches System",
+    "slug": "limbisches-system",
+    "kurz": "Älterer Sammelbegriff für Hirnstrukturen, die an Emotion, Gedächtnis und Motivation beteiligt sind, etwa Amygdala und Hippocampus. Die Abgrenzung gilt heute als unscharf."
+   },
+   "en": {
+    "titel": "Limbic system",
+    "slug": "limbic-system",
+    "kurz": "An older umbrella term for brain structures involved in emotion, memory and motivation, such as the amygdala and hippocampus. Its boundaries are now considered fuzzy."
+   }
+  },
+  {
+   "schluessel": "parasympathikus",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Parasympathikus",
+    "slug": "parasympathikus",
+    "kurz": "Der Teil des vegetativen Nervensystems, der Ruhe, Erholung und Verdauung unterstützt. Sein Gegenspieler ist der Sympathikus."
+   },
+   "en": {
+    "titel": "Parasympathetic nervous system",
+    "slug": "parasympathetic-nervous-system",
+    "kurz": "The part of the autonomic nervous system that supports rest, recovery and digestion. Its counterpart is the sympathetic nervous system."
+   }
+  },
+  {
+   "schluessel": "sympathikus",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Sympathikus",
+    "slug": "sympathikus",
+    "kurz": "Der Teil des vegetativen Nervensystems, der den Körper auf Aktivität und Belastung einstellt: Puls, Blutdruck und Atmung steigen."
+   },
+   "en": {
+    "titel": "Sympathetic nervous system",
+    "slug": "sympathetic-nervous-system",
+    "kurz": "The part of the autonomic nervous system that prepares the body for activity and strain: heart rate, blood pressure and breathing rise."
+   }
+  },
+  {
+   "schluessel": "cortisol",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Cortisol",
+    "slug": "cortisol",
+    "kurz": "Hormon der Nebennierenrinde, das bei Belastung vermehrt ausgeschüttet wird und Energie bereitstellt. Es folgt auch einem Tagesrhythmus und ist nicht an sich schädlich."
+   },
+   "en": {
+    "titel": "Cortisol",
+    "slug": "cortisol-en",
+    "kurz": "A hormone from the adrenal cortex that is released in larger amounts under strain and mobilises energy. It also follows a daily rhythm and is not harmful in itself."
+   }
+  },
+  {
+   "schluessel": "oxytocin",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Oxytocin",
+    "slug": "oxytocin",
+    "kurz": "Hormon und Botenstoff, der an Geburt, Stillen und sozialem Verhalten beteiligt ist. Das Etikett „Kuschelhormon“ vereinfacht stark: Seine Wirkung hängt vom Kontext ab."
+   },
+   "en": {
+    "titel": "Oxytocin",
+    "slug": "oxytocin-en",
+    "kurz": "A hormone and messenger involved in childbirth, breastfeeding and social behaviour. The label 'cuddle hormone' oversimplifies: its effects depend on context."
+   }
+  },
+  {
+   "schluessel": "serotonin",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Serotonin",
+    "slug": "serotonin",
+    "kurz": "Botenstoff in Gehirn und Darm, der an Stimmung, Schlaf, Appetit und Impulskontrolle beteiligt ist. Die Formel „wenig Serotonin gleich Depression“ gilt als zu einfach."
+   },
+   "en": {
+    "titel": "Serotonin",
+    "slug": "serotonin-en",
+    "kurz": "A messenger in the brain and gut involved in mood, sleep, appetite and impulse control. The formula 'low serotonin equals depression' is considered too simple."
+   }
+  },
+  {
+   "schluessel": "endogene-opioide",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Endogene Opioide",
+    "slug": "endogene-opioide",
+    "kurz": "Körpereigene Botenstoffe wie die Endorphine. Sie dämpfen Schmerz und sind an Wohlbefinden und sozialer Bindung beteiligt."
+   },
+   "en": {
+    "titel": "Endogenous opioids",
+    "slug": "endogenous-opioids",
+    "kurz": "The body's own messengers, such as endorphins. They dampen pain and are involved in well-being and social bonding."
+   }
+  },
+  {
+   "schluessel": "bildgebung",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Bildgebende Verfahren (Neuroimaging)",
+    "slug": "bildgebende-verfahren",
+    "kurz": "Sammelbegriff für Methoden, die Aufbau oder Aktivität des Gehirns sichtbar machen, etwa fMRT oder PET. Sie zeigen Zusammenhänge, nicht direkt, was eine Region „tut“."
+   },
+   "en": {
+    "titel": "Neuroimaging",
+    "slug": "neuroimaging",
+    "kurz": "An umbrella term for methods that make the structure or activity of the brain visible, such as fMRI or PET. They show associations, not directly what a region 'does'."
+   }
+  },
+  {
+   "schluessel": "fmrt",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "fMRT",
+    "slug": "fmrt",
+    "kurz": "Funktionelle Magnetresonanztomografie: misst Veränderungen der Durchblutung im Gehirn. So sieht man, welche Regionen bei einer Aufgabe stärker beteiligt sind."
+   },
+   "en": {
+    "titel": "fMRI",
+    "slug": "fmri",
+    "kurz": "Functional magnetic resonance imaging: measures changes in blood flow in the brain. It shows which regions are more involved during a task."
+   }
+  },
+  {
+   "schluessel": "pet",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "PET (Positronen-Emissions-Tomografie)",
+    "slug": "positronen-emissions-tomografie",
+    "kurz": "Bildgebendes Verfahren mit schwach radioaktiven Markern. Es kann zum Beispiel sichtbar machen, wo im Gehirn bestimmte Botenstoffe an ihre Rezeptoren binden."
+   },
+   "en": {
+    "titel": "PET (positron emission tomography)",
+    "slug": "positron-emission-tomography",
+    "kurz": "An imaging method using weakly radioactive tracers. It can show, for example, where in the brain certain messengers bind to their receptors."
+   }
+  },
+  {
+   "schluessel": "neuroplastizitaet",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Neuroplastizität",
+    "slug": "neuroplastizitaet",
+    "kurz": "Die Fähigkeit des Nervensystems, sich durch Erfahrung und Übung zu verändern, etwa durch neue oder gestärkte Verbindungen zwischen Nervenzellen. Sie bleibt ein Leben lang erhalten."
+   },
+   "en": {
+    "titel": "Neuroplasticity",
+    "slug": "neuroplasticity",
+    "kurz": "The nervous system's ability to change through experience and practice, for example through new or strengthened connections between nerve cells. It persists throughout life."
+   }
+  },
+  {
+   "schluessel": "heiterkeit",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Heiterkeit",
+    "slug": "heiterkeit",
+    "kurz": "Die Emotion, die Humor typischerweise auslöst: ein angenehmes Gefühl von Belustigung, oft mit Lächeln oder Lachen. Als Charakterzug auch eine stabile Neigung dazu."
+   },
+   "en": {
+    "titel": "Exhilaration (amusement)",
+    "slug": "exhilaration",
+    "kurz": "The emotion humour typically evokes: a pleasant feeling of amusement, often with smiling or laughter. As a trait, also a stable tendency towards it."
+   }
+  },
+  {
+   "schluessel": "positiver-affekt",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Positiver Affekt",
+    "slug": "positiver-affekt",
+    "kurz": "Fachwort für angenehme Gefühlszustände wie Freude, Interesse oder Heiterkeit. In Studien wird er oft kurz ausgelöst, etwa durch einen lustigen Film."
+   },
+   "en": {
+    "titel": "Positive affect",
+    "slug": "positive-affect",
+    "kurz": "The technical term for pleasant feeling states such as joy, interest or amusement. In studies it is often induced briefly, for example with a funny film."
+   }
+  },
+  {
+   "schluessel": "broaden-and-build",
+   "status": "theorie",
+   "quelle": "Fredrickson, 2001",
+   "de": {
+    "titel": "Broaden-and-Build-Theorie",
+    "slug": "broaden-and-build",
+    "kurz": "Theorie, nach der positive Emotionen Denken und Handeln kurzfristig erweitern und so langfristig Ressourcen wie soziale Bindungen oder Resilienz aufbauen helfen."
+   },
+   "en": {
+    "titel": "Broaden-and-build theory",
+    "slug": "broaden-and-build-theory",
+    "kurz": "A theory that positive emotions briefly broaden thinking and action and so help build lasting resources such as social bonds or resilience."
+   }
+  },
+  {
+   "schluessel": "ambiguitaet",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Ambiguität",
+    "slug": "ambiguitaet",
+    "kurz": "Mehrdeutigkeit: Ein Wort, ein Satz oder eine Situation lässt mehrere Deutungen zu. Viele Witze leben genau davon."
+   },
+   "en": {
+    "titel": "Ambiguity",
+    "slug": "ambiguity",
+    "kurz": "A word, sentence or situation allows more than one interpretation. Many jokes depend on exactly that."
+   }
+  },
+  {
+   "schluessel": "ambiguitaetstoleranz",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Ambiguitätstoleranz",
+    "slug": "ambiguitaetstoleranz",
+    "kurz": "Die Fähigkeit, Mehrdeutigkeit und Unklarheit auszuhalten, ohne sich vorschnell auf eine Deutung festzulegen."
+   },
+   "en": {
+    "titel": "Tolerance of ambiguity",
+    "slug": "tolerance-of-ambiguity",
+    "kurz": "The ability to bear ambiguity and uncertainty without settling too quickly on one interpretation."
+   }
+  },
+  {
+   "schluessel": "kognitive-flexibilitaet",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Kognitive Flexibilität",
+    "slug": "kognitive-flexibilitaet",
+    "kurz": "Die Fähigkeit, zwischen Sichtweisen, Regeln oder Strategien umzuschalten und eine Situation neu zu deuten. Sie zählt zu den exekutiven Funktionen."
+   },
+   "en": {
+    "titel": "Cognitive flexibility",
+    "slug": "cognitive-flexibility",
+    "kurz": "The ability to switch between perspectives, rules or strategies and to reinterpret a situation. It is one of the executive functions."
+   }
+  },
+  {
+   "schluessel": "evolutionspsychologie",
+   "status": "fachgebiet",
+   "quelle": "",
+   "de": {
+    "titel": "Evolutionspsychologie",
+    "slug": "evolutionspsychologie",
+    "kurz": "Forschungsrichtung, die Erleben und Verhalten als Ergebnis evolutionärer Anpassung erklärt. Ihre Erklärungen sind oft schwer direkt zu prüfen."
+   },
+   "en": {
+    "titel": "Evolutionary psychology",
+    "slug": "evolutionary-psychology",
+    "kurz": "A field that explains experience and behaviour as the result of evolutionary adaptation. Its explanations are often hard to test directly."
+   }
+  },
+  {
+   "schluessel": "adaptation",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Adaptation (Anpassung)",
+    "slug": "adaptation",
+    "kurz": "Ein Merkmal, das sich in der Evolution durchgesetzt hat, weil es Überleben oder Fortpflanzung begünstigt hat. Ob ein Merkmal wirklich eine Adaptation ist, muss eigens belegt werden."
+   },
+   "en": {
+    "titel": "Adaptation",
+    "slug": "adaptation-en",
+    "kurz": "A trait that spread during evolution because it favoured survival or reproduction. Whether a trait really is an adaptation has to be shown separately."
+   }
+  },
+  {
+   "schluessel": "rough-and-tumble",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Rough-and-Tumble Play (Raufspiel)",
+    "slug": "rough-and-tumble-play",
+    "kurz": "Körperbetontes Spiel junger Säugetiere mit Jagen, Rangeln und Rollen, das wie ein Kampf aussieht, aber keiner ist. Gilt als mögliche Wurzel des Lachens."
+   },
+   "en": {
+    "titel": "Rough-and-tumble play",
+    "slug": "rough-and-tumble-play-en",
+    "kurz": "Physical play among young mammals, with chasing, wrestling and rolling, that looks like fighting but is not. Considered a possible root of laughter."
+   }
+  },
+  {
+   "schluessel": "sensorische-abschwaechung",
+   "status": "befund",
+   "quelle": "",
+   "de": {
+    "titel": "Sensorische Abschwächung",
+    "slug": "sensorische-abschwaechung",
+    "kurz": "Selbst erzeugte Reize werden schwächer wahrgenommen, weil das Gehirn ihre Folgen vorhersagt. Ein möglicher Grund, warum Selbstkitzeln kaum funktioniert."
+   },
+   "en": {
+    "titel": "Sensory attenuation",
+    "slug": "sensory-attenuation",
+    "kurz": "Self-generated stimuli are perceived more weakly because the brain predicts their consequences. One possible reason why we can hardly tickle ourselves."
+   }
+  },
+  {
+   "schluessel": "facial-feedback",
+   "status": "theorie",
+   "quelle": "Strack, Martin & Stepper, 1988",
+   "de": {
+    "titel": "Facial-Feedback-Hypothese",
+    "slug": "facial-feedback-hypothese",
+    "kurz": "Annahme, dass der eigene Gesichtsausdruck das Gefühl beeinflusst, etwa dass Lächeln ein wenig heiterer macht. Die Befunde sind gemischt, die Effekte eher klein."
+   },
+   "en": {
+    "titel": "Facial feedback hypothesis",
+    "slug": "facial-feedback-hypothesis",
+    "kurz": "The assumption that our own facial expression influences how we feel, for example that smiling makes us slightly more cheerful. The evidence is mixed and the effects rather small."
+   }
+  },
+  {
+   "schluessel": "replikation",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Replikation",
+    "slug": "replikation",
+    "kurz": "Die Wiederholung einer Studie, um zu prüfen, ob sich ein Ergebnis bestätigt. Erst wenn das gelingt, gilt ein Befund als belastbar."
+   },
+   "en": {
+    "titel": "Replication",
+    "slug": "replication",
+    "kurz": "Repeating a study to check whether a result holds. Only once that succeeds is a finding considered robust."
+   }
+  },
+  {
+   "schluessel": "replikationskrise",
+   "status": "befund",
+   "quelle": "",
+   "de": {
+    "titel": "Replikationskrise",
+    "slug": "replikationskrise",
+    "kurz": "Die vor allem in den 2010er-Jahren gewonnene Erkenntnis, dass sich viele bekannte Ergebnisse der Psychologie und anderer Fächer in Wiederholungsstudien nicht bestätigen ließen."
+   },
+   "en": {
+    "titel": "Replication crisis",
+    "slug": "replication-crisis",
+    "kurz": "The realisation, mainly in the 2010s, that many well-known results in psychology and other fields could not be confirmed in repeat studies."
+   }
+  },
+  {
+   "schluessel": "stichprobe",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Stichprobe",
+    "slug": "stichprobe",
+    "kurz": "Die Gruppe von Personen, die in einer Studie tatsächlich untersucht wird. Ihre Größe und Zusammensetzung bestimmen, wie weit sich Ergebnisse verallgemeinern lassen."
+   },
+   "en": {
+    "titel": "Sample",
+    "slug": "sample",
+    "kurz": "The group of people actually examined in a study. Its size and make-up determine how far results can be generalised."
+   }
+  },
+  {
+   "schluessel": "signifikanz",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Statistische Signifikanz",
+    "slug": "statistische-signifikanz",
+    "kurz": "Gibt an, wie unwahrscheinlich ein Ergebnis wäre, wenn es in Wahrheit keinen Effekt gäbe. Wie groß oder wichtig ein Effekt ist, sagt sie nicht."
+   },
+   "en": {
+    "titel": "Statistical significance",
+    "slug": "statistical-significance",
+    "kurz": "Indicates how unlikely a result would be if there were in fact no effect. It says nothing about how large or important an effect is."
+   }
+  },
+  {
+   "schluessel": "kausalitaet",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Kausalität",
+    "slug": "kausalitaet",
+    "kurz": "Eine Ursache-Wirkungs-Beziehung. Belegen lässt sie sich am ehesten durch Experimente; ein bloßer Zusammenhang (Korrelation) reicht dafür nicht."
+   },
+   "en": {
+    "titel": "Causality",
+    "slug": "causality",
+    "kurz": "A cause-and-effect relationship. It is best demonstrated through experiments; a mere association (correlation) is not enough."
+   }
+  },
+  {
+   "schluessel": "laengsschnittstudie",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Längsschnittstudie",
+    "slug": "laengsschnittstudie",
+    "kurz": "Eine Studie, die dieselben Personen über längere Zeit mehrfach untersucht. So sieht man, was wem vorausgeht; eine Ursache ist damit aber noch nicht bewiesen."
+   },
+   "en": {
+    "titel": "Longitudinal study",
+    "slug": "longitudinal-study",
+    "kurz": "A study that examines the same people repeatedly over a long period. It shows what precedes what, but does not by itself prove a cause."
+   }
+  },
+  {
+   "schluessel": "kohortenstudie",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Kohortenstudie",
+    "slug": "kohortenstudie",
+    "kurz": "Eine Beobachtungsstudie, die eine Gruppe von Menschen über Jahre begleitet, etwa um zu sehen, wer später erkrankt. Sie zeigt Zusammenhänge, keine Ursachen."
+   },
+   "en": {
+    "titel": "Cohort study",
+    "slug": "cohort-study",
+    "kurz": "An observational study that follows a group of people over years, for example to see who later falls ill. It shows associations, not causes."
+   }
+  },
+  {
+   "schluessel": "mortalitaet",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Mortalität",
+    "slug": "mortalitaet",
+    "kurz": "Sterblichkeit: wie viele Menschen in einem Zeitraum sterben. In Studien meist als Sterberisiko einer Gruppe im Vergleich zu einer anderen angegeben."
+   },
+   "en": {
+    "titel": "Mortality",
+    "slug": "mortality",
+    "kurz": "How many people die within a given period. In studies usually given as the risk of death in one group compared with another."
+   }
+  },
+  {
+   "schluessel": "pareto-prinzip",
+   "status": "modell",
+   "quelle": "",
+   "de": {
+    "titel": "Pareto-Prinzip (80/20-Regel)",
+    "slug": "pareto-prinzip",
+    "kurz": "Faustregel, nach der ein kleiner Teil der Ursachen einen großen Teil der Wirkung erzeugt. Eine häufige Beobachtung, kein Naturgesetz; 80 und 20 sind nur Richtwerte."
+   },
+   "en": {
+    "titel": "Pareto principle (80/20 rule)",
+    "slug": "pareto-principle",
+    "kurz": "A rule of thumb that a small share of causes produces a large share of the effect. A common observation, not a law of nature; 80 and 20 are only rough figures."
+   }
+  },
+  {
+   "schluessel": "ironie",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Ironie",
+    "slug": "ironie",
+    "kurz": "Etwas sagen und erkennbar etwas anderes meinen, oft das Gegenteil. Verstanden wird sie nur, wenn der Zusammenhang den Widerspruch erkennen lässt."
+   },
+   "en": {
+    "titel": "Irony",
+    "slug": "irony",
+    "kurz": "Saying one thing while recognisably meaning something else, often the opposite. It is only understood when the context reveals the contradiction."
+   }
+  },
+  {
+   "schluessel": "sarkasmus",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Sarkasmus",
+    "slug": "sarkasmus",
+    "kurz": "Eine beißende, oft verletzende Form der Ironie, die sich gegen jemanden richtet."
+   },
+   "en": {
+    "titel": "Sarcasm",
+    "slug": "sarcasm",
+    "kurz": "A cutting, often hurtful form of irony aimed at someone."
+   }
+  },
+  {
+   "schluessel": "zynismus",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Zynismus",
+    "slug": "zynismus",
+    "kurz": "Eine Haltung, die Ideale und Motive anderer grundsätzlich anzweifelt oder verächtlich macht. Als Humor oft bitter und entwertend."
+   },
+   "en": {
+    "titel": "Cynicism",
+    "slug": "cynicism",
+    "kurz": "An attitude that fundamentally doubts or scorns other people's ideals and motives. As humour, often bitter and belittling."
+   }
+  },
+  {
+   "schluessel": "satire",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Satire",
+    "slug": "satire",
+    "kurz": "Eine Form, die Missstände, Macht oder Personen mit Übertreibung, Spott und Ironie kritisiert. Sie hat meist eine erkennbare Haltung."
+   },
+   "en": {
+    "titel": "Satire",
+    "slug": "satire-en",
+    "kurz": "A form that criticises abuses, power or people through exaggeration, mockery and irony. It usually has a recognisable stance."
+   }
+  },
+  {
+   "schluessel": "reaktanz",
+   "status": "theorie",
+   "quelle": "Brehm, 1966",
+   "de": {
+    "titel": "Reaktanz",
+    "slug": "reaktanz",
+    "kurz": "Innerer Widerstand, wenn wir unsere Freiheit eingeschränkt sehen, etwa durch Druck oder Verbote. Oft wollen wir dann gerade das Gegenteil."
+   },
+   "en": {
+    "titel": "Reactance",
+    "slug": "reactance",
+    "kurz": "Inner resistance when we feel our freedom is restricted, for example by pressure or bans. Often we then want precisely the opposite."
+   }
+  },
+  {
+   "schluessel": "selbstwirksamkeit",
+   "status": "fachbegriff",
+   "quelle": "Bandura, 1977",
+   "de": {
+    "titel": "Selbstwirksamkeit",
+    "slug": "selbstwirksamkeit",
+    "kurz": "Die Überzeugung, eine Aufgabe aus eigener Kraft bewältigen zu können. Sie beeinflusst, ob wir etwas anfangen und dranbleiben."
+   },
+   "en": {
+    "titel": "Self-efficacy",
+    "slug": "self-efficacy",
+    "kurz": "The belief that one can master a task through one's own efforts. It influences whether we start something and keep at it."
+   }
+  },
+  {
+   "schluessel": "emotionsregulation",
+   "status": "fachbegriff",
+   "quelle": "Gross, 1998",
+   "de": {
+    "titel": "Emotionsregulation",
+    "slug": "emotionsregulation",
+    "kurz": "Wie wir beeinflussen, welche Gefühle wir haben und wann und wie stark wir sie erleben und zeigen. Neubewertung ist eine der bekanntesten Strategien."
+   },
+   "en": {
+    "titel": "Emotion regulation",
+    "slug": "emotion-regulation",
+    "kurz": "How we influence which emotions we have, and when and how strongly we experience and express them. Reappraisal is one of the best-known strategies."
+   }
+  },
+  {
+   "schluessel": "coping",
+   "status": "fachbegriff",
+   "quelle": "Lazarus & Folkman, 1984",
+   "de": {
+    "titel": "Coping (Bewältigung)",
+    "slug": "coping",
+    "kurz": "Alles, was wir tun oder denken, um mit Belastungen umzugehen, etwa ein Problem angehen, Unterstützung suchen oder die Lage neu bewerten."
+   },
+   "en": {
+    "titel": "Coping",
+    "slug": "coping-en",
+    "kurz": "Everything we do or think to deal with strain, such as tackling a problem, seeking support or reassessing the situation."
+   }
+  },
+  {
+   "schluessel": "psychologische-sicherheit",
+   "status": "modell",
+   "quelle": "Edmondson, 1999",
+   "de": {
+    "titel": "Psychologische Sicherheit",
+    "slug": "psychologische-sicherheit",
+    "kurz": "Die geteilte Überzeugung in einem Team, dass man Fragen, Fehler und Ideen ansprechen kann, ohne bloßgestellt oder bestraft zu werden."
+   },
+   "en": {
+    "titel": "Psychological safety",
+    "slug": "psychological-safety",
+    "kurz": "A shared belief in a team that one can raise questions, mistakes and ideas without being embarrassed or punished."
+   }
+  },
+  {
+   "schluessel": "emergenz",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Emergenz",
+    "slug": "emergenz",
+    "kurz": "Wenn im Zusammenspiel vieler Teile Eigenschaften entstehen, die keines der Teile allein hat, etwa das Verhalten eines Schwarms oder eines Teams."
+   },
+   "en": {
+    "titel": "Emergence",
+    "slug": "emergence",
+    "kurz": "When properties arise from the interplay of many parts that none of the parts has on its own, such as the behaviour of a swarm or a team."
+   }
+  },
+  {
+   "schluessel": "systemintelligenz",
+   "status": "modell",
+   "quelle": "",
+   "de": {
+    "titel": "Adaptive Systemintelligenz",
+    "slug": "adaptive-systemintelligenz",
+    "kurz": "Die Fähigkeit eines Systems, etwa eines Gehirns, Teams oder einer Organisation, unter wechselnden Bedingungen Muster zu erkennen, Erwartungen anzupassen und handlungsfähig zu bleiben."
+   },
+   "en": {
+    "titel": "Adaptive systems intelligence",
+    "slug": "adaptive-systems-intelligence",
+    "kurz": "The ability of a system, such as a brain, a team or an organisation, to recognise patterns under changing conditions, adjust expectations and remain able to act."
+   }
+  },
+  {
+   "schluessel": "affiliativer-humor",
+   "status": "modell",
+   "quelle": "Martin et al., 2003",
+   "de": {
+    "titel": "Affiliativer Humor",
+    "slug": "affiliativer-humor",
+    "kurz": "Ein Humorstil, der verbindet: Witze und Leichtigkeit, die andere einbeziehen und Spannungen lösen."
+   },
+   "en": {
+    "titel": "Affiliative humour",
+    "slug": "affiliative-humour",
+    "kurz": "A humour style that connects: jokes and light-heartedness that include others and ease tension."
+   }
+  },
+  {
+   "schluessel": "selbststaerkender-humor",
+   "status": "modell",
+   "quelle": "Martin et al., 2003",
+   "de": {
+    "titel": "Selbststärkender Humor",
+    "slug": "selbststaerkender-humor",
+    "kurz": "Ein Humorstil, mit dem man auch schwierige Lagen mit humorvollem Abstand betrachtet und sich so selbst stabilisiert."
+   },
+   "en": {
+    "titel": "Self-enhancing humour",
+    "slug": "self-enhancing-humour",
+    "kurz": "A humour style for viewing even difficult situations with humorous distance and so steadying oneself."
+   }
+  },
+  {
+   "schluessel": "aggressiver-humor",
+   "status": "modell",
+   "quelle": "Martin et al., 2003",
+   "de": {
+    "titel": "Aggressiver Humor",
+    "slug": "aggressiver-humor",
+    "kurz": "Ein Humorstil, der auf Kosten anderer geht: verspotten, herabsetzen, bloßstellen."
+   },
+   "en": {
+    "titel": "Aggressive humour",
+    "slug": "aggressive-humour",
+    "kurz": "A humour style at others' expense: mocking, belittling, exposing."
+   }
+  },
+  {
+   "schluessel": "framing",
+   "status": "fachbegriff",
+   "quelle": "Tversky & Kahneman, 1981",
+   "de": {
+    "titel": "Framing",
+    "slug": "framing",
+    "kurz": "Wie eine Information dargestellt wird, beeinflusst, wie sie bewertet wird, auch wenn der Inhalt gleich bleibt."
+   },
+   "en": {
+    "titel": "Framing",
+    "slug": "framing-en",
+    "kurz": "How information is presented influences how it is judged, even when the content stays the same."
+   }
+  },
+  {
+   "schluessel": "verhaltensaktivierung",
+   "status": "fachbegriff",
+   "quelle": "Salamone & Correa, 2024",
+   "de": {
+    "titel": "Verhaltensaktivierung (Behavioral Activation)",
+    "slug": "verhaltensaktivierung",
+    "kurz": "In der Motivationsforschung die Bereitschaft, tatsächlich aktiv zu werden und Aufwand zu investieren. Dopamin spielt dabei eine wichtige Rolle."
+   },
+   "en": {
+    "titel": "Behavioural activation",
+    "slug": "behavioural-activation",
+    "kurz": "In motivation research, the readiness to actually become active and invest effort. Dopamine plays an important role in it."
+   }
+  },
+  {
+   "schluessel": "anreizwert",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Anreizwert (Incentive Value)",
+    "slug": "anreizwert",
+    "kurz": "Wie attraktiv uns ein mögliches Ergebnis erscheint. Er hängt nicht nur von der Belohnung selbst ab, sondern auch von unserem Zustand und unserer Deutung."
+   },
+   "en": {
+    "titel": "Incentive value",
+    "slug": "incentive-value",
+    "kurz": "How attractive a possible outcome seems to us. It depends not only on the reward itself but also on our state and our interpretation."
+   }
+  },
+  {
+   "schluessel": "remote-associates-test",
+   "status": "methode",
+   "quelle": "Mednick, 1962",
+   "de": {
+    "titel": "Remote Associates Test",
+    "slug": "remote-associates-test",
+    "kurz": "Ein Kreativitätstest: Zu drei Wörtern wird ein viertes gesucht, das zu allen passt, etwa zu „Hütte, Schweizer, Kuchen“ das Wort „Käse“."
+   },
+   "en": {
+    "titel": "Remote Associates Test",
+    "slug": "remote-associates-test-en",
+    "kurz": "A creativity test: for three words, find a fourth that fits all of them, for example 'cottage, Swiss, cake' and 'cheese'."
+   }
+  },
+  {
+   "schluessel": "kerzenproblem",
+   "status": "methode",
+   "quelle": "Duncker, 1945",
+   "de": {
+    "titel": "Kerzenproblem",
+    "slug": "kerzenproblem",
+    "kurz": "Eine klassische Denkaufgabe: Eine Kerze soll mit Streichhölzern und einer Schachtel Reißzwecken an der Wand befestigt werden. Die Lösung verlangt, die Schachtel als Halter zu sehen."
+   },
+   "en": {
+    "titel": "Candle problem",
+    "slug": "candle-problem",
+    "kurz": "A classic reasoning task: fix a candle to the wall using matches and a box of drawing pins. The solution requires seeing the box as a holder."
+   }
+  },
+  {
+   "schluessel": "konstrukt",
+   "status": "methode",
+   "quelle": "",
+   "de": {
+    "titel": "Konstrukt",
+    "slug": "konstrukt",
+    "kurz": "Eine nicht direkt beobachtbare Eigenschaft wie Intelligenz oder Humor, die die Forschung über Messungen, etwa Fragebögen, erschließt."
+   },
+   "en": {
+    "titel": "Construct",
+    "slug": "construct",
+    "kurz": "A property that cannot be observed directly, such as intelligence or humour, which research infers through measurements such as questionnaires."
+   }
+  },
+  {
+   "schluessel": "trait-state",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Trait und State",
+    "slug": "trait-und-state",
+    "kurz": "Trait meint ein stabiles Merkmal einer Person, etwa Heiterkeit als Charakterzug; State einen vorübergehenden Zustand, etwa heitere Laune im Moment."
+   },
+   "en": {
+    "titel": "Trait and state",
+    "slug": "trait-and-state",
+    "kurz": "A trait is a stable characteristic of a person, such as cheerfulness as part of character; a state is a passing condition, such as a cheerful mood at the moment."
    }
   }
  ]

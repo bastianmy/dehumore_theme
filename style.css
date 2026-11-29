@@ -3,7 +3,7 @@ Theme Name: De:Humore
 Theme URI: https://dehumore.com
 Author: Dr. Bastian Mayerhofer
 Description: Block-Theme für De:Humore. Dark Teal, Soft White, Lime, Peach und Indigo, Montserrat und Nunito (lokal eingebunden). Aus dem freigegebenen Prototyp (Übergabe 22.11.2026) erzeugt.
-Version: 0.4.7
+Version: 0.4.8
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
@@ -435,7 +435,8 @@ html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-b
 :root body .dh-bg-kopf b { font-family: var(--display); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); }
 :root body .dh-bg-st { font-family: var(--display); font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); background: var(--lime); border-radius: 5px; padding: 2px 6px; }
 :root body .dh-bg-q { color: #c4d7db; font-size: 13px; }
-:root body .dh-bg-box a { color: var(--peach); font-weight: 700; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
+:root body .dh-bg-box a { color: var(--peach) !important; background: none !important; font-weight: 700; font-size: 14px; text-decoration: underline; text-decoration-color: currentColor !important; text-decoration-thickness: 1.5px !important; text-underline-offset: 3px; align-self: flex-start; padding: 6px 0; }
+:root body .dh-bg-box a:hover { color: var(--lime) !important; }
 :root body .dh-bg-box a:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
 :root body .dh-bg-x { display: none; }
 @media (max-width: 720px) {

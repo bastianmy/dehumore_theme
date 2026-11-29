@@ -412,8 +412,8 @@
    "status": "modell",
    "quelle": "",
    "de": {
-    "titel": "Bayessches Denken",
-    "slug": "bayessches-denken",
+    "titel": "Bayesianisches Denken",
+    "slug": "bayesianisches-denken",
     "kurz": "Lernen als schrittweises Anpassen von Überzeugungen: Eine Vorannahme wird mit neuen Hinweisen verrechnet und je nach deren Stärke mehr oder weniger verändert."
    },
    "en": {
@@ -429,7 +429,7 @@
    "de": {
     "titel": "Prior (Vorannahme)",
     "slug": "prior",
-    "kurz": "Im bayesschen Denken die Annahme, mit der man in eine Situation geht, bevor neue Hinweise eintreffen. Ein starker Prior ändert sich nur bei starker Gegenevidenz."
+    "kurz": "Im bayesianischen Denken die Annahme, mit der man in eine Situation geht, bevor neue Hinweise eintreffen. Ein starker Prior ändert sich nur bei starker Gegenevidenz."
    },
    "en": {
     "titel": "Prior",

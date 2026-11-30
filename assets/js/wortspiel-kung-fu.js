@@ -56,6 +56,49 @@
 				'Kaninchen', 'Hamster', 'Wellensittich', 'Zebra', 'Schmetterling', 'Feuersalamander', 'Brillenbär', 'Hammerhai',
 				'Kofferfisch', 'Laubfrosch', 'Stinktier', 'Murmeltier', 'Rentier', 'Seestern']
 		},
+		/* Hinweise aufs Original für die Würfeltiere (redaktionell, kurz, familientauglich) */
+		poolClues: {
+			'Marienkäfer': { article: 'der', clues: ['ist rot mit schwarzen Punkten', 'krabbelt über Blätter', 'frisst Blattläuse'] },
+			'Goldfisch': { article: 'der', clues: ['ist orange', 'schwimmt im Glas', 'macht den Mund auf und zu'] },
+			'Tintenfisch': { article: 'der', clues: ['hat acht Arme', 'lebt im Meer', 'spritzt Tinte'] },
+			'Seepferdchen': { article: 'das', clues: ['lebt im Meer', 'hat einen Kopf wie ein Pferd', 'hält sich mit dem Schwanz fest'] },
+			'Regenwurm': { article: 'der', clues: ['ist lang und rosa', 'wohnt in der Erde', 'kommt raus, wenn es regnet'] },
+			'Faultier': { article: 'das', clues: ['hängt kopfüber im Baum', 'bewegt sich ganz langsam', 'schläft fast den ganzen Tag'] },
+			'Erdmännchen': { article: 'das', clues: ['steht auf zwei Beinen Wache', 'gräbt Gänge im Sand', 'lebt in einer großen Familie'] },
+			'Waschbär': { article: 'der', clues: ['hat eine schwarze Maske im Gesicht', 'hat einen geringelten Schwanz', 'durchwühlt nachts Mülltonnen'] },
+			'Nilpferd': { article: 'das', clues: ['ist groß und schwer', 'liegt gern im Wasser', 'hat ein riesiges Maul'] },
+			'Krokodil': { article: 'das', clues: ['ist grün', 'hat viele spitze Zähne', 'lauert im Fluss'] },
+			'Pinguin': { article: 'der', clues: ['ist schwarz und weiß', 'watschelt übers Eis', 'kann nicht fliegen, aber schwimmen'] },
+			'Giraffe': { article: 'die', clues: ['hat einen sehr langen Hals', 'hat braune Flecken', 'frisst Blätter ganz oben vom Baum'] },
+			'Hängebauchschwein': { article: 'das', clues: ['hat einen dicken Bauch', 'grunzt', 'wühlt mit der Nase in der Erde'] },
+			'Wildschwein': { article: 'das', clues: ['lebt im Wald', 'grunzt', 'wühlt mit dem Rüssel im Boden'] },
+			'Blauwal': { article: 'der', clues: ['ist das größte Tier der Welt', 'lebt im Meer', 'bläst eine Fontäne in die Luft'] },
+			'Grashüpfer': { article: 'der', clues: ['ist grün', 'springt sehr weit', 'zirpt auf der Wiese'] },
+			'Schnabeltier': { article: 'das', clues: ['hat einen Schnabel wie eine Ente', 'legt Eier', 'lebt in Australien'] },
+			'Maulwurf': { article: 'der', clues: ['wohnt unter der Erde', 'sieht ganz schlecht', 'macht Hügel auf der Wiese'] },
+			'Eichhörnchen': { article: 'das', clues: ['hat einen buschigen Schwanz', 'klettert auf Bäume', 'versteckt Nüsse'] },
+			'Fledermaus': { article: 'die', clues: ['fliegt nachts', 'schläft kopfüber', 'findet den Weg mit den Ohren'] },
+			'Seehund': { article: 'der', clues: ['hat Flossen und Schnurrhaare', 'liegt am Strand in der Sonne', 'schwimmt gut'] },
+			'Tyrannosaurus Rex': { article: 'der', clues: ['ist riesig und lebte vor langer Zeit', 'hat winzige Arme', 'hat große Zähne'] },
+			'Elefant': { article: 'der', clues: ['ist grau und groß', 'hat einen langen Rüssel', 'hat große Ohren'] },
+			'Flamingo': { article: 'der', clues: ['ist rosa', 'steht auf einem Bein', 'hat lange dünne Beine'] },
+			'Eisvogel': { article: 'der', clues: ['ist blau und orange', 'sitzt am Bach', 'taucht nach Fischen'] },
+			'Kuckuck': { article: 'der', clues: ['ruft seinen eigenen Namen', 'legt Eier in fremde Nester', 'wohnt in manchen Uhren'] },
+			'Kaninchen': { article: 'das', clues: ['hat lange Ohren', 'mümmelt Karotten', 'hoppelt'] },
+			'Hamster': { article: 'der', clues: ['ist klein und flauschig', 'stopft sich die Backen voll', 'rennt im Laufrad'] },
+			'Wellensittich': { article: 'der', clues: ['hat bunte Federn', 'wohnt im Vogelkäfig', 'zwitschert'] },
+			'Zebra': { article: 'das', clues: ['hat schwarze und weiße Streifen', 'sieht aus wie ein Pferd', 'lebt in Afrika'] },
+			'Schmetterling': { article: 'der', clues: ['hat bunte Flügel', 'war früher eine Raupe', 'fliegt von Blüte zu Blüte'] },
+			'Feuersalamander': { article: 'der', clues: ['ist schwarz mit gelben Flecken', 'lebt im feuchten Wald', 'kommt nach dem Regen raus'] },
+			'Brillenbär': { article: 'der', clues: ['hat helle Ringe um die Augen', 'lebt in Südamerika', 'klettert auf Bäume'] },
+			'Hammerhai': { article: 'der', clues: ['lebt im Meer', 'hat einen Kopf wie ein Hammer', 'hat eine Rückenflosse'] },
+			'Kofferfisch': { article: 'der', clues: ['ist eckig wie eine Kiste', 'schwimmt am Korallenriff', 'hat kleine Flossen'] },
+			'Laubfrosch': { article: 'der', clues: ['ist grün', 'klettert auf Blätter', 'quakt'] },
+			'Stinktier': { article: 'das', clues: ['ist schwarz mit weißem Streifen', 'hat einen buschigen Schwanz', 'stinkt fürchterlich, wenn es Angst hat'] },
+			'Murmeltier': { article: 'das', clues: ['wohnt in den Bergen', 'pfeift laut', 'schläft den ganzen Winter'] },
+			'Rentier': { article: 'das', clues: ['hat ein großes Geweih', 'lebt im hohen Norden', 'zieht den Schlitten vom Weihnachtsmann'] },
+			'Seestern': { article: 'der', clues: ['hat fünf Arme', 'liegt auf dem Meeresboden', 'hat die Form eines Sterns'] }
+		},
 
 		spices: [
 			{ id: 'absurdity', label: 'Absurd', question: 'Was würde dieses Tier niemals tun?' },
@@ -610,7 +653,7 @@
 	function hasUnd(t) { return en() ? /\s(and|or)\s/i.test(t) : /\s(und|oder)\s/i.test(t); }
 	/* composeRiddle: Teile des Rätsels mit Trennern, ohne doppeltes „und“.
 	   Liefert [{text, kind}] – kind 'o' (Original), 'h' (Neues) oder null (Trenner). */
-	function composeRiddle(originalClues, hiddenClues, opener) {
+	function composeRiddle(originalClues, hiddenClues, opener, hidFirst) {
 		var seen = {}, items = [];
 		function add(list, kind) {
 			(list || []).forEach(function (raw) {
@@ -619,7 +662,7 @@
 				seen[key] = true; items.push({ text: t, kind: kind });
 			});
 		}
-		add(originalClues, 'o'); add(hiddenClues, 'h');
+		if (hidFirst) { add(hiddenClues, 'h'); add(originalClues, 'o'); } else { add(originalClues, 'o'); add(hiddenClues, 'h'); }
 		if (!items.length) return [];
 		var n = items.length, lastHasUnd = hasUnd(items[n - 1].text);
 		if (n > 1 && !lastHasUnd && hasUnd(items[n - 2].text)) {
@@ -636,8 +679,8 @@
 		return out;
 	}
 	/* buildRiddle: Originalhinweise zuerst, dann versteckte Hinweise (2+1-Heuristik). */
-	function buildRiddle(originalClues, hiddenClues, opener) {
-		return composeRiddle(originalClues, hiddenClues, opener).map(function (p) { return p.text; }).join('');
+	function buildRiddle(originalClues, hiddenClues, opener, hidFirst) {
+		return composeRiddle(originalClues, hiddenClues, opener, hidFirst).map(function (p) { return p.text; }).join('');
 	}
 	/* cleanRiddleText: selbst formuliertes Rätsel – großer Anfang, genau ein Fragezeichen. */
 	function cleanRiddleText(t) {
@@ -697,7 +740,7 @@
 	var REVISION = {
 		similar: { step: 2, text: 'Klingt es zu anders? Geh zurück zu den Ideen und verändere weniger: nur einen Laut tauschen oder einen dazunehmen.' },
 		different: { step: 4, text: 'Das neue Bild ist noch blass? Überlegt, was dieses Tier tut, wo es ist und was daran seltsam ist.' },
-		spice: { step: 4, text: 'Es fehlt Würze? Probiert eine andere Zutat: übertreiben, vermenschlichen oder etwas tun lassen, was das Tier nie tun würde.' },
+		spice: { step: 2, text: 'Es fehlt Würze? Sammelt noch eine andere Wortschöpfung. Oft steckt in einem anderen Laut ein frecheres Bild.' },
 		hidden: { step: 5, text: 'Zu leicht oder zu schwer? Dreh am versteckten Hinweis: etwas allgemeiner, wenn alle sofort raten, etwas deutlicher, wenn niemand drauf kommt.' }
 	};
 	var REVISION_EN = {
@@ -900,13 +943,13 @@
 		function filled(arr) { return arr.map(function (c) { return E.cleanClue(c.t); }).filter(Boolean); }
 		function activeOrig() { return filled(S.orig); }
 		function activeHid() { return filled(S.hid); }
-		function builtRiddle() { return E.buildRiddle(activeOrig(), activeHid()); }
-		function riddleOf(w) { return w.riddleOwn ? E.cleanRiddleText(w.riddleText) : E.buildRiddle(activeOrig(), filled(w.hid || [])); }
+		function builtRiddle() { return E.buildRiddle(activeOrig(), activeHid(), null, S.hidFirst); }
+		function riddleOf(w) { return w.riddleOwn ? E.cleanRiddleText(w.riddleText) : E.buildRiddle(activeOrig(), filled(w.hid || []), null, !!w.hidFirst); }
 		function currentRiddle() { return riddleOf(S); }
 
 		/* Mehrere Ideen: Bild und Rätsel gehören zur jeweiligen Wortschöpfung */
-		var WORK = ['scene', 'sceneWas', 'sceneWo', 'spices', 'showVariants', 'hid', 'showHidSuggest', 'riddleOwn', 'riddleText', 'ratings', 'ladder'];
-		function blankWork() { return { scene: '', sceneWas: '', sceneWo: '', spices: [], showVariants: false, hid: slots([], 1), showHidSuggest: false, riddleOwn: false, riddleText: '', ratings: {}, ladder: 2 }; }
+		var WORK = ['hidFirst', 'scene', 'sceneWas', 'sceneWo', 'spices', 'showVariants', 'hid', 'showHidSuggest', 'riddleOwn', 'riddleText', 'ratings', 'ladder'];
+		function blankWork() { return { hidFirst: false, scene: '', sceneWas: '', sceneWo: '', spices: [], showVariants: false, hid: slots([], 1), showHidSuggest: false, riddleOwn: false, riddleText: '', ratings: {}, ladder: 2 }; }
 		function ideaById(id) { for (var i = 0; i < S.ideas.length; i++) if (S.ideas[i].id === id) return S.ideas[i]; return null; }
 		function saveWork() { var i = chosenIdea(); if (!i) return; i.work = {}; WORK.forEach(function (k) { i.work[k] = S[k]; }); }
 		function loadWork(id) {
@@ -956,9 +999,15 @@
 			if (arr.length < MAX_SLOTS[kind]) { arr.push({ t: t }); return arr.length - 1; }
 			arr[arr.length - 1].t = t; return arr.length - 1;
 		}
+		function poolEntry(w) {
+			var P = D.poolClues || {}, lw = String(w || '').toLowerCase();
+			for (var k in P) if (k.toLowerCase() === lw) return P[k];
+			return null;
+		}
+		function poolArt(w) { var e = poolEntry(w); return e ? e.article : ''; }
+		function poolCl(w) { var e = poolEntry(w); return e ? e.clues.slice() : []; }
 		function sceneOf(w) {
-			if (w.scene.trim()) return w.scene.trim();
-			return [w.sceneWas.trim(), w.sceneWo.trim()].filter(Boolean).join(', ');
+			return (w.scene || '').trim();
 		}
 		function sceneText() { return sceneOf(S); }
 		function hasWork() { return !!(S.animal || S.ideas.length); }
@@ -1390,39 +1439,20 @@
 			var a = S.animal, i = chosenIdea();
 			if (!i) return head(4) + '<p>Wählt zuerst eine Idee. ' + btn('Zu Schritt 3', 'goto', { cls: 'wkf-btn--text', val: 3 }) + '</p>';
 			var c = i.curated;
-			var chips = D.spices.map(function (sp) {
-				var on = S.spices.indexOf(sp.id) !== -1;
-				return '<button type="button" class="wkf-chip' + (on ? ' is-on' : '') + '" aria-pressed="' + on + '" data-act="spice" data-val="' + sp.id + '">' + esc(sp.label) + '</button>';
-			}).join('');
-			var qs = S.spices.map(function (id) { var sp = spice(id); return '<li><b>' + esc(sp.label) + ':</b> ' + esc(sp.question) + '</li>'; }).join('');
-			var variants = '';
-			if (c && (c.sceneVariants || c.scene)) {
-				if (S.showVariants) {
-					var v = (c.sceneVariants || []).slice();
-					if (c.scene) v.unshift({ spice: null, text: c.scene });
-					variants = '<div class="wkf-lab"><p class="wkf-lab-k">Würze-Labor · gleiche Wortschöpfung, andere Szenen</p><p class="wkf-small">Welche gefällt euch am besten? Und warum? Nicht jede ist gleich gut.</p><ul>' + v.map(function (x, k) {
-						return '<li><span class="wkf-lab-t">' + (x.spice ? '<span class="wkf-chip is-on wkf-chip--mini">' + esc(spice(x.spice).label) + '</span> ' : '') + esc(x.text) + '</span>' + btn('Übernehmen', 'take-scene', { cls: 'wkf-btn--small wkf-btn--ghost', val: k }) + '</li>';
-					}).join('') + '</ul></div>';
-					S._variants = v;
-				} else {
-					variants = '<p>' + btn('Beispiel-Szenen zeigen', 'show-variants', { cls: 'wkf-btn--ghost wkf-btn--small' }) + ' <span class="wkf-small wkf-muted">Erst selbst überlegen lohnt sich.</span></p>';
-				}
-			}
-			return head(4) + ideaSwitch() + ('<p class="wkf-lead">Stellt euch ' + (a.article ? esc(a.article) + ' ' : '') + '<b>' + esc(i.word) + '</b> genau vor. Was macht dieses Tier gerne, und was ist daran seltsam?</p>') +
+			var ex = c && c.hiddenClues && c.hiddenClues[0];
+			return head(4) + ideaSwitch() + '<p class="wkf-lead">Was macht <b>' + esc(i.word) + '</b>? Ein kurzer Satz reicht. Er wird gleich zum versteckten Hinweis im Rätsel.</p>' +
 				'<div class="wkf-chosen"><span class="wkf-chosen-w">' + marked(a.original, i.word) + '</span></div>' +
-				'<div class="wkf-field"><label for="' + uid + '-was">Was macht das Tier gerne?</label><input id="' + uid + '-was" class="wkf-input" data-in="sceneWas" value="' + esc(S.sceneWas) + '" placeholder="z. B. jodelt den ganzen Tag auf dem Berggipfel" maxlength="120"></div>' +
-				'<div class="wkf-spices"><p class="wkf-sub">Würze dazugeben <span class="wkf-small wkf-muted">(mehrere möglich)</span></p><div class="wkf-chips">' + chips + '</div>' + (qs ? '<ul class="wkf-spice-q">' + qs + '</ul>' : '') + '</div>' +
-				'<div class="wkf-field"><label for="' + uid + '-scene">Eure Szene in einem Satz</label><textarea id="' + uid + '-scene" class="wkf-input wkf-ta" data-in="scene" rows="3" maxlength="280" placeholder="Was passiert? Was ist daran komisch?">' + esc(S.scene) + '</textarea></div>' +
-				variants +
+				'<div class="wkf-field"><label for="' + uid + '-was">Was macht das Tier?</label><input id="' + uid + '-was" class="wkf-input" data-in="sceneWas" value="' + esc(S.sceneWas) + '" placeholder="z. B. jodelt den ganzen Tag auf dem Berggipfel" maxlength="120"></div>' +
+				(ex ? (S.showVariants ? '<p class="wkf-small">Unser Beispiel: „' + esc(ex) + '“ ' + btn('Übernehmen', 'take-was', { cls: 'wkf-btn--small wkf-btn--ghost' }) + '</p>' : '<p>' + btn('Beispiel zeigen', 'show-variants', { cls: 'wkf-btn--ghost wkf-btn--small' }) + ' <span class="wkf-small wkf-muted">Erst selbst überlegen lohnt sich.</span></p>') : '') +
 				'<p class="wkf-row">' + btn('Doch eine andere Idee nehmen', 'goto', { cls: 'wkf-btn--text', val: 3, iconL: ICON.zurueck }) + '</p>' +
-				tipp('Hier darf gemalt werden. Ein schnelles Bild auf Papier hilft oft mehr als jedes Wort. Frag: „Was würde dieses Tier niemals tun?“ Oder: „Was macht es, das uns selbst nervt?“');
+				tipp('Fürs Rätsel reicht eine Sache, die das Tier macht. Ausmalen, übertreiben und Geschichten erfinden kommt danach, am Ende.');
 		}
 
 		function step5() {
 			var a = S.animal, i = chosenIdea();
 			if (!i) return head(5) + '<p>Wählt zuerst eine Idee. ' + btn('Zu Schritt 3', 'goto', { cls: 'wkf-btn--text', val: 3 }) + '</p>';
 			var c = i.curated;
-			var PH = { orig: ['z. B. hat …', 'z. B. lebt …', 'z. B. kann …', 'z. B. ist …'], hid: ['ohne „' + newPart(i.word) + '“ zu sagen', 'noch ein leiser Hinweis', 'noch einer'] };
+			var PH = { orig: ['z. B. hat …', 'z. B. lebt …', 'z. B. kann …', 'z. B. ist …'], hid: [newPart(i.word).length < 3 ? 'z. B. macht …' : 'ohne „' + newPart(i.word) + '“ zu sagen', 'noch ein leiser Hinweis', 'noch einer'] };
 			var LBL = { orig: 'Hinweis aufs Original', hid: 'Hinweis aufs Neue' };
 			function clueList(arr, kind) {
 				var list = '<ol class="wkf-slots" data-ref="slots-' + kind + '">' + arr.map(function (cl, k) {
@@ -1449,12 +1479,13 @@
 				}
 				if (!S.showHidSuggest) hidSuggest = '<p>' + btn(c.ladder ? 'Hinweis-Labor öffnen' : 'Vorschlag zeigen', 'show-hid', { cls: 'wkf-btn--ghost wkf-btn--small' }) + '</p>';
 			}
-			return head(5) + ideaSwitch() + ('<p class="wkf-lead">Ein gutes Rätsel führt erst zum echten Tier und bereitet dann leise das Neue vor. Schreibt jeden Hinweis so, als ginge der Satz mit „Was …“ los: <i>hat …, ist …, lebt …, kann …</i> Satzzeichen und „und“ setzt das Rätsel selbst.</p>' + (pickedIdeas().length > 1 ? '<p class="wkf-small wkf-muted">Die Hinweise aufs Original gelten für alle eure Ideen, der versteckte Hinweis gehört nur zu ' + esc(i.word) + '.</p>' : '')) +
-				'<div class="wkf-build2">' +
-				'<section class="wkf-cgroup wkf-cgroup--o" aria-labelledby="' + uid + '-go"><h3 id="' + uid + '-go"><i></i>Führt zum Original</h3><p class="wkf-small">Zwei Hinweise: Woran erkennt man ' + esc(a.article ? a.article + ' ' : '') + esc(a.original) + '?</p>' + clueList(S.orig, 'orig') + origSuggest + '</section>' +
-				'<section class="wkf-cgroup wkf-cgroup--h" aria-labelledby="' + uid + '-gh"><h3 id="' + uid + '-gh"><i></i>Bereitet das Neue vor</h3><p class="wkf-small">Ein Hinweis auf <b>' + esc(newPart(i.word)) + '</b>, ohne das Wort zu sagen.</p>' + clueList(S.hid, 'hid') + hidSuggest + '</section>' +
+			return head(5) + ideaSwitch() + ('<p class="wkf-lead">' + (S.hidFirst ? 'Umgedreht geht es auch: Erst kommt leise das Neue, zum Schluss führt das Rätsel zum echten Tier.' : 'Ein gutes Rätsel führt erst zum echten Tier und bereitet dann leise das Neue vor.') + ' Schreibt jeden Hinweis so, als ginge der Satz mit „Was …“ los: <i>hat …, ist …, lebt …, kann …</i> Satzzeichen und „und“ setzt das Rätsel selbst.</p>' + (pickedIdeas().length > 1 ? '<p class="wkf-small wkf-muted">Die Hinweise aufs Original gelten für alle eure Ideen, der versteckte Hinweis gehört nur zu ' + esc(i.word) + '.</p>' : '')) +
+				'<div class="wkf-build2' + (S.hidFirst ? ' is-swapped' : '') + '">' +
+				'<section class="wkf-cgroup wkf-cgroup--o" aria-labelledby="' + uid + '-go"><h3 id="' + uid + '-go"><i></i>Führt zum Original</h3><p class="wkf-small">Zwei Hinweise, die zu <b>' + esc(a.original) + '</b> führen.</p>' + clueList(S.orig, 'orig') + origSuggest + '</section>' +
+				'<section class="wkf-cgroup wkf-cgroup--h" aria-labelledby="' + uid + '-gh"><h3 id="' + uid + '-gh"><i></i>Bereitet das Neue vor</h3><p class="wkf-small">' + (newPart(i.word).length < 3 ? 'Ein Hinweis darauf, was <b>' + esc(i.word) + '</b> macht.' : 'Ein Hinweis auf <b>' + esc(newPart(i.word)) + '</b>, ohne das Wort zu sagen.') + '</p>' + clueList(S.hid, 'hid') + hidSuggest + '</section>' +
 				'</div>' +
-				'<div class="wkf-preview"><p class="wkf-sub">Euer Rätsel</p><div data-ref="riddle-out">' + riddleOut() + '</div>' +
+				'<div class="wkf-preview"><div class="wkf-prev-h"><p class="wkf-sub">Euer Rätsel</p>' + (S.riddleOwn ? '' : btn('Reihenfolge tauschen', 'swap-order', { cls: 'wkf-btn--text wkf-btn--small', iconL: ICON.tausch, pressed: !!S.hidFirst })) + '</div>' +
+				'<div data-ref="riddle-out">' + riddleOut() + '</div>' +
 				'<label class="wkf-switch"><input type="checkbox" data-act="riddle-own"' + (S.riddleOwn ? ' checked' : '') + '><span>Selbst formulieren</span></label>' +
 				(S.riddleOwn ? '<label class="wkf-sr" for="' + uid + '-rt">Rätsel selbst formulieren</label><textarea id="' + uid + '-rt" class="wkf-input wkf-ta" data-in="riddleText" rows="3" maxlength="300">' + esc(S.riddleText) + '</textarea>' : '') +
 				'<div data-ref="riddle-checks">' + riddleChecks() + '</div></div>' +
@@ -1468,7 +1499,7 @@
 			var r = currentRiddle();
 			if (!r) return '<p class="wkf-empty">Tragt oben eure Hinweise ein, das Rätsel entsteht hier.</p>';
 			if (S.riddleOwn) return '<p class="wkf-riddle wkf-riddle--sm">' + esc(r) + '</p>';
-			return '<p class="wkf-riddle wkf-riddle--sm">' + E.composeRiddle(activeOrig(), activeHid()).map(function (p) {
+			return '<p class="wkf-riddle wkf-riddle--sm">' + E.composeRiddle(activeOrig(), activeHid(), null, S.hidFirst).map(function (p) {
 				return p.kind ? '<span class="wkf-cl wkf-cl--' + p.kind + '">' + esc(p.text) + '</span>' : esc(p.text);
 			}).join('') + '</p>';
 		}
@@ -1495,7 +1526,6 @@
 				['similar', 'Klingt ähnlich?', 'Hört man ' + a.original + ' noch heraus?'],
 				['different', 'Denkt anders?', 'Entsteht ein neues, überraschendes Bild?'],
 				['spice', 'Hat Würze?', 'Ist etwas Absurdes, Freches oder Bekanntes dabei?'],
-				['hidden', 'Versteckt und lösbar?', 'Bleibt die Pointe geheim und ist trotzdem zu erraten?']
 			];
 			var rows = qs.map(function (q) {
 				var v = S.ratings[q[0]];
@@ -1503,6 +1533,10 @@
 				for (var k = 1; k <= 5; k++) dots += '<button type="button" class="wkf-r' + (v >= k ? ' is-on' : '') + '" data-act="rate" data-val="' + q[0] + '|' + k + '" aria-pressed="' + (v === k) + '" aria-label="' + esc(q[1]) + ' ' + k + ' von 5"></button>';
 				return '<li class="wkf-rate"><div><b>' + esc(q[1]) + '</b><span>' + esc(q[2]) + '</span></div><div class="wkf-rdots" role="group" aria-label="' + esc(q[1]) + '"><span class="wkf-rl">wenig</span>' + dots + '<span class="wkf-rl">sehr</span></div></li>';
 			}).join('');
+			var g = S.ratings.guessed;
+			rows += '<li class="wkf-rate"><div><b>Konntest du es erraten?</b></div><div class="wkf-row" role="group" aria-label="Konntest du es erraten?">' +
+				btn('Ja', 'rate-yn', { cls: 'wkf-btn--small wkf-btn--ghost' + (g === 'yes' ? ' is-on' : ''), val: 'yes', pressed: g === 'yes' }) +
+				btn('Nein', 'rate-yn', { cls: 'wkf-btn--small wkf-btn--ghost' + (g === 'no' ? ' is-on' : ''), val: 'no', pressed: g === 'no' }) + '</div></li>';
 			var hints = E.getRevisionHints(S.ratings);
 			var hintHtml = hints.length ? '<ul class="wkf-rev">' + hints.map(function (h) { return '<li><span>' + esc(h.text) + '</span>' + btn('Zu Schritt ' + h.step, 'goto', { cls: 'wkf-btn--text', val: h.step, icon: ICON.pfeil }) + '</li>'; }).join('') + '</ul>' : '';
 			var list = pickedIdeas(), nx = nextPicked();
@@ -1519,7 +1553,9 @@
 				'<div class="wkf-row">' + btn('Verdeckt spielen', 'play-own', { cls: 'wkf-btn--peach', iconL: ICON.auge }) + btn('Rätsel kopieren', 'copy', { cls: 'wkf-btn--ghost', iconL: ICON.kopie }) + '</div><p class="wkf-small" data-ref="copyinfo" aria-live="polite"></p>' +
 				'<div class="wkf-cardbox"><p class="wkf-sub">Rätselkarte <span class="wkf-small wkf-muted">Rätsel vorn, Auflösung auf dem Kopf. Zum Ausdrucken, Verschicken oder fürs Witzbuch. Im PDF ist der Link klickbar.</span></p><div class="wkf-row">' + btn('Karte als Bild', 'card-dl', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + btn('Als PDF', 'card-pdf', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + (CAN_SHARE ? btn('Teilen', 'card-share', { cls: 'wkf-btn--ghost' }) : '') + '</div><p class="wkf-small" data-ref="cardinfo" aria-live="polite"></p></div></div>' + multi +
 				'<div class="wkf-selfcheck"><p class="wkf-sub">Wie gut sitzt es? <span class="wkf-small wkf-muted">Freiwillig. Eure eigene Einschätzung, kein Punktestand.</span></p><ul class="wkf-rates">' + rows + '</ul>' + hintHtml + '</div>' +
-				'<div class="wkf-after"><div><p class="wkf-sub">Und dann?</p><p class="wkf-small">Erzählt das Rätsel beim Abendessen, malt die ' + esc(i.word) + ' oder schreibt es in euer Witzbuch. Danach tauschen: Jetzt erfindet die andere Person.</p></div>' +
+				'<div class="wkf-after"><div><p class="wkf-sub">Danach weiterspinnen</p><p class="wkf-small">Das Rätsel steht. Jetzt darf es wild werden: Malt ' + esc(i.word) + ', erfindet eine kleine Geschichte dazu oder schreibt alles ins Witzbuch.</p>' +
+				'<ul class="wkf-spin">' + ['absurdity', 'exaggeration', 'anthropomorphism'].map(function (id) { var sp = spice(id); return sp ? '<li><b>' + esc(sp.label) + ':</b> ' + esc(sp.question) + '</li>' : ''; }).join('') + '</ul>' +
+				'<p class="wkf-small">Und dann tauschen: Jetzt erfindet die andere Person.</p></div>' +
 				btn('Rollen tauschen: neue Runde', 'swap', { cls: 'wkf-btn--dark', iconL: ICON.tausch }) + '</div>';
 		}
 
@@ -1746,6 +1782,7 @@
 			}
 		}
 		function go(step) {
+			if (step === 5 && S.sceneWas && S.sceneWas.trim() && !filled(S.hid).length) { S.hid[0].t = E.cleanClue(S.sceneWas); saveWork(); }
 			S.step = step; S.maxStep = Math.max(S.maxStep, step);
 			render(true);
 		}
@@ -1825,6 +1862,8 @@
 					render(); refocus('[data-act="spice"][data-val="' + val + '"]'); break;
 				case 'show-variants': S.showVariants = true; render(); break;
 				case 'take-scene': S.scene = S._variants[+val].text; render(); refocus('#' + uid + '-scene'); break;
+				case 'take-was': var tw = chosenIdea(); if (tw && tw.curated && tw.curated.hiddenClues) { S.sceneWas = tw.curated.hiddenClues[0]; render(); refocus('#' + uid + '-was'); } break;
+				case 'swap-order': S.hidFirst = !S.hidFirst; render(); refocus('[data-act="swap-order"]'); say(S.hidFirst ? 'Umgedreht: erst das Neue, dann das Original.' : 'Wieder: erst das Original, dann das Neue.'); break;
 				case 'slot-add':
 					if (S[val].length < MAX_SLOTS[val]) S[val].push({ t: '' });
 					render(); refocus('#' + uid + '-' + val + (S[val].length - 1)); say('Neues Feld für einen Hinweis.'); break;
@@ -1840,6 +1879,7 @@
 					S.riddleOwn = el.checked;
 					if (S.riddleOwn && !S.riddleText) S.riddleText = builtRiddle();
 					render(); if (S.riddleOwn) refocus('#' + uid + '-rt'); break;
+				case 'rate-yn': S.ratings.guessed = S.ratings.guessed === val ? null : val; render(); refocus('[data-act="rate-yn"][data-val="' + val + '"]'); break;
 				case 'rate':
 					parts = val.split('|');
 					S.ratings[parts[0]] = S.ratings[parts[0]] === +parts[1] ? null : +parts[1];
@@ -1877,7 +1917,7 @@
 			do { w = pool[Math.floor(Math.random() * pool.length)]; } while (w === cur && pool.length > 1);
 			var known = E.findAnimalByWord(D, w);
 			if (known) setAnimal({ id: known.id, original: known.original, article: known.article, segments: known.segments, originalClues: known.originalClues });
-			else setAnimal({ id: null, original: w, article: '', segments: E.segment(w), originalClues: [] });
+			else setAnimal({ id: null, original: w, article: poolArt(w), segments: E.segment(w), originalClues: poolCl(w) });
 			S.ownAnimal = known ? '' : w;
 			S.rolled = true;
 			S.maxStep = 2;
@@ -1893,7 +1933,7 @@
 			w = cap(w);
 			var known = E.findAnimalByWord(D, w);
 			if (known) { handle('animal', known.id); return; }
-			setAnimal({ id: null, original: w, article: '', segments: E.segment(w), originalClues: [] });
+			setAnimal({ id: null, original: w, article: poolArt(w), segments: E.segment(w), originalClues: poolCl(w) });
 			S.rolled = false;
 			go(2);
 		}

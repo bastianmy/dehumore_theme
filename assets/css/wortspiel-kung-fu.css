@@ -537,3 +537,10 @@ html.wkf-noscroll, html.wkf-noscroll body { overflow: hidden; }
 .wkf .wkf-sk:hover, .wkf .wkf-sk.is-on { background: var(--wkf-paper); border-color: var(--wkf-paper); color: var(--wkf-ink); }
 .wkf .wkf-sk:focus-visible { outline: 3px solid var(--wkf-peach); outline-offset: 2px; }
 .wkf .wkf-sk-ends { display: flex; justify-content: space-between; font-size: 13px; color: rgba(254, 244, 238, .75); }
+
+/* Rätsel: Reihenfolge tauschen, Weiterspinnen */
+.wkf .wkf-build2.is-swapped .wkf-cgroup--h { order: -1; }
+.wkf .wkf-prev-h { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
+.wkf .wkf-prev-h .wkf-sub { margin: 0; }
+.wkf .wkf-spin { margin: 8px 0 10px; padding-left: 18px; display: grid; gap: 4px; font-size: 15px; }
+.wkf .wkf-btn--ghost.is-on { background: var(--wkf-ink); border-color: var(--wkf-ink); color: var(--wkf-paper); }

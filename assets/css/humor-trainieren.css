@@ -194,3 +194,18 @@ html:not(.js) .dh-voice .mk { --s1: 1; --s2: 1; }
 :root body .tr-tip-box b { display: block; font-family: var(--display); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); margin-bottom: 4px; }
 :root body .tr-tip:hover .tr-tip-box, :root body .tr-tip:focus-within .tr-tip-box, :root body .tr-tip.is-open .tr-tip-box { opacity: 1; visibility: visible; transform: none; }
 :root body .tr-tip-box::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+
+/* Teaser Wortspiel-Kung-Fu */
+:root body .tr-wkf-sec { padding-top: clamp(48px, 6vw, 80px); }
+:root body .tr-wkf { background: var(--lime); border-radius: 20px; padding: clamp(28px, 5vw, 64px); display: grid; grid-template-columns: 7fr 5fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+:root body .tr-wkf-txt { display: flex; flex-direction: column; gap: 18px; }
+:root body .tr-wkf-txt > * { margin: 0; }
+:root body .tr-wkf-card { background: var(--paper); border: 2px solid var(--ink); border-radius: 14px; padding: 26px 26px 22px; box-shadow: 8px 8px 0 var(--peach); transform: rotate(-1.5deg); display: flex; flex-direction: column; gap: 12px; }
+:root body .tr-wkf-card p { margin: 0; }
+:root body .tr-wkf-card .k { font-family: var(--display); font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+:root body .tr-wkf-card .q { font-family: var(--display); font-weight: 800; font-size: clamp(20px, 2.2vw, 26px); line-height: 1.3; color: var(--ink); }
+:root body .tr-wkf-card .a { font-size: 15px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 10px; }
+@media (max-width: 820px) {
+	:root body .tr-wkf { grid-template-columns: 1fr; }
+	:root body .tr-wkf-card { transform: rotate(-1deg); margin-right: 8px; }
+}

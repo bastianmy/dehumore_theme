@@ -66,6 +66,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 					<p>Viele Wörter und Sätze haben neben ihrer naheliegenden Lesart noch eine zweite, versteckte. Im Alltag fällt das kaum auf, weil wir automatisch die naheliegende Bedeutung wählen. Wer Mehrdeutigkeiten bewusst bemerkt, sammelt Material für überraschende Verbindungen, das gleiche Prinzip, mit dem viele Wortspiele und Witze arbeiten.</p>
 					<div class="tr-imp-note"><b><svg class="tr-pen" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 7l3 3" stroke="currentColor" stroke-width="2"/></svg>Notier dir</b>Einen Satz, den du heute gehört oder gesagt hast, dazu die naheliegende und eine versteckte Lesart.<i class="tr-lines" aria-hidden="true"></i></div>
 					<p class="tr-imp-bsp dh-voice" data-voice><span class="mk">„Ich hab den Faden verloren.“ Naheliegend: im Gespräch.</span> <span class="mk pt">Versteckt: beim Teebeutel, der jetzt in der Tasse schwimmt.</span></p>
+					<p class="tr-imp-fine">Mit Kindern spielerisch üben: <a href="/wortspiel-kung-fu/">Wortspiel-Kung-Fu</a></p>
 				</li>
 				<li class="tr-imp-card">
 					<span class="tr-imp-nr n3" aria-hidden="true">3</span>
@@ -79,6 +80,22 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<div class="tr-imp-foot">
 				<p class="dh-voice" data-voice><span class="mk">Eine Notiz ist noch keine Pointe.</span> <span class="mk pt">Sie ist Material für später und vor allem Training für deine mentale Flexibilität.</span></p>
 				<a class="dh-link" href="/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/">Mehr zum Training lesen</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="dh-wrap tr-wkf-sec" aria-labelledby="h-wkf">
+		<div class="tr-wkf dh-rise">
+			<div class="tr-wkf-txt">
+				<p class="dh-kicker">Übung zum Ausprobieren · auch mit Kindern</p>
+				<h2 class="dh-h2" id="h-wkf">Wortspiel‑Kung‑Fu: ein Laut anders, ein ganz neues Tier.</h2>
+				<p>Mehrdeutigkeit lässt sich auch spielerisch trainieren. Aus der Vogelspinne wird die Jodelspinne, aus dem Eisbären der Fleißbär. Ihr verändert einen Laut, überlegt, was das neue Tier macht, und baut daraus ein Rätsel. Dauert ein paar Minuten und klappt am Küchentisch genauso wie im Klassenzimmer.</p>
+				<div class="dh-actions"><a class="dh-btn" href="/wortspiel-kung-fu/">Zur Übung</a></div>
+			</div>
+			<div class="tr-wkf-card" aria-hidden="true">
+				<p class="k">Welches Tier steckt hier drin?</p>
+				<p class="q">„Was chillt am Strand, ist mega cool und macht piep, piep, piep?“</p>
+				<p class="a">Auflösung in der Übung</p>
 			</div>
 		</div>
 	</section>
@@ -171,7 +188,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<h2 class="dh-h2 dh-rise" id="h-offers">Humor praktisch erkunden</h2>
 		</div>
 		<div class="tr-offers">
-			<article class="tr-offer dh-rise"><h3>Übungen für den Alltag</h3><p>Drei kurze Reflexionsimpulse, um humorvolle Möglichkeiten bewusster wahrzunehmen und Perspektiven zu wechseln.</p><a class="dh-link" href="#impulse">Zu den Impulsen</a></article>
+			<article class="tr-offer dh-rise"><h3>Übungen für den Alltag</h3><p>Drei kurze Reflexionsimpulse, um humorvolle Möglichkeiten bewusster wahrzunehmen und Perspektiven zu wechseln. Dazu Wortspiel-Kung-Fu, die Rätselübung für Familie und Schule.</p><a class="dh-link" href="#impulse">Zu den Impulsen</a></article>
 			<article class="tr-offer dh-rise"><h3>Coaching</h3><p>Individuelle Begleitung für Menschen, die ihren eigenen Umgang mit Humor erkunden und an konkreten Situationen arbeiten möchten.</p><a class="dh-link" href="https://calendar.app.google/uagqHNJ56Vd2u1ma7" target="_blank" rel="noopener">Coaching anfragen</a></article>
 			<article class="tr-offer dark dh-rise"><h3>Trainings und Workshops</h3><p>Formate für Teams und Organisationen, die Humor in Führung, Kommunikation, Zusammenarbeit oder Präsentationen reflektieren und praktisch erproben möchten.</p><a class="dh-link" href="/humor-in-organisationen/">Humortraining für Organisationen ansehen</a></article>
 		</div>

@@ -152,6 +152,7 @@ function dehumore_seite() {
 		array( 'humor-in-organisationen', true, dehumore_ist_seite( 'humor-in-organisationen' ) ),
 		array( 'ueber', true, dehumore_ist_seite( 'ueber' ) ),
 		array( 'glossar', true, dehumore_ist_seite( 'glossar' ) ),
+		array( 'wortspiel-kung-fu', true, dehumore_ist_seite( 'wortspiel-kung-fu' ) ),
 		array( 'beitrag', true, is_singular( 'post' ) ),
 		array( 'blog', true, dehumore_ist_seite( 'blog' ) || is_home() || is_archive() || is_search() ),
 		array( 'ueber-mich', false, dehumore_ist_seite( 'ueber-mich' ) ),
@@ -244,6 +245,7 @@ function dehumore_meta_beschreibung() {
 		'kontakt'                   => 'Kontakt zu Dr. Bastian Mayerhofer und De:Humore: Anfragen zu Workshops, Keynotes und Humortraining per E-Mail oder im kostenlosen 15-Minuten-Gespräch.',
 		'wissenschaftliche-publikationen' => 'Wissenschaftliche Publikationen von Dr. Bastian Mayerhofer zu Humor, Garden-Path-Witzen, Mehrdeutigkeit und probabilistischem Denken.',
 		'presse'                    => 'Dr. Bastian Mayerhofer in Presse und Podcasts: Interviews über Humorforschung, Humortraining und warum wir worüber lachen.',
+		'wortspiel-kung-fu'         => 'Wortspiel-Kung-Fu: Mit Sprache spielen und gemeinsam Tierrätsel erfinden, bei denen aus einem veränderten Wort eine Pointe wird. Eine Übung für Familie und Schule.',
 		'glossar'                   => 'Das Humor-Glossar von De:Humore: Fachbegriffe aus Humorforschung und Psychologie wie Inkongruenz, Humorstile oder Effektstärke, kurz und verständlich erklärt.',
 		'blog'                      => 'Der Blog von De:Humore: Beiträge aus Humorforschung und Kognitionswissenschaft, verständlich erklärt und mit Impulsen für Kommunikation und Alltag.',
 	);
@@ -363,18 +365,24 @@ add_filter( 'wpl_is_likes_visible', '__return_false', 99 );
 add_filter( 'jetpack_sharing_counts', '__return_false', 99 );
 
 /**
- * Danke-Seiten nicht in Google und nicht in der Sitemap.
+ * Danke-Seiten und noch nicht verlinkte Seiten (Wortspiel-Kung-Fu, Bastian 30.11.2026:
+ * nur mit Link aufrufbar) nicht in Google und nicht in der Sitemap.
  */
+function dehumore_noindex_slugs() {
+	return array( 'newsletter-bestaetigt', 'wortspiel-kung-fu' );
+}
 function dehumore_noindex_seite() {
-	return is_page( 'newsletter-bestaetigt' );
+	return is_page( dehumore_noindex_slugs() );
 }
 add_filter( 'wpseo_robots', function ( $robots ) {
 	return dehumore_noindex_seite() ? 'noindex, follow' : $robots;
 } );
 add_filter( 'wpseo_exclude_from_sitemap_by_post_ids', function ( $ids ) {
-	$seite = get_page_by_path( 'newsletter-bestaetigt' );
-	if ( $seite ) {
-		$ids[] = $seite->ID;
+	foreach ( dehumore_noindex_slugs() as $slug ) {
+		$seite = get_page_by_path( $slug );
+		if ( $seite ) {
+			$ids[] = $seite->ID;
+		}
 	}
 	return $ids;
 } );
@@ -838,3 +846,4 @@ add_action( 'init', function () {
 
 /* ---------- Glossar (Begriffe mit Popover, Glossar-Seite) ---------- */
 require_once get_theme_file_path( 'glossar.php' );
+require_once get_theme_file_path( 'wortspiel-ki.php' );

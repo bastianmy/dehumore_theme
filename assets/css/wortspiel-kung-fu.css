@@ -544,3 +544,8 @@ html.wkf-noscroll, html.wkf-noscroll body { overflow: hidden; }
 .wkf .wkf-prev-h .wkf-sub { margin: 0; }
 .wkf .wkf-spin { margin: 8px 0 10px; padding-left: 18px; display: grid; gap: 4px; font-size: 15px; }
 .wkf .wkf-btn--ghost.is-on { background: var(--wkf-ink); border-color: var(--wkf-ink); color: var(--wkf-paper); }
+
+/* Geteiltes Rätsel */
+.wkf-play .wkf-play-own { text-align: center; margin-top: 4px; }
+.wkf-play .wkf-btn--onDarkText { color: var(--wkf-paper); }
+.wkf-play .wkf-btn--onDarkText span { text-decoration-color: var(--wkf-peach); }

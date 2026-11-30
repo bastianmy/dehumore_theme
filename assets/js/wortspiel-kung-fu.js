@@ -752,6 +752,7 @@
 		ohr: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6M10 9.5a2 2 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
 		sprech: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
 		auge: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>',
+		dl: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 		kopie: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
 		tausch: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 		stift: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
@@ -1440,11 +1441,110 @@
 			}
 			return head(6) + ideaSwitch() + '<p class="wkf-lead">Fertig zum Ausprobieren. Im Spielmodus sieht man nur das Rätsel, die Lösung erst nach dem Aufdecken.</p>' +
 				'<div class="wkf-final"><p class="wkf-riddle">' + esc(r) + '</p><p class="wkf-final-a">Lösung: <b>' + marked(a.original, i.word) + '</b> · aus ' + esc(a.original) + '</p>' + (sceneText() ? '<p class="wkf-small">' + esc(sceneText()) + '</p>' : '') +
-				'<div class="wkf-row">' + btn('Verdeckt spielen', 'play-own', { cls: 'wkf-btn--peach', iconL: ICON.auge }) + btn('Rätsel kopieren', 'copy', { cls: 'wkf-btn--ghost', iconL: ICON.kopie }) + '</div><p class="wkf-small" data-ref="copyinfo" aria-live="polite"></p></div>' + multi +
+				'<div class="wkf-row">' + btn('Verdeckt spielen', 'play-own', { cls: 'wkf-btn--peach', iconL: ICON.auge }) + btn('Rätsel kopieren', 'copy', { cls: 'wkf-btn--ghost', iconL: ICON.kopie }) + '</div><p class="wkf-small" data-ref="copyinfo" aria-live="polite"></p>' +
+				'<div class="wkf-cardbox"><p class="wkf-sub">Rätselkarte <span class="wkf-small wkf-muted">Rätsel vorn, Auflösung auf dem Kopf. Zum Ausdrucken, Verschicken oder fürs Witzbuch.</span></p><div class="wkf-row">' + btn('Karte herunterladen', 'card-dl', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + (CAN_SHARE ? btn('Teilen', 'card-share', { cls: 'wkf-btn--ghost' }) : '') + '</div><p class="wkf-small" data-ref="cardinfo" aria-live="polite"></p></div></div>' + multi +
 				'<div class="wkf-selfcheck"><p class="wkf-sub">Wie gut sitzt es? <span class="wkf-small wkf-muted">Freiwillig. Eure eigene Einschätzung, kein Punktestand.</span></p><ul class="wkf-rates">' + rows + '</ul>' + hintHtml + '</div>' +
 				'<div class="wkf-after"><div><p class="wkf-sub">Und dann?</p><p class="wkf-small">Erzählt das Rätsel beim Abendessen, malt die ' + esc(i.word) + ' oder schreibt es in euer Witzbuch. Danach tauschen: Jetzt erfindet die andere Person.</p></div>' +
 				btn('Rollen tauschen: neue Runde', 'swap', { cls: 'wkf-btn--dark', iconL: ICON.tausch }) + '</div>';
 		}
+
+
+		/* ---------- Rätselkarte (Bild zum Herunterladen, wird im Browser gezeichnet, nichts wird gesendet) ---------- */
+		var DL = null;
+		try { if (window.claude && typeof window.claude.use === 'function') window.claude.use('downloads').then(function (x) { DL = x || null; }, function () {}); } catch (e) {}
+		function cssVar(n, d) { try { var v = getComputedStyle(root).getPropertyValue(n).trim(); return v || d; } catch (e) { return d; } }
+		function wrapLines(ctx, text, maxW) {
+			var words = String(text).split(/\s+/), lines = [], line = '';
+			words.forEach(function (w) { var t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; });
+			if (line) lines.push(line);
+			return lines;
+		}
+		function fitText(ctx, text, font, maxW, maxH, big, small, lh) {
+			for (var size = big; size >= small; size -= 2) {
+				ctx.font = font.replace('#', size + 'px');
+				var ls = wrapLines(ctx, text, maxW);
+				if (ls.length * size * lh <= maxH) return { size: size, lines: ls };
+			}
+			ctx.font = font.replace('#', small + 'px');
+			return { size: small, lines: wrapLines(ctx, text, maxW) };
+		}
+		function drawCard(it) {
+			var W = 1080, H = 1350, P = 84;
+			var ink = '#0b303b', paper = '#fef4ee', lime = '#e2fdc7', peach = '#ff9c61', indigo = '#5454d2', muted = '#3a5560';
+			var disp = cssVar('--wkf-display', 'Montserrat, Arial, sans-serif'), txt = cssVar('--wkf-text', 'Nunito, Arial, sans-serif');
+			var fontsReady = (document.fonts && document.fonts.load) ? Promise.all([document.fonts.load('800 40px ' + disp), document.fonts.load('700 30px ' + disp), document.fonts.load('400 30px ' + txt)]).catch(function () {}) : Promise.resolve();
+			var logoEl = document.querySelector('.dh-logo img');
+			var logo = new Promise(function (res) {
+				if (!logoEl || !logoEl.src) return res(null);
+				var im = new Image(); im.onload = function () { res(im); }; im.onerror = function () { res(null); }; im.src = logoEl.src;
+			});
+			return Promise.all([fontsReady, logo]).then(function (r) {
+				var im = r[1];
+				var c = document.createElement('canvas'); c.width = W; c.height = H;
+				var x = c.getContext('2d');
+				x.fillStyle = paper; x.fillRect(0, 0, W, H);
+				x.textBaseline = 'alphabetic';
+				/* Kopf: Rubrik-Badge links, Logo rechts */
+				x.font = '700 26px ' + disp;
+				var badge = 'WORTSPIEL-KUNG-FU', bw = x.measureText(badge).width + 44;
+				x.fillStyle = lime; x.strokeStyle = ink; x.lineWidth = 3;
+				x.beginPath(); if (x.roundRect) x.roundRect(P, P, bw, 56, 28); else x.rect(P, P, bw, 56); x.fill(); x.stroke();
+				x.fillStyle = ink; x.fillText(badge, P + 22, P + 38);
+				if (im) { var lh = 64, lw = im.naturalWidth * lh / im.naturalHeight; x.drawImage(im, W - P - lw, P - 4, lw, lh); }
+				else { x.font = '800 34px ' + disp; x.textAlign = 'right'; x.fillText('De:Humore', W - P, P + 40); x.textAlign = 'left'; }
+				/* Frage */
+				x.fillStyle = indigo; x.font = '800 30px ' + disp;
+				x.fillText('Welches Tier steckt hier drin?', P, 290);
+				/* Rätsel */
+				x.fillStyle = ink;
+				var q = fitText(x, it.riddle, '800 # ' + disp, W - 2 * P, 520, 66, 36, 1.22);
+				x.font = '800 ' + q.size + 'px ' + disp;
+				var y = 290 + 40 + q.size;
+				q.lines.forEach(function (l) { x.fillText(l, P, y); y += q.size * 1.22; });
+				/* Lösung: Feld unten, auf dem Kopf (zum Umdrehen) */
+				var bx = P, by = 930, bwid = W - 2 * P, bh = 250;
+				x.fillStyle = 'rgba(11,48,59,.12)';
+				x.beginPath(); if (x.roundRect) x.roundRect(bx + 12, by + 12, bwid, bh, 24); else x.rect(bx + 12, by + 12, bwid, bh); x.fill();
+				x.fillStyle = lime; x.strokeStyle = ink; x.lineWidth = 3;
+				x.beginPath(); if (x.roundRect) x.roundRect(bx, by, bwid, bh, 24); else x.rect(bx, by, bwid, bh); x.fill(); x.stroke();
+				x.save(); x.translate(bx + bwid / 2, by + bh / 2); x.rotate(Math.PI); x.textAlign = 'center';
+				x.fillStyle = muted; x.font = '700 24px ' + disp; x.fillText('AUFLÖSUNG', 0, -58);
+				x.fillStyle = ink;
+				var a = fitText(x, it.word, '800 # ' + disp, bwid - 80, 80, 64, 34, 1.1);
+				x.font = '800 ' + a.size + 'px ' + disp; x.fillText(a.lines.join(' '), 0, 16);
+				x.fillStyle = muted; x.font = '400 28px ' + txt; x.fillText('aus „' + it.original + '“', 0, 72);
+				x.restore();
+				x.fillStyle = muted; x.font = '400 24px ' + txt; x.textAlign = 'center';
+				x.fillText('Zum Auflösen die Karte umdrehen', W / 2, by - 26);
+				/* Fuß */
+				x.textAlign = 'left'; x.fillStyle = ink; x.font = '700 24px ' + disp;
+				x.fillText('De:Humore · Dr. Bastian Mayerhofer', P, H - 72);
+				x.textAlign = 'right'; x.fillStyle = muted; x.font = '400 24px ' + txt;
+				x.fillText('dehumore.com/wortspiel-kung-fu', W - P, H - 72);
+				return new Promise(function (res) { c.toBlob(function (b) { res(b); }, 'image/png'); });
+			});
+		}
+		function cardName(it) { return 'raetselkarte-' + String(it.word).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.png'; }
+		function cardInfo(t) { var el = appEl.querySelector('[data-ref="cardinfo"]'); if (el) el.textContent = t; }
+		function downloadCard(it, share) {
+			if (!it || !it.riddle) return;
+			cardInfo('Karte wird gezeichnet …');
+			drawCard(it).then(function (blob) {
+				if (!blob) throw new Error('blob');
+				var name = cardName(it);
+				if (share && navigator.canShare) {
+					var f = new File([blob], name, { type: 'image/png' });
+					if (navigator.canShare({ files: [f] })) return navigator.share({ files: [f], title: 'Rätselkarte' }).then(function () { cardInfo(''); }, function () { cardInfo(''); });
+				}
+				if (DL && DL.save) return DL.save({ filename: name, data: blob }).then(function () { cardInfo('Gespeichert.'); }, function () { cardInfo('Nicht gespeichert.'); });
+				var u = URL.createObjectURL(blob), aEl = document.createElement('a');
+				aEl.href = u; aEl.download = name; document.body.appendChild(aEl); aEl.click(); aEl.remove();
+				setTimeout(function () { URL.revokeObjectURL(u); }, 4000);
+				cardInfo('Die Karte ist heruntergeladen.'); say('Rätselkarte heruntergeladen');
+			}).catch(function () { cardInfo('Das hat nicht geklappt. Bitte noch einmal versuchen.'); });
+		}
+		var CAN_SHARE = false;
+		try { CAN_SHARE = !!(navigator.canShare && navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })); } catch (e) { CAN_SHARE = false; }
 
 		/* ---------- Spielmodus ---------- */
 		function explain(it) {
@@ -1641,6 +1741,7 @@
 					S.ratings[parts[0]] = S.ratings[parts[0]] === +parts[1] ? null : +parts[1];
 					render(); refocus('[data-act="rate"][data-val="' + val + '"]'); break;
 				case 'copy': copy(); break;
+				case 'card-dl': case 'card-share': var ci = chosenIdea(); if (ci) downloadCard(playItemOf(ci), act === 'card-share'); break;
 				case 'play-own':
 					openPlay([playItemOf(chosenIdea())], 0, false);
 					break;

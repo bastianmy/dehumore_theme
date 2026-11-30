@@ -520,3 +520,6 @@ html.wkf-noscroll, html.wkf-noscroll body { overflow: hidden; }
 .wkf-ai-dots { display: inline-flex; gap: 3px; }
 .wkf-ai-dots i { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--wkf-indigo); }
 .wkf-ai-dots i.on { background: var(--wkf-indigo); }
+
+/* Rätselkarte */
+.wkf .wkf-cardbox { margin-top: 6px; padding-top: 18px; border-top: 1.5px dashed rgba(254, 244, 238, .35); display: grid; gap: 10px; }

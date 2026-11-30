@@ -275,18 +275,39 @@
 })(typeof self !== 'undefined' ? self : this, function () {
 	'use strict';
 
+	/* ---------- Sprache: 'de' (Standard) oder 'en' (britisches Englisch) ---------- */
+	var LANG = 'de';
+	function en() { return LANG === 'en'; }
+
 	/* ---------- Modi: eine Engine, verschiedene Konfigurationen ---------- */
 	var MODES = {
 		family: { label: 'Familie', audiences: ['family'], available: true },
 		school: { label: 'Schule', audiences: ['family', 'school'], available: false },
 		teens: { label: 'Jugendliche & Erwachsene', audiences: ['family', 'school', 'teens'], available: false }
 	};
+	var MODE_LABEL_EN = { family: 'Family', school: 'School', teens: 'Teens & adults' };
 
 	/* ---------- Vereinfachte Aussprache ----------
 	   Aus der Schreibung wird eine Lautfolge mit einem Zeichen pro Laut:
 	   S = sch, X = ch, N = ng, A = ei/ai, O = eu/äu, U = au, E = ä, Z = z/tz.
 	   Das ist eine grobe Graphem-Phonem-Regel, kein Aussprachelexikon. */
+	/* Englisch: grobe Schreib-Aussprache, ohne Vokallänge.
+	   S = sh, C = ch/tch, J = j/dge, T = th, N = ng, w = w, A = igh/ie/i_e (ai), U = ou/ow (au), O = oi/oy. */
+	function lautformEn(wort) {
+		var s = String(wort || '').toLowerCase().replace(/[^a-z]/g, '');
+		s = s.replace(/tion/g, 'Sn').replace(/sion/g, 'Jn');
+		s = s.replace(/tch/g, 'C').replace(/sh/g, 'S').replace(/ch/g, 'C').replace(/th/g, 'T').replace(/ph/g, 'f').replace(/wh/g, 'w');
+		s = s.replace(/dge/g, 'J').replace(/ck/g, 'k').replace(/qu/g, 'kw').replace(/ng/g, 'N').replace(/x/g, 'ks');
+		s = s.replace(/c(?=[eiy])/g, 's').replace(/c/g, 'k').replace(/g(?=[ei])/g, 'g').replace(/j/g, 'J');
+		s = s.replace(/igh/g, 'A').replace(/ie$/g, 'A').replace(/([^aeiou])i([^aeiouAOU])e$/, '$1A$2').replace(/([^aeiou])y$/, '$1i');
+		s = s.replace(/ee|ea/g, 'i').replace(/oo/g, 'u').replace(/oa/g, 'o').replace(/ai|ay/g, 'e').replace(/ou|ow/g, 'U').replace(/oi|oy/g, 'O');
+		s = s.replace(/y(?=[^aeiou]|$)/g, 'i').replace(/y/g, 'j');
+		s = s.replace(/([aeiouAOU])r(?![aeiouAOU])/g, '$1').replace(/([^aeiouAOU])e$/, '$1');   // britisch: r nach Vokal stumm, stummes e
+		s = s.replace(/(.)\1+/g, '$1');
+		return s;
+	}
 	function lautform(wort) {
+		if (en()) return lautformEn(wort);
 		var s = String(wort || '').toLowerCase().normalize('NFC').replace(/[^a-zäöüß]/g, '');
 		// Vokallänge (vereinfacht): Einzelvokal vor Doppelkonsonant, ck, tz, sch, x oder zwei Konsonanten ist kurz
 		// (Nasch, Spinne, Horn). Vor einem einzelnen Konsonanten, ß oder Dehnungs-h bleibt er lang (Nas-horn, Spaß, Vogel).
@@ -311,7 +332,8 @@
 		p: [0, 0, 0], b: [0, 0, 1], m: [0, 2, 1], f: [1, 1, 0], v: [1, 1, 1],
 		t: [2, 0, 0], d: [2, 0, 1], s: [2, 1, 0], Z: [2, 5, 0], n: [2, 2, 1], l: [2, 3, 1],
 		S: [3, 1, 0], j: [4, 4, 1], X: [5, 1, 0], k: [5, 0, 0], g: [5, 0, 1], N: [5, 2, 1],
-		r: [6, 4, 1], h: [6, 1, 0]
+		r: [6, 4, 1], h: [6, 1, 0],
+		T: [2, 1, 0], C: [3, 5, 0], J: [3, 5, 1], w: [0, 4, 1]
 	};
 	var VOK = {
 		i: [3, 0, 0], 'ü': [3, 0, 1], u: [3, 2, 1], e: [2, 0, 0], 'ö': [2, 0, 1], o: [2, 2, 1],
@@ -438,12 +460,12 @@
 		// Der betonte erste Vokal wird kurz statt lang (oder umgekehrt): das hört man deutlich.
 		if (laengeAnders && level === 'veryClose') level = 'close';
 		var notes = [];
-		if (laengeAnders) notes.push(istKurz(ln[vn]) ? 'Der erste Vokal wird kurz statt lang. Das hört man deutlich.' : 'Der erste Vokal wird lang statt kurz. Das hört man deutlich.');
-		var criteria = [];
-		if (reim) criteria.push('Reimt sich aufs Original');
-		if (gleicheSilben) criteria.push('Gleich viele Silben');
-		if (vokalBleibt && !reim) criteria.push('Erster Vokal bleibt');
-		if (rest >= 0.4) criteria.push('Großer Teil bleibt gleich');
+		if (laengeAnders && !en()) notes.push(istKurz(ln[vn]) ? 'Der erste Vokal wird kurz statt lang. Das hört man deutlich.' : 'Der erste Vokal wird lang statt kurz. Das hört man deutlich.');
+		var criteria = [], CT = en() ? ['Rhymes with the original', 'Same number of syllables', 'First vowel stays', 'Most of it stays the same'] : ['Reimt sich aufs Original', 'Gleich viele Silben', 'Erster Vokal bleibt', 'Großer Teil bleibt gleich'];
+		if (reim) criteria.push(CT[0]);
+		if (gleicheSilben) criteria.push(CT[1]);
+		if (vokalBleibt && !reim) criteria.push(CT[2]);
+		if (rest >= 0.4) criteria.push(CT[3]);
 		return {
 			level: level,
 			cost: Math.round(kosten * 100) / 100,
@@ -458,6 +480,14 @@
 		};
 	}
 
+	var FORM_TEXT_EN = {
+		same: { label: 'Still the original', text: 'Change one sound or one part of the word.' },
+		veryClose: { label: 'Very close', text: 'You can clearly hear the original.' },
+		close: { label: 'Close', text: 'The original still comes through clearly.' },
+		changed: { label: 'Clearly changed', text: 'You decide whether you can still hear the original. With clear clues it can still work well.' },
+		far: { label: 'Far away', text: 'The original will be hard to guess. With very clear clues it might still work.' },
+		empty: { label: '', text: '' }
+	};
 	var FORM_TEXT = {
 		same: { label: 'Noch das Original', text: 'Verändert einen Laut oder einen Wortteil.' },
 		veryClose: { label: 'Sehr nah dran', text: 'Das Original ist gut herauszuhören.' },
@@ -502,13 +532,16 @@
 		'maus', 'affe', 'huhn', 'pferd', 'kuh', 'horn', 'kröte', 'frosch', 'schlange', 'hai', 'wal', 'fliege', 'biene',
 		'ente', 'gans', 'hase', 'fuchs', 'wolf', 'löwe', 'adler', 'eule', 'specht', 'schnecke', 'rind', 'ziege', 'schaf',
 		'robbe', 'otter', 'krebs', 'qualle', 'hummel', 'falter', 'igel', 'echse', 'pinguin', 'bock', 'kater', 'floh', 'laus'];
+	var TIERWOERTER_EN = ['bear', 'fish', 'lion', 'fly', 'bird', 'cat', 'dog', 'pig', 'hog', 'horse', 'worm', 'bug', 'bee', 'fox', 'wolf',
+		'owl', 'frog', 'toad', 'shark', 'whale', 'snake', 'mouse', 'rat', 'pecker', 'pine', 'hopper', 'fly', 'cow', 'hen', 'duck', 'goose',
+		'crab', 'seal', 'ape', 'deer', 'ant', 'wasp', 'moth', 'beetle', 'bat', 'gull', 'hound', 'pus'];
 	function segment(wort) {
 		var w = String(wort || '').trim().replace(/\s+/g, ' ');
 		var sp = w.lastIndexOf(' ');
 		if (sp > 0) return [w.slice(0, sp), w.slice(sp)];   // Tyrannosaurus Rex → Tyrannosaurus | Rex
 		var l = w.toLowerCase();
 		var best = '';
-		TIERWOERTER.forEach(function (t) {
+		(en() ? TIERWOERTER_EN : TIERWOERTER).forEach(function (t) {
 			if (l.length > t.length + 1 && l.slice(-t.length) === t && t.length > best.length) best = t;
 		});
 		if (!best) return [w];
@@ -555,7 +588,7 @@
 			.replace(/\.{3,}/g, '…')
 			.replace(/\s+([,.;:!?…])/g, '$1')
 			.replace(/,(?=[^\s\d])/g, ', ')
-			.replace(/\b(und|oder)(\s+\1\b)+/gi, '$1')
+			.replace(/\b(und|oder|and|or)(\s+\1\b)+/gi, '$1')
 			.replace(/,{2,}/g, ',')
 			.trim();
 	}
@@ -566,15 +599,15 @@
 		do {
 			prev = s;
 			s = s.replace(/^[,;:\-–—…\s]+/, '')
-				.replace(/^(und|oder|was|wer|es|er|sie)\s+/i, '')
+				.replace(en() ? /^(and|or|what|who|it|he|she|they)\s+/i : /^(und|oder|was|wer|es|er|sie)\s+/i, '')
 				.replace(/[\s,;:.!?…\-–—]+$/, '')
-				.replace(/\s+(und|oder)$/i, '');
+				.replace(en() ? /\s+(and|or)$/i : /\s+(und|oder)$/i, '');
 		} while (s !== prev);
 		// Das Satzstück steht mitten im Satz: erster Buchstabe klein (hat, ist, lebt …), Abkürzungen wie „TV“ bleiben.
-		if (s && !/^\p{Lu}{2}/u.test(s)) s = s.charAt(0).toLowerCase() + s.slice(1);
+		if (s && !/^\p{Lu}{2}/u.test(s) && !(en() && /^I\b/.test(s))) s = s.charAt(0).toLowerCase() + s.slice(1);
 		return s;
 	}
-	function hasUnd(t) { return /\s(und|oder)\s/i.test(t); }
+	function hasUnd(t) { return en() ? /\s(and|or)\s/i.test(t) : /\s(und|oder)\s/i.test(t); }
 	/* composeRiddle: Teile des Rätsels mit Trennern, ohne doppeltes „und“.
 	   Liefert [{text, kind}] – kind 'o' (Original), 'h' (Neues) oder null (Trenner). */
 	function composeRiddle(originalClues, hiddenClues, opener) {
@@ -591,11 +624,12 @@
 		var n = items.length, lastHasUnd = hasUnd(items[n - 1].text);
 		if (n > 1 && !lastHasUnd && hasUnd(items[n - 2].text)) {
 			// „ist groß und haarig und jodelt“ → „ist groß, haarig und jodelt“
-			items[n - 2].text = items[n - 2].text.replace(/\s+und\s+(?!.*\sund\s)/i, ', ');
+			items[n - 2].text = en() ? items[n - 2].text.replace(/\s+and\s+(?!.*\sand\s)/i, ', ') : items[n - 2].text.replace(/\s+und\s+(?!.*\sund\s)/i, ', ');
 		}
-		var out = [{ text: (opener || 'Was') + ' ', kind: null }];
+		var out = [{ text: (opener || (en() ? 'What' : 'Was')) + ' ', kind: null }];
+		var UND = en() ? (n > 2 ? ', and ' : ' and ') : ' und ';
 		items.forEach(function (it, k) {
-			if (k > 0) out.push({ text: (k === n - 1 && !lastHasUnd) ? ' und ' : ', ', kind: null });
+			if (k > 0) out.push({ text: (k === n - 1 && !lastHasUnd) ? UND : ', ', kind: null });
 			out.push(it);
 		});
 		out.push({ text: '?', kind: null });
@@ -616,6 +650,12 @@
 	}
 
 	function riddleBalance(originalCount, hiddenCount) {
+		if (en()) {
+			if (originalCount === 0) return { ok: false, text: 'Without a clue to the original, nobody knows which animal you mean.' };
+			if (hiddenCount === 0) return { ok: false, text: 'There is no hidden clue to the twist yet. Otherwise the punchline comes out of nowhere.' };
+			if (originalCount + hiddenCount > 4) return { ok: false, text: 'Quite a lot of clues. Shorter is usually better for telling.' };
+			return { ok: true, text: 'Good mix: clues to the original and one hidden clue to the twist.' };
+		}
 		if (originalCount === 0) return { ok: false, text: 'Ohne Hinweis auf das Original weiß niemand, welches Tier gemeint ist.' };
 		if (hiddenCount === 0) return { ok: false, text: 'Noch fehlt ein versteckter Hinweis auf das Neue. Sonst kommt die Pointe aus dem Nichts.' };
 		if (originalCount + hiddenCount > 4) return { ok: false, text: 'Ziemlich viele Hinweise. Kürzer ist meist besser zum Erzählen.' };
@@ -630,6 +670,12 @@
 		var t = norm(teil).replace(/[^a-zäöüs]/g, '');
 		if (t.length < 3) return [];
 		var out = [t];
+		if (en()) {
+			if (/y$/.test(t) && t.length > 4) out.push(t.slice(0, -1));          // drizzly → drizzl
+			if (/le$/.test(t) && t.length > 4) out.push(t.slice(0, -1));
+			if (/e$/.test(t) && t.length > 4) out.push(t.slice(0, -1));
+			return out;
+		}
 		if (/el$/.test(t)) out.push(t.slice(0, -2) + 'l');      // Jodel → jodl
 		if (/e$/.test(t) && t.length > 4) out.push(t.slice(0, -1));
 		if (/en$/.test(t) && t.length > 5) out.push(t.slice(0, -2));
@@ -654,17 +700,28 @@
 		spice: { step: 4, text: 'Es fehlt Würze? Probiert eine andere Zutat: übertreiben, vermenschlichen oder etwas tun lassen, was das Tier nie tun würde.' },
 		hidden: { step: 5, text: 'Zu leicht oder zu schwer? Dreh am versteckten Hinweis: etwas allgemeiner, wenn alle sofort raten, etwas deutlicher, wenn niemand drauf kommt.' }
 	};
+	var REVISION_EN = {
+		similar: 'Sounds too different? Go back to your ideas and change less: swap just one sound or add one.',
+		different: 'Is the new picture still faint? Think about what this animal does, where it is and what is odd about it.',
+		spice: 'Missing some spice? Try another ingredient: exaggerate, make it human, or let it do something the animal would never do.',
+		hidden: 'Too easy or too hard? Adjust the hidden clue: a bit vaguer if everyone guesses at once, a bit clearer if nobody gets it.'
+	};
 	function getRevisionHints(ratings) {
 		var out = [];
 		Object.keys(REVISION).forEach(function (k) {
 			var v = ratings ? ratings[k] : null;
-			if (typeof v === 'number' && v <= 2) out.push({ key: k, step: REVISION[k].step, text: REVISION[k].text });
+			if (typeof v === 'number' && v <= 2) out.push({ key: k, step: REVISION[k].step, text: en() ? REVISION_EN[k] : REVISION[k].text });
 		});
 		return out;
 	}
 
 	/* Rückmeldung nach dem Raten */
 	function guessFeedback(how) {
+		if (en()) return ({
+			instant: 'Guessed straight away: maybe the hidden clue gives too much away. Try a slightly vaguer version.',
+			thinking: 'Solved after some thinking: that sounds like a good balance.',
+			never: 'Nobody got it: make the clues to the original clearer or the hidden clue a bit more concrete.'
+		})[how] || '';
 		return ({
 			instant: 'Sofort erraten: Vielleicht verrät der versteckte Hinweis schon zu viel. Probiert eine etwas allgemeinere Fassung.',
 			thinking: 'Mit etwas Nachdenken gelöst: Das klingt nach einer guten Balance.',
@@ -674,6 +731,11 @@
 
 	/* funnyFeedback: Rückmeldung zur eigenen Einschätzung, wie witzig es war. Kein Punktestand, nichts wird gespeichert. */
 	function funnyFeedback(how) {
+		if (en()) return ({
+			little: 'So-so: maybe it needs more spice. A more absurd picture or a cheekier scene can help. But humour differs, and it might land with the next audience.',
+			some: 'Funny: lovely! An exaggerated or cheeky detail in the clue can often get even more out of it.',
+			very: 'Very funny: a direct hit with you. Think briefly about what exactly worked. It helps with the next riddle.'
+		})[how] || '';
 		return ({
 			little: 'Geht so: Vielleicht fehlt noch Würze. Ein absurderes Bild oder eine frechere Szene kann helfen. Humor ist aber auch verschieden, beim nächsten Publikum zündet es vielleicht.',
 			some: 'Witzig: Schön! Mit einem übertriebenen oder frechen Detail im Hinweis lässt sich oft noch mehr herausholen.',
@@ -682,13 +744,25 @@
 	}
 
 	function copyText(riddle, word, original) {
+		if (en()) {
+			var l = ['Riddle: ' + riddle, '', '(Answer right at the bottom)', '', '', '', '', 'Answer: ' + word];
+			if (original) l.push('Hidden inside: ' + original);
+			l.push('', 'Fancy making your own riddle? https://dehumore.com/en/wordplay-kung-fu/');
+			return l.join('\n');
+		}
 		var lines = ['Rätsel: ' + riddle, '', '(Auflösung ganz unten)', '', '', '', '', 'Auflösung: ' + word];
 		if (original) lines.push('Darin steckt: ' + original);
-		lines.push('', 'Erfunden mit Wortspiel-Kung-Fu · dehumore.com');
+		lines.push('', 'Lust auf ein eigenes Rätsel? https://dehumore.com/wortspiel-kung-fu/');
 		return lines.join('\n');
 	}
 
-	return {
+	var api = {
+		setLang: function (l) {
+			LANG = l === 'en' ? 'en' : 'de';
+			api.FORM_TEXT = en() ? FORM_TEXT_EN : FORM_TEXT;
+			Object.keys(MODES).forEach(function (k) { MODES[k].label = en() ? MODE_LABEL_EN[k] : ({ family: 'Familie', school: 'Schule', teens: 'Jugendliche & Erwachsene' })[k]; });
+		},
+		lang: function () { return LANG; },
 		MODES: MODES,
 		FORM_TEXT: FORM_TEXT,
 		lautform: lautform,
@@ -713,6 +787,7 @@
 		funnyFeedback: funnyFeedback,
 		copyText: copyText
 	};
+	return api;
 });
 
 /* Wortspiel-Kung-Fu · Oberfläche (V1, Familienmodus)
@@ -1230,9 +1305,9 @@
 
 			return head(2, '<p class="wkf-lead">Sprecht <b>' + esc(a.original) + '</b> laut aus. Dann verändert ihr das Wort, so wenig wie möglich. Ein Laut reicht oft.</p>') +
 				'<div class="wkf-orig">' + segWord(a.segments) + '</div>' +
-				'<form class="wkf-workshop" data-form="idea"><p class="wkf-sub">Eure Wortschöpfung <span class="wkf-small wkf-muted">Einen Laut antippen, dann tauschen</span></p><div data-ref="tiles">' + tilesHtml() + '</div>' +
-				'<label class="wkf-small wkf-type-l" for="' + uid + '-draft">Oder selbst tippen</label><div class="wkf-inrow"><input id="' + uid + '-draft" class="wkf-input wkf-input--big" data-in="draft" value="' + esc(S.draft) + '" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="40">' + btn('Idee merken', 'add-idea', { cls: 'wkf-btn--peach' }) + '</div>' +
-				'<div class="wkf-live" data-ref="live-word">' + liveWord(res) + '</div><p class="wkf-err" data-ref="ideaerr" aria-live="polite"></p></form>' +
+				'<form class="wkf-workshop" data-form="idea"><label class="wkf-sub" for="' + uid + '-draft">Eure Wortschöpfung</label><div class="wkf-inrow"><input id="' + uid + '-draft" class="wkf-input wkf-input--big" data-in="draft" value="' + esc(S.draft) + '" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="40">' + btn('Idee merken', 'add-idea', { cls: 'wkf-btn--peach' }) + '</div>' +
+				'<div class="wkf-live" data-ref="live-word">' + liveWord(res) + '</div><p class="wkf-err" data-ref="ideaerr" aria-live="polite"></p>' +
+				'<details class="wkf-tiledet" data-det="tiles"' + (S.tilesOpen ? ' open' : '') + '><summary>Fährte: Laute einzeln antippen</summary><p class="wkf-small wkf-muted">Einen Laut antippen, dann tauschen, weglassen oder einen dazusetzen.</p><div data-ref="tiles">' + tilesHtml() + '</div></details></form>' +
 				'<div class="wkf-ideasbox"><p class="wkf-sub">Eure Ideen <span class="wkf-count">' + ideas.length + '</span></p>' + list + '</div>' +
 				help +
 				tipp('Frag offen statt vorzusagen: „Was klingt fast so wie ' + esc(a.segments[0].trim()) + '?“ Alberne Ideen ausdrücklich erlaubt. Erst sammeln, dann sortieren.') +
@@ -1442,7 +1517,7 @@
 			return head(6) + ideaSwitch() + '<p class="wkf-lead">Fertig zum Ausprobieren. Im Spielmodus sieht man nur das Rätsel, die Lösung erst nach dem Aufdecken.</p>' +
 				'<div class="wkf-final"><p class="wkf-riddle">' + esc(r) + '</p><p class="wkf-final-a">Lösung: <b>' + marked(a.original, i.word) + '</b> · aus ' + esc(a.original) + '</p>' + (sceneText() ? '<p class="wkf-small">' + esc(sceneText()) + '</p>' : '') +
 				'<div class="wkf-row">' + btn('Verdeckt spielen', 'play-own', { cls: 'wkf-btn--peach', iconL: ICON.auge }) + btn('Rätsel kopieren', 'copy', { cls: 'wkf-btn--ghost', iconL: ICON.kopie }) + '</div><p class="wkf-small" data-ref="copyinfo" aria-live="polite"></p>' +
-				'<div class="wkf-cardbox"><p class="wkf-sub">Rätselkarte <span class="wkf-small wkf-muted">Rätsel vorn, Auflösung auf dem Kopf. Zum Ausdrucken, Verschicken oder fürs Witzbuch.</span></p><div class="wkf-row">' + btn('Karte herunterladen', 'card-dl', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + (CAN_SHARE ? btn('Teilen', 'card-share', { cls: 'wkf-btn--ghost' }) : '') + '</div><p class="wkf-small" data-ref="cardinfo" aria-live="polite"></p></div></div>' + multi +
+				'<div class="wkf-cardbox"><p class="wkf-sub">Rätselkarte <span class="wkf-small wkf-muted">Rätsel vorn, Auflösung auf dem Kopf. Zum Ausdrucken, Verschicken oder fürs Witzbuch. Im PDF ist der Link klickbar.</span></p><div class="wkf-row">' + btn('Karte als Bild', 'card-dl', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + btn('Als PDF', 'card-pdf', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + (CAN_SHARE ? btn('Teilen', 'card-share', { cls: 'wkf-btn--ghost' }) : '') + '</div><p class="wkf-small" data-ref="cardinfo" aria-live="polite"></p></div></div>' + multi +
 				'<div class="wkf-selfcheck"><p class="wkf-sub">Wie gut sitzt es? <span class="wkf-small wkf-muted">Freiwillig. Eure eigene Einschätzung, kein Punktestand.</span></p><ul class="wkf-rates">' + rows + '</ul>' + hintHtml + '</div>' +
 				'<div class="wkf-after"><div><p class="wkf-sub">Und dann?</p><p class="wkf-small">Erzählt das Rätsel beim Abendessen, malt die ' + esc(i.word) + ' oder schreibt es in euer Witzbuch. Danach tauschen: Jetzt erfindet die andere Person.</p></div>' +
 				btn('Rollen tauschen: neue Runde', 'swap', { cls: 'wkf-btn--dark', iconL: ICON.tausch }) + '</div>';
@@ -1519,22 +1594,54 @@
 				/* Fuß */
 				x.textAlign = 'left'; x.fillStyle = ink; x.font = '700 24px ' + disp;
 				x.fillText('De:Humore · Dr. Bastian Mayerhofer', P, H - 72);
-				x.textAlign = 'right'; x.fillStyle = muted; x.font = '400 24px ' + txt;
-				x.fillText('dehumore.com/wortspiel-kung-fu', W - P, H - 72);
-				return new Promise(function (res) { c.toBlob(function (b) { res(b); }, 'image/png'); });
+				x.textAlign = 'right'; x.fillStyle = muted; x.font = '400 22px ' + txt;
+				x.fillText(CARD_CTA, W - P, H - 106);
+				x.fillStyle = indigo; x.font = '700 24px ' + disp;
+				x.fillText(CARD_URL_TXT, W - P, H - 72);
+				var uw = x.measureText(CARD_URL_TXT).width;
+				c.wkfLink = [W - P - uw - 8, H - 132, W - P + 8, H - 58];
+				return c;
 			});
 		}
-		function cardName(it) { return 'raetselkarte-' + String(it.word).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '.png'; }
+		var CARD_CTA = 'Lust auf ein eigenes Rätsel?', CARD_URL_TXT = 'dehumore.com/wortspiel-kung-fu', CARD_URL = 'https://dehumore.com/wortspiel-kung-fu/';
+		var SHARE_TXT = 'Welches Tier steckt hier drin? Lust auf ein eigenes Rätsel: ' + CARD_URL;
+		function canvasBlob(c, type, q) { return new Promise(function (res) { c.toBlob(function (b) { res(b); }, type, q); }); }
+		/* Kleines PDF: Karte als Bild, Link unten klickbar */
+		function cardPdf(c) {
+			var url = c.toDataURL('image/jpeg', 0.92), bin = atob(url.split(',')[1]), img = new Uint8Array(bin.length);
+			for (var i = 0; i < bin.length; i++) img[i] = bin.charCodeAt(i);
+			var W = c.width, H = c.height, pw = 432, ph = 540, k = pw / W, L = c.wkfLink;
+			var r = [L[0] * k, (H - L[3]) * k, L[2] * k, (H - L[1]) * k].map(function (v) { return v.toFixed(2); }).join(' ');
+			var cs = 'q ' + pw + ' 0 0 ' + ph + ' 0 0 cm /Im1 Do Q';
+			var parts = [], offs = [], len = 0;
+			function add(x) { if (typeof x === 'string') { var u = new Uint8Array(x.length); for (var j = 0; j < x.length; j++) u[j] = x.charCodeAt(j) & 255; x = u; } parts.push(x); len += x.length; }
+			function obj(n, body, stream) { offs[n] = len; add(n + ' 0 obj\n' + body + '\n'); if (stream) { add('stream\n'); add(stream); add('\nendstream\n'); } add('endobj\n'); }
+			add('%PDF-1.4\n%\xe2\xe3\xcf\xd3\n');
+			obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+			obj(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+			obj(3, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + pw + ' ' + ph + '] /Resources << /XObject << /Im1 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R] >>');
+			obj(4, '<< /Type /XObject /Subtype /Image /Width ' + W + ' /Height ' + H + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + img.length + ' >>', img);
+			obj(5, '<< /Length ' + cs.length + ' >>', cs);
+			obj(6, '<< /Type /Annot /Subtype /Link /Rect [' + r + '] /Border [0 0 0] /A << /S /URI /URI (' + CARD_URL + ') >> >>');
+			var xref = len, t = 'xref\n0 7\n0000000000 65535 f \n';
+			for (var n = 1; n <= 6; n++) t += ('0000000000' + offs[n]).slice(-10) + ' 00000 n \n';
+			add(t + 'trailer\n<< /Size 7 /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF\n');
+			return new Blob(parts, { type: 'application/pdf' });
+		}
+		function cardName(it) { return 'raetselkarte-' + String(it.word).toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 		function cardInfo(t) { var el = appEl.querySelector('[data-ref="cardinfo"]'); if (el) el.textContent = t; }
-		function downloadCard(it, share) {
+		function downloadCard(it, share, pdf) {
 			if (!it || !it.riddle) return;
 			cardInfo('Karte wird gezeichnet …');
-			drawCard(it).then(function (blob) {
+			drawCard(it).then(function (c) {
+				return pdf ? cardPdf(c) : canvasBlob(c, 'image/png');
+			}).then(function (blob) {
 				if (!blob) throw new Error('blob');
-				var name = cardName(it);
+				var name = cardName(it) + (pdf ? '.pdf' : '.png');
 				if (share && navigator.canShare) {
 					var f = new File([blob], name, { type: 'image/png' });
-					if (navigator.canShare({ files: [f] })) return navigator.share({ files: [f], title: 'Rätselkarte' }).then(function () { cardInfo(''); }, function () { cardInfo(''); });
+					var data = { files: [f], title: 'Rätselkarte', text: SHARE_TXT };
+					if (navigator.canShare(data)) return navigator.share(data).then(function () { cardInfo(''); }, function () { cardInfo(''); });
 				}
 				if (DL && DL.save) return DL.save({ filename: name, data: blob }).then(function () { cardInfo('Gespeichert.'); }, function () { cardInfo('Nicht gespeichert.'); });
 				var u = URL.createObjectURL(blob), aEl = document.createElement('a');
@@ -1741,7 +1848,7 @@
 					S.ratings[parts[0]] = S.ratings[parts[0]] === +parts[1] ? null : +parts[1];
 					render(); refocus('[data-act="rate"][data-val="' + val + '"]'); break;
 				case 'copy': copy(); break;
-				case 'card-dl': case 'card-share': var ci = chosenIdea(); if (ci) downloadCard(playItemOf(ci), act === 'card-share'); break;
+				case 'card-dl': case 'card-share': case 'card-pdf': var ci = chosenIdea(); if (ci) downloadCard(playItemOf(ci), act === 'card-share', act === 'card-pdf'); break;
 				case 'play-own':
 					openPlay([playItemOf(chosenIdea())], 0, false);
 					break;
@@ -1838,6 +1945,9 @@
 			return ok;
 		}
 
+		root.addEventListener('toggle', function (e) {
+			if (e.target && e.target.getAttribute && e.target.getAttribute('data-det') === 'tiles') S.tilesOpen = e.target.open;
+		}, true);
 		root.addEventListener('click', function (e) {
 			var b = e.target.closest('[data-act]');
 			if (!b || !root.contains(b)) return;

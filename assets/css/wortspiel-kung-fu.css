@@ -523,3 +523,9 @@ html.wkf-noscroll, html.wkf-noscroll body { overflow: hidden; }
 
 /* Rätselkarte */
 .wkf .wkf-cardbox { margin-top: 6px; padding-top: 18px; border-top: 1.5px dashed rgba(254, 244, 238, .35); display: grid; gap: 10px; }
+
+/* Laut-Kacheln als eingeklappte Fährte */
+.wkf .wkf-tiledet { margin-top: 12px; border-top: 1px solid var(--wkf-line, rgba(11, 48, 59, .14)); padding-top: 8px; }
+.wkf .wkf-tiledet summary { cursor: pointer; font-family: var(--wkf-display); font-weight: 700; font-size: 15px; padding: 6px 0; }
+.wkf .wkf-tiledet[open] summary { margin-bottom: 6px; }
+.wkf .wkf-tiledet > p { margin: 0 0 10px; }

@@ -1706,13 +1706,10 @@
 					'<h2 class="wkf-play-a" id="' + uid + '-pt" tabindex="-1" data-focus>' + marked(it.original, it.word) + '</h2>' +
 					'<div class="wkf-play-ex"><p><b>' + esc(it.original) + '</b> → <b>' + esc(it.word) + '</b></p><p>' + esc(explain(it)) + '</p>' +
 					(it.scene ? '<p class="wkf-play-scene">' + esc(it.scene) + '</p>' : '') + '</div>';
-				var fb = [['instant', 'Sofort'], ['thinking', 'Mit Nachdenken'], ['never', 'Gar nicht']];
-				var fu = [['little', 'Geht so'], ['some', 'Witzig'], ['very', 'Sehr witzig']];
-				function fbRow(list, act, cur) { return '<div class="wkf-row wkf-row--c">' + list.map(function (f) { return btn(f[1], act, { cls: 'wkf-btn--onDark' + (cur === f[0] ? ' is-on' : ''), val: f[0], pressed: cur === f[0] }); }).join('') + '</div>'; }
-				h += '<div class="wkf-play-fb"><p><span class="wkf-play-fbn">1</span> Erraten?</p>' + fbRow(fb, 'play-fb', p.feedback) +
-					(p.feedback ? '<p class="wkf-play-fbt">' + esc(E.guessFeedback(p.feedback)) + '</p>' : '') +
-					'<p><span class="wkf-play-fbn">2</span> Wie witzig fandet ihr es?</p>' + fbRow(fu, 'play-funny', p.funny) +
-					(p.funny ? '<p class="wkf-play-fbt">' + esc(E.funnyFeedback(p.funny)) + '</p>' : '') +
+				var sk = '';
+				for (var k = 1; k <= 7; k++) sk += '<button type="button" class="wkf-sk' + (+p.funny === k ? ' is-on' : '') + '" data-act="play-funny" data-val="' + k + '" aria-pressed="' + (+p.funny === k) + '" aria-label="' + k + ' von 7' + (k === 1 ? ', gar nicht witzig' : k === 7 ? ', sehr witzig' : '') + '">' + k + '</button>';
+				h += '<div class="wkf-play-fb" role="group" aria-label="Wie witzig fandet ihr es? 1 gar nicht, 7 sehr"><p>Wie witzig fandet ihr es?</p><div class="wkf-skala"><div class="wkf-sk-row">' + sk + '</div><div class="wkf-sk-ends" aria-hidden="true"><span>gar nicht</span><span>sehr witzig</span></div></div>' +
+					(p.funny ? '<p class="wkf-play-fbt">' + esc(E.funnyFeedback(+p.funny <= 2 ? 'little' : +p.funny <= 5 ? 'some' : 'very').replace(/^[^:]+: /, '')) + '</p>' : '') +
 					'<p class="wkf-play-fine">Nur für euch: Nichts davon wird gespeichert.</p></div>';
 				var more = p.loop || p.idx < p.items.length - 1;
 				var nextBtn = more ? btn(p.loop ? 'Nächstes Rätsel' : 'Nächstes Rätsel (' + (p.idx + 2) + ' von ' + p.items.length + ')', 'play-next', { cls: 'wkf-btn--peach', icon: ICON.pfeil }) : '';

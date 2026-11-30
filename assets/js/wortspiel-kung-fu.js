@@ -1550,7 +1550,7 @@
 			}
 			return head(6) + ideaSwitch() + '<p class="wkf-lead">Fertig zum Ausprobieren. Im Spielmodus sieht man nur das Rätsel, die Lösung erst nach dem Aufdecken.</p>' +
 				'<div class="wkf-final"><p class="wkf-riddle">' + esc(r) + '</p><p class="wkf-final-a">Lösung: <b>' + marked(a.original, i.word) + '</b> · aus ' + esc(a.original) + '</p>' + (sceneText() ? '<p class="wkf-small">' + esc(sceneText()) + '</p>' : '') +
-				'<div class="wkf-row">' + btn('Verdeckt spielen', 'play-own', { cls: 'wkf-btn--peach', iconL: ICON.auge }) + btn('Rätsel kopieren', 'copy', { cls: 'wkf-btn--ghost', iconL: ICON.kopie }) + '</div><p class="wkf-small" data-ref="copyinfo" aria-live="polite"></p>' +
+				'<div class="wkf-row">' + btn('Verdeckt spielen', 'play-own', { cls: 'wkf-btn--peach', iconL: ICON.auge }) + btn('Als Link schicken', 'share-link', { cls: 'wkf-btn--ghost', iconL: ICON.pfeil }) + btn('Rätsel kopieren', 'copy', { cls: 'wkf-btn--ghost', iconL: ICON.kopie }) + '</div><p class="wkf-small" data-ref="copyinfo" aria-live="polite"></p>' +
 				'<div class="wkf-cardbox"><p class="wkf-sub">Rätselkarte <span class="wkf-small wkf-muted">Rätsel vorn, Auflösung auf dem Kopf. Zum Ausdrucken, Verschicken oder fürs Witzbuch. Im PDF ist der Link klickbar.</span></p><div class="wkf-row">' + btn('Karte als Bild', 'card-dl', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + btn('Als PDF', 'card-pdf', { cls: 'wkf-btn--ghost', iconL: ICON.dl }) + (CAN_SHARE ? btn('Teilen', 'card-share', { cls: 'wkf-btn--ghost' }) : '') + '</div><p class="wkf-small" data-ref="cardinfo" aria-live="polite"></p></div></div>' + multi +
 				'<div class="wkf-selfcheck"><p class="wkf-sub">Wie gut sitzt es? <span class="wkf-small wkf-muted">Freiwillig. Eure eigene Einschätzung, kein Punktestand.</span></p><ul class="wkf-rates">' + rows + '</ul>' + hintHtml + '</div>' +
 				'<div class="wkf-after"><div><p class="wkf-sub">Danach weiterspinnen</p><p class="wkf-small">Das Rätsel steht. Jetzt darf es wild werden: Malt ' + esc(i.word) + ', erfindet eine kleine Geschichte dazu oder schreibt alles ins Witzbuch.</p>' +
@@ -1641,6 +1641,36 @@
 		}
 		var CARD_CTA = 'Lust auf ein eigenes Rätsel?', CARD_URL_TXT = 'dehumore.com/wortspiel-kung-fu', CARD_URL = 'https://dehumore.com/wortspiel-kung-fu/';
 		var SHARE_TXT = 'Welches Tier steckt hier drin? Lust auf ein eigenes Rätsel: ' + CARD_URL;
+		function packRiddle(it) {
+			var j = JSON.stringify({ r: it.riddle, w: it.word, o: it.original, s: it.segments || [it.original] });
+			return CARD_URL + '#r=' + btoa(unescape(encodeURIComponent(j))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+		}
+		function unpackRiddle(h) {
+			try {
+				var m = /[#&]r=([A-Za-z0-9_-]+)/.exec(h || ''); if (!m) return null;
+				var b = m[1].replace(/-/g, '+').replace(/_/g, '/'); while (b.length % 4) b += '=';
+				var o = JSON.parse(decodeURIComponent(escape(atob(b))));
+				function str(x, n) { return typeof x === 'string' && x.trim() && x.length <= n ? x.trim() : null; }
+				var r = str(o.r, 300), w = str(o.w, 40), og = str(o.o, 40);
+				if (!r || !w || !og) return null;
+				var sg = Array.isArray(o.s) && o.s.length <= 4 && o.s.every(function (x) { return typeof x === 'string' && x.length <= 40; }) && o.s.join('') === og ? o.s : [og];
+				return { riddle: r, word: w, original: og, segments: sg, shared: true };
+			} catch (e) { return null; }
+		}
+		function clearHash() { try { if (/[#&]r=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+		function sendText(text, url, info) {
+			var full = url ? text + ' ' + url : text;
+			if (navigator.share) {
+				var data = url ? { text: text, url: url } : { text: text };
+				return navigator.share(data).catch(function () {});
+			}
+			var wa = 'https://wa.me/?text=' + encodeURIComponent(full);
+			if (info) {
+				var done = function (ok) { info.innerHTML = (ok ? 'Link kopiert. ' : '') + '<a href="' + wa + '" target="_blank" rel="noopener">Per WhatsApp schicken</a>'; };
+				if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(full).then(function () { done(true); }, function () { done(false); });
+				else done(false);
+			} else window.open(wa, '_blank', 'noopener');
+		}
 		function canvasBlob(c, type, q) { return new Promise(function (res) { c.toBlob(function (b) { res(b); }, type, q); }); }
 		/* Kleines PDF: Karte als Bild, Link unten klickbar */
 		function cardPdf(c) {
@@ -1724,11 +1754,11 @@
 		function renderPlay() {
 			var p = S.play, it = p.item;
 			var h = '<div class="wkf-play-in' + (p.phase === 1 ? ' is-bam' : '') + '" role="dialog" aria-modal="true" aria-labelledby="' + uid + '-pt">' +
-				'<div class="wkf-play-top"><span class="wkf-play-k">Spielmodus · verdeckt' + (p.items.length > 1 && !p.loop ? ' · Rätsel ' + (p.idx + 1) + ' von ' + p.items.length : '') + '</span>' + btn('Schließen', 'play-close', { cls: 'wkf-btn--onDark wkf-btn--small', iconL: ICON.x }) + '</div>' +
+				'<div class="wkf-play-top"><span class="wkf-play-k">' + (it.shared ? 'Ein Rätsel für dich' : 'Spielmodus · verdeckt') + (p.items.length > 1 && !p.loop ? ' · Rätsel ' + (p.idx + 1) + ' von ' + p.items.length : '') + '</span>' + btn('Schließen', 'play-close', { cls: 'wkf-btn--onDark wkf-btn--small', iconL: ICON.x }) + '</div>' +
 				'<div class="wkf-play-body">';
 			if (p.phase === 0) {
 				// Phase 0: nur das Rätsel
-				h += '<p class="wkf-play-hint">Vorlesen. Wer rät, sagt seine Idee laut.</p>' +
+				h += '<p class="wkf-play-hint">' + (it.shared ? 'Dir hat jemand ein Tierrätsel geschickt. Welches Tier steckt hier drin?' : 'Vorlesen. Wer rät, sagt seine Idee laut.') + '</p>' +
 					'<h2 class="wkf-play-q" id="' + uid + '-pt" tabindex="-1" data-focus>' + esc(it.riddle) + '</h2>' +
 					'<div class="wkf-row wkf-row--c">' + btn('Auflösen', 'play-reveal', { cls: 'wkf-btn--peach wkf-btn--big', iconL: ICON.auge }) + '</div>';
 			} else if (p.phase === 1) {
@@ -1744,9 +1774,15 @@
 					(it.scene ? '<p class="wkf-play-scene">' + esc(it.scene) + '</p>' : '') + '</div>';
 				var sk = '';
 				for (var k = 1; k <= 7; k++) sk += '<button type="button" class="wkf-sk' + (+p.funny === k ? ' is-on' : '') + '" data-act="play-funny" data-val="' + k + '" aria-pressed="' + (+p.funny === k) + '" aria-label="' + k + ' von 7' + (k === 1 ? ', gar nicht witzig' : k === 7 ? ', sehr witzig' : '') + '">' + k + '</button>';
-				h += '<div class="wkf-play-fb" role="group" aria-label="Wie witzig fandet ihr es? 1 gar nicht, 7 sehr"><p>Wie witzig fandet ihr es?</p><div class="wkf-skala"><div class="wkf-sk-row">' + sk + '</div><div class="wkf-sk-ends" aria-hidden="true"><span>gar nicht</span><span>sehr witzig</span></div></div>' +
-					(p.funny ? '<p class="wkf-play-fbt">' + esc(E.funnyFeedback(+p.funny <= 2 ? 'little' : +p.funny <= 5 ? 'some' : 'very').replace(/^[^:]+: /, '')) + '</p>' : '') +
-					'<p class="wkf-play-fine">Nur für euch: Nichts davon wird gespeichert.</p></div>';
+				var fq = it.shared ? 'Wie witzig findest du es?' : 'Wie witzig fandet ihr es?';
+				h += '<div class="wkf-play-fb" role="group" aria-label="' + fq + ' 1 gar nicht, 7 sehr"><p>' + fq + '</p><div class="wkf-skala"><div class="wkf-sk-row">' + sk + '</div><div class="wkf-sk-ends" aria-hidden="true"><span>gar nicht</span><span>sehr witzig</span></div></div>' +
+					(p.funny && !it.shared ? '<p class="wkf-play-fbt">' + esc(E.funnyFeedback(+p.funny <= 2 ? 'little' : +p.funny <= 5 ? 'some' : 'very').replace(/^[^:]+: /, '')) + '</p>' : '') +
+					'<p class="wkf-play-fine">' + (it.shared ? 'Nichts davon wird gespeichert. Ob du antwortest, entscheidest du.' : 'Nur für euch: Nichts davon wird gespeichert.') + '</p></div>';
+				if (it.shared) {
+					h += '<div class="wkf-row wkf-row--c">' + btn('Antwort zurückschicken', 'share-back', { cls: 'wkf-btn--peach', iconL: ICON.pfeil }) + '</div>' +
+						'<p class="wkf-play-own"><button type="button" class="wkf-btn wkf-btn--text wkf-btn--onDarkText" data-act="own-start"><span>Lust auf ein eigenes Rätsel? Hier bauen</span></button></p>';
+					h += '</div></div>'; playEl.innerHTML = h; return;
+				}
 				var more = p.loop || p.idx < p.items.length - 1;
 				var nextBtn = more ? btn(p.loop ? 'Nächstes Rätsel' : 'Nächstes Rätsel (' + (p.idx + 2) + ' von ' + p.items.length + ')', 'play-next', { cls: 'wkf-btn--peach', icon: ICON.pfeil }) : '';
 				h += '<div class="wkf-row wkf-row--c">' + nextBtn + (it.own ? (more ? '' : btn('Rollen tauschen: neue Runde', 'swap', { cls: 'wkf-btn--peach', iconL: ICON.tausch })) + btn('Rätsel überarbeiten', 'play-edit', { cls: 'wkf-btn--onDark' }) : '') + '</div>';
@@ -1896,7 +1932,14 @@
 					P.idx = n; P.item = P.items[n]; P.phase = 0; P.feedback = null; P.funny = null;
 					renderPlay(); playFocus(); break;
 				case 'play-funny': S.play.funny = S.play.funny === val ? null : val; renderPlay(); var fub = playEl.querySelector('[data-act="play-funny"][data-val="' + val + '"]'); if (fub) fub.focus(); break;
-				case 'play-close': closePlay(); break;
+				case 'play-close': if (S.play && S.play.item.shared) clearHash(); closePlay(); break;
+				case 'share-back':
+					var sp = S.play, f = +sp.funny, emo = f >= 6 ? ' 🤣' : f >= 3 ? ' 😄' : f ? ' 🙂' : '';
+					sendText('Zu deinem Rätsel „' + sp.item.word + '“: ' + (f ? f + ' von 7 auf der Witzig-Skala' + emo : 'Hab es gelöst!') + ' (Wortspiel-Kung-Fu)'); break;
+				case 'own-start': clearHash(); closePlay(); fresh(true); S.view = 'build'; render(true); break;
+				case 'share-link':
+					var sl = chosenIdea(); if (!sl) break;
+					sendText('Welches Tier steckt hier drin? Rate mal:', packRiddle(playItemOf(sl)), appEl.querySelector('[data-ref="copyinfo"]')); break;
 				case 'play-reveal': S.play.phase = 1; renderPlay(); playFocus(); break;
 				case 'play-orig': S.play.phase = 2; renderPlay(); playFocus(); break;
 				case 'play-fb': S.play.feedback = S.play.feedback === val ? null : val; renderPlay(); var fbb = playEl.querySelector('[data-act="play-fb"][data-val="' + val + '"]'); if (fbb) fbb.focus(); break;
@@ -2038,7 +2081,7 @@
 			if (next) next.focus(); else if (cp[0] === 'orig') refocus('#' + uid + '-hid0');
 		});
 		playEl.addEventListener('keydown', function (e) {
-			if (e.key === 'Escape') { e.preventDefault(); closePlay(); return; }
+			if (e.key === 'Escape') { e.preventDefault(); if (S.play && S.play.item.shared) clearHash(); closePlay(); return; }
 			if (e.key !== 'Tab') return;
 			var f = playEl.querySelectorAll('button:not([disabled]), [tabindex="-1"]');
 			var list = Array.prototype.filter.call(f, function (x) { return x.tagName === 'BUTTON'; });
@@ -2049,6 +2092,8 @@
 		});
 
 		render();
+		var shared = unpackRiddle(location.hash);
+		if (shared) openPlay([shared], 0, false);
 	}
 
 	function init() {

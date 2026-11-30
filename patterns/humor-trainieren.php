@@ -94,7 +94,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			</div>
 			<div class="tr-wkf-card" aria-hidden="true">
 				<p class="k">Welches Tier steckt hier drin?</p>
-				<p class="q">„Was chillt am Strand, ist mega cool und macht piep, piep, piep?“</p>
+				<p class="q">„Was hat acht Beine, lebt in den Bergen und singt so laut, dass sich alle die Ohren zuhalten?“</p>
 				<p class="a">Auflösung in der Übung</p>
 			</div>
 		</div>

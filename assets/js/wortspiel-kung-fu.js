@@ -1265,7 +1265,8 @@
 			i.ai = { loading: true }; box();
 			var prompt = 'Du hilfst in einer Familien-Übung zu Wortspielen. Aus einem Tiernamen wird durch Lautänderung ein neues Wort, das ein überraschendes Bild erzeugt.\n' +
 				'Tier: ' + S.animal.original + '\nNeues Wort: ' + i.word + '\n' +
-				'Schätze ein, wie witzig das Bild ist, das dieses neue Wort im Kopf erzeugt. Kriterien: Wie absurd, menschlich, übertrieben oder frech (aber harmlos) ist das Bild? Gibt es das so noch nicht? Bewerte das Bild, nicht die Rechtschreibung.\n' +
+				'Prüfe zuerst genau, was in dem neuen Wort steckt: Ist es selbst oder ein Teil davon ein echtes Wort, auch aus Dialekt oder Umgangssprache (österreichisch, bairisch, schwäbisch, schweizerisch, berlinerisch, Jugendsprache)? Beispiele: Schas ist österreichisch für Furz, Gaudi bairisch für Spaß, Gschwätz schwäbisch für Gerede. Nimm die witzigste naheliegende Bedeutung und nenne sie im Feld bild.\n' +
+				'Schätze dann ein, wie witzig das Bild ist, das dieses neue Wort im Kopf erzeugt. Kriterien: Wie absurd, menschlich, übertrieben oder frech (aber harmlos) ist das Bild? Gibt es das so noch nicht? Bewerte das Bild, nicht die Rechtschreibung.\n' +
 				'Antworte kindgerecht, freundlich, auf Deutsch, ohne Gedankenstriche, nur als JSON: {"stufe": 1|2|3 (1 = zum Schmunzeln, 2 = witzig, 3 = sehr witzig), "bild": "ein Satz, welches Bild entsteht", "warum": "ein bis zwei Sätze, was daran witzig ist oder fehlt", "tipp": "eine konkrete Idee, wie es noch witziger wird"}';
 			(AI.server ? AI.rate(S.animal.original, i.word) : AI.json(prompt, { modelTier: 'quick' })).then(function (res) {
 				i.ai = { res: res || {} }; box();

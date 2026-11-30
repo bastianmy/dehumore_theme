@@ -88,7 +88,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 		<div class="tr-wkf dh-rise">
 			<div class="tr-wkf-txt">
 				<p class="dh-kicker">Übung zum Ausprobieren · auch mit Kindern</p>
-				<h2 class="dh-h2" id="h-wkf">Wortspiel‑Kung‑Fu: ein Laut anders, ein ganz neues Tier.</h2>
+				<h2 class="dh-h2" id="h-wkf"><span class="nw">Wortspiel-Kung-Fu:</span> ein Laut anders, ein ganz neues Tier.</h2>
 				<p>Mehrdeutigkeit lässt sich auch spielerisch trainieren. Aus der Vogelspinne wird die Jodelspinne, aus dem Eisbären der Fleißbär. Ihr verändert einen Laut, überlegt, was das neue Tier macht, und baut daraus ein Rätsel. Dauert ein paar Minuten und klappt am Küchentisch genauso wie im Klassenzimmer.</p>
 				<div class="dh-actions"><a class="dh-btn" href="/wortspiel-kung-fu/">Zur Übung</a></div>
 			</div>

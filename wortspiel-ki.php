@@ -119,7 +119,7 @@ function dehumore_ki_anfrage( WP_REST_Request $req ) {
 		return dehumore_ki_fehler( 'eingabe', 400 );
 	}
 
-	$cache_key = 'dehumore_ki_' . md5( mb_strtolower( $tier . '|' . $wort ) );
+	$cache_key = 'dehumore_ki2_' . md5( mb_strtolower( $tier . '|' . $wort ) );
 	$gemerkt   = get_transient( $cache_key );
 	if ( is_array( $gemerkt ) ) {
 		return new WP_REST_Response( $gemerkt, 200 );
@@ -138,14 +138,15 @@ function dehumore_ki_anfrage( WP_REST_Request $req ) {
 
 	$prompt = "Du hilfst in einer Familien-Übung zu Wortspielen. Aus einem Tiernamen wird durch Lautänderung ein neues Wort, das ein überraschendes Bild erzeugt.\n"
 		. 'Tier: ' . $tier . "\nNeues Wort: " . $wort . "\n"
-		. "Schätze ein, wie witzig das Bild ist, das dieses neue Wort im Kopf erzeugt. Kriterien: Wie absurd, menschlich, übertrieben oder frech (aber harmlos) ist das Bild? Gibt es das so noch nicht? Bewerte das Bild, nicht die Rechtschreibung.\n"
+		. "Prüfe zuerst genau, was in dem neuen Wort steckt: Ist es selbst oder ein Teil davon ein echtes Wort, auch aus Dialekt oder Umgangssprache (österreichisch, bairisch, schwäbisch, schweizerisch, berlinerisch, Jugendsprache)? Beispiele: Schas ist österreichisch für Furz, Gaudi bairisch für Spaß, Gschwätz schwäbisch für Gerede. Nimm die witzigste naheliegende Bedeutung und nenne sie im Feld bild.\n"
+		. "Schätze dann ein, wie witzig das Bild ist, das dieses neue Wort im Kopf erzeugt. Kriterien: Wie absurd, menschlich, übertrieben oder frech (aber harmlos) ist das Bild? Gibt es das so noch nicht? Bewerte das Bild, nicht die Rechtschreibung.\n"
 		. 'Antworte kindgerecht, freundlich und kurz auf Deutsch, ohne Gedankenstriche. stufe: 1 = zum Schmunzeln, 2 = witzig, 3 = sehr witzig. bild: ein Satz, welches Bild entsteht. warum: ein bis zwei Sätze, was daran witzig ist oder fehlt. tipp: eine konkrete Idee, wie es noch witziger wird.';
 
 	$body = array(
 		'model'         => DEHUMORE_KI_MODELL,
 		'max_tokens'    => 4000,
 		'output_config' => array(
-			'effort' => 'low',
+			'effort' => 'medium',
 			'format' => array(
 				'type'   => 'json_schema',
 				'schema' => array(

@@ -365,11 +365,11 @@ add_filter( 'wpl_is_likes_visible', '__return_false', 99 );
 add_filter( 'jetpack_sharing_counts', '__return_false', 99 );
 
 /**
- * Danke-Seiten und noch nicht verlinkte Seiten (Wortspiel-Kung-Fu, Bastian 30.11.2026:
- * nur mit Link aufrufbar) nicht in Google und nicht in der Sitemap.
+ * Danke-Seiten nicht in Google und nicht in der Sitemap.
+ * (Wortspiel-Kung-Fu ist seit 30.11.2026 auf Bastians Wunsch indexierbar.)
  */
 function dehumore_noindex_slugs() {
-	return array( 'newsletter-bestaetigt', 'wortspiel-kung-fu' );
+	return array( 'newsletter-bestaetigt' );
 }
 function dehumore_noindex_seite() {
 	return is_page( dehumore_noindex_slugs() );

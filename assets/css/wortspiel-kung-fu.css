@@ -529,3 +529,11 @@ html.wkf-noscroll, html.wkf-noscroll body { overflow: hidden; }
 .wkf .wkf-tiledet summary { cursor: pointer; font-family: var(--wkf-display); font-weight: 700; font-size: 15px; padding: 6px 0; }
 .wkf .wkf-tiledet[open] summary { margin-bottom: 6px; }
 .wkf .wkf-tiledet > p { margin: 0 0 10px; }
+
+/* Witzigkeit: 7er-Skala im Spielmodus */
+.wkf .wkf-skala { display: grid; gap: 6px; width: 100%; max-width: 380px; }
+.wkf .wkf-sk-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.wkf .wkf-sk { min-height: 44px; border-radius: 10px; border: 1.5px solid rgba(254, 244, 238, .55); background: transparent; color: var(--wkf-paper); font-family: var(--wkf-display); font-weight: 700; font-size: 16px; cursor: pointer; }
+.wkf .wkf-sk:hover, .wkf .wkf-sk.is-on { background: var(--wkf-paper); border-color: var(--wkf-paper); color: var(--wkf-ink); }
+.wkf .wkf-sk:focus-visible { outline: 3px solid var(--wkf-peach); outline-offset: 2px; }
+.wkf .wkf-sk-ends { display: flex; justify-content: space-between; font-size: 13px; color: rgba(254, 244, 238, .75); }

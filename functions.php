@@ -391,18 +391,46 @@ add_filter( 'wpseo_exclude_from_sitemap_by_post_ids', function ( $ids ) {
  * Standard-Teilen-Bild (1200 × 630) für Seiten ohne eigenes Beitragsbild.
  */
 add_action( 'wpseo_add_opengraph_additional_images', function ( $bilder ) {
-	if ( is_object( $bilder ) && method_exists( $bilder, 'add_image' ) ) {
-		$bilder->add_image(
-			array(
-				'url'    => get_theme_file_uri( 'assets/img/dehumore-teilen.jpg' ),
-				'width'  => 1200,
-				'height' => 630,
-				'type'   => 'image/jpeg',
-				'alt'    => dehumore_en() ? 'De:Humore – humour as a window into the human mind. Dr Bastian Mayerhofer' : 'De:Humore – Humor als Fenster auf den menschlichen Geist. Dr. Bastian Mayerhofer',
-			)
-		);
+	if ( ! is_object( $bilder ) || ! method_exists( $bilder, 'add_image' ) ) {
+		return;
 	}
+	$bild = 'assets/img/dehumore-teilen.jpg';
+	$alt  = dehumore_en() ? 'De:Humore – humour as a window into the human mind. Dr Bastian Mayerhofer' : 'De:Humore – Humor als Fenster auf den menschlichen Geist. Dr. Bastian Mayerhofer';
+	// Wortspiel-Kung-Fu: eigenes Teilen-Bild, weil die Seite vor allem als Rätsel-Link geteilt wird.
+	if ( is_page( array( 'wortspiel-kung-fu', 'wordplay-kung-fu' ) ) ) {
+		$bild = dehumore_en() ? 'assets/img/wordplay-kung-fu-share.jpg' : 'assets/img/wortspiel-kung-fu-teilen.jpg';
+		$alt  = dehumore_en() ? 'Wordplay Kung Fu: Which animal is hiding in here?' : 'Wortspiel-Kung-Fu: Welches Tier steckt hier drin?';
+	}
+	$bilder->add_image(
+		array(
+			'url'    => get_theme_file_uri( $bild ),
+			'width'  => 1200,
+			'height' => 630,
+			'type'   => 'image/jpeg',
+			'alt'    => $alt,
+		)
+	);
 } );
+
+/**
+ * Favicon und App-Symbol: Gehirn-Marke ohne Schriftzug auf Soft White (assets/img/icon).
+ * Ersetzt das alte Website-Symbol (2022, mit Schrift), ohne die Mediathek anzufassen.
+ */
+add_filter( 'get_site_icon_url', function ( $url, $size ) {
+	$groessen = array( 32, 48, 180, 192, 270, 512 );
+	$passend  = 512;
+	foreach ( $groessen as $g ) {
+		if ( $g >= $size ) {
+			$passend = $g;
+			break;
+		}
+	}
+	return get_theme_file_uri( 'assets/img/icon/dehumore-icon-' . $passend . '.png' );
+}, 20, 2 );
+add_action( 'do_faviconico', function () {
+	wp_safe_redirect( get_theme_file_uri( 'assets/img/icon/favicon.ico' ), 301 );
+	exit;
+}, 5 );
 
 /**
  * Themen-Kategorien von Humor-Wissen, in fester Reihenfolge, mit ihrer Pillar-Seite.

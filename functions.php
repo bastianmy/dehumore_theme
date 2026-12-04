@@ -182,7 +182,9 @@ add_action( 'wp_enqueue_scripts', function () {
 			wp_enqueue_style( 'dehumore-' . $seite[0], get_theme_file_uri( 'assets/css/' . $seite[0] . '.css' ), array( 'dehumore' ), $v );
 		}
 	}
-	wp_enqueue_script( 'dehumore-' . $script, get_theme_file_uri( 'assets/js/' . $script . '.js' ), array(), $v, array( 'in_footer' => true, 'strategy' => 'defer' ) );
+	/* Englische Seite: eigene Skriptfassung, falls vorhanden (assets/js/<seite>.en.js). */
+	$datei = ( dehumore_en() && file_exists( get_theme_file_path( 'assets/js/' . $script . '.en.js' ) ) ) ? $script . '.en' : $script;
+	wp_enqueue_script( 'dehumore-' . $script, get_theme_file_uri( 'assets/js/' . $datei . '.js' ), array(), $v, array( 'in_footer' => true, 'strategy' => 'defer' ) );
 } );
 
 add_action( 'init', function () {
@@ -259,6 +261,7 @@ function dehumore_meta_beschreibung() {
 			'humor-in-organisationen'   => 'Training, workshops and keynotes on humour in leadership, communication and teams: research-based and practical, with Dr Bastian Mayerhofer.',
 			'blog'                      => 'Humour Insights from De:Humore: articles on humour research and cognitive science, clearly explained, with ideas for communication and everyday life.',
 			'glossar'                   => 'The De:Humore humour glossary: terms from humour research and psychology such as incongruity, humour styles or effect size, explained briefly and clearly.',
+			'wortspiel-kung-fu'         => 'Wordplay Kung Fu: play with language and invent animal riddles together, where one changed sound turns a word into a punchline. An exercise for families and schools.',
 			'ueber'                     => 'De:Humore is Dr Bastian Mayerhofer’s platform for humour research and how to apply it: clear, nuanced and made to try out.',
 		);
 	}

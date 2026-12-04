@@ -911,7 +911,7 @@
 		var KI = (typeof window !== 'undefined' && window.DH_WKF_KI && window.DH_WKF_KI.url) ? window.DH_WKF_KI : null;
 		if (KI && typeof fetch === 'function') {
 			AI = { server: true, rate: function (tier, wort) {
-				return fetch(KI.url, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tier: tier, wort: wort }) })
+				return fetch(KI.url, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tier: tier, wort: wort, lang: KI.lang || 'de' }) })
 					.then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) {
 						if (r.ok && d && d.stufe) return d;
 						var f = (d && d.fehler) || 'ki';

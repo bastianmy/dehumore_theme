@@ -7,6 +7,9 @@
  * Übung für Familie und Schule. Die App (assets/js/wortspiel-kung-fu.js) hängt sich an [data-wkf].
  * Quelle und Tests: Projektordner website/wortspiel-kung-fu (src/, tests/).
  */
+if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'wortspiel-kung-fu' ) ) {
+	return;
+}
 ?>
 <!-- wp:html -->
 <main id="start" class="wk-seite">
@@ -62,7 +65,7 @@
 		<div class="wkf" data-wkf>
 			<noscript><p class="wk-noscript">Die Übung braucht JavaScript. Ohne geht es auch: Nehmt ein Tier mit zwei Namensteilen, verändert möglichst wenige Laute (Nashorn → Spaßhorn) und überlegt, was dieses neue Tier tun würde. Dann baut ihr daraus ein Rätsel.</p></noscript>
 		</div>
-		<p class="wk-privat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Läuft komplett in deinem Browser. Nichts wird gespeichert oder verschickt, kein Konto, kein Tracking. Beim Neuladen ist alles weg.</p>
+		<p class="wk-privat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Läuft komplett in deinem Browser. Nichts wird gespeichert oder verschickt, kein Konto, kein Tracking. Nur wenn ihr eine KI-Einschätzung anfragt, gehen Tier und neues Wort an den KI-Dienst. Beim Neuladen ist alles weg.</p>
 	</section>
 
 	<section class="dh-wrap wk-tipps" aria-labelledby="h-tipps">

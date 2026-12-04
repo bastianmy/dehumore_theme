@@ -85,6 +85,7 @@ add_action( 'rest_api_init', function () {
 		'args'                => array(
 			'tier' => array( 'type' => 'string', 'required' => true ),
 			'wort' => array( 'type' => 'string', 'required' => true ),
+			'lang' => array( 'type' => 'string', 'enum' => array( 'de', 'en' ), 'default' => 'de' ),
 		),
 	) );
 } );
@@ -119,7 +120,8 @@ function dehumore_ki_anfrage( WP_REST_Request $req ) {
 		return dehumore_ki_fehler( 'eingabe', 400 );
 	}
 
-	$cache_key = 'dehumore_ki2_' . md5( mb_strtolower( $tier . '|' . $wort ) );
+	$en        = 'en' === $req->get_param( 'lang' );
+	$cache_key = 'dehumore_ki2_' . md5( mb_strtolower( $tier . '|' . $wort ) . ( $en ? '|en' : '' ) );
 	$gemerkt   = get_transient( $cache_key );
 	if ( is_array( $gemerkt ) ) {
 		return new WP_REST_Response( $gemerkt, 200 );
@@ -141,6 +143,15 @@ function dehumore_ki_anfrage( WP_REST_Request $req ) {
 		. "Prüfe zuerst genau, was in dem neuen Wort steckt: Ist es selbst oder ein Teil davon ein echtes Wort, auch aus Dialekt oder Umgangssprache (österreichisch, bairisch, schwäbisch, schweizerisch, berlinerisch, Jugendsprache)? Beispiele: Schas ist österreichisch für Furz, Gaudi bairisch für Spaß, Gschwätz schwäbisch für Gerede. Nimm die witzigste naheliegende Bedeutung und nenne sie im Feld bild.\n"
 		. "Schätze dann ein, wie witzig das Bild ist, das dieses neue Wort im Kopf erzeugt. Kriterien: Wie absurd, menschlich, übertrieben oder frech (aber harmlos) ist das Bild? Gibt es das so noch nicht? Bewerte das Bild, nicht die Rechtschreibung.\n"
 		. 'Antworte kindgerecht, freundlich und kurz auf Deutsch, ohne Gedankenstriche. stufe: 1 = zum Schmunzeln, 2 = witzig, 3 = sehr witzig. bild: ein Satz, welches Bild entsteht. warum: ein bis zwei Sätze, was daran witzig ist oder fehlt. tipp: eine konkrete Idee, wie es noch witziger wird.';
+
+	if ( $en ) {
+		// Englisch: britisches Englisch, ohne Dialekt-Prüfung (Bastian, 30.11.2026).
+		$prompt = "You are helping with a family wordplay exercise. By changing a sound in an animal's name, a new word is made that creates a surprising picture.\n"
+			. 'Animal: ' . $tier . "\nNew word: " . $wort . "\n"
+			. "First check carefully what is inside the new word: is it, or part of it, a real English word? Take the funniest obvious meaning and name it in the field bild.\n"
+			. "Then judge how funny the picture is that this new word creates in your head. Criteria: how absurd, human, exaggerated or cheeky (but harmless) is the picture? Is it something new? Judge the picture, not the spelling.\n"
+			. 'Answer in British English, child-friendly, warm and short, without dashes. stufe: 1 = makes you smile, 2 = funny, 3 = very funny. bild: one sentence on which picture appears. warum: one or two sentences on what is funny about it or what is missing. tipp: one concrete idea to make it even funnier.';
+	}
 
 	$body = array(
 		'model'         => DEHUMORE_KI_MODELL,
@@ -212,5 +223,5 @@ add_action( 'wp_enqueue_scripts', function () {
 	if ( ! function_exists( 'dehumore_ist_seite' ) || ! dehumore_ist_seite( 'wortspiel-kung-fu' ) || ! dehumore_ki_aktiv() ) {
 		return;
 	}
-	wp_add_inline_script( 'dehumore-wortspiel-kung-fu', 'window.DH_WKF_KI=' . wp_json_encode( array( 'url' => esc_url_raw( rest_url( 'dehumore/v1/wortspiel-ki' ) ) ) ) . ';', 'before' );
+	wp_add_inline_script( 'dehumore-wortspiel-kung-fu', 'window.DH_WKF_KI=' . wp_json_encode( array( 'url' => esc_url_raw( rest_url( 'dehumore/v1/wortspiel-ki' ) ), 'lang' => dehumore_en() ? 'en' : 'de' ) ) . ';', 'before' );
 }, 30 );

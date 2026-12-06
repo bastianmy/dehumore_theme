@@ -134,10 +134,27 @@ function dehumore_sprachregler() {
 	$html  = '<div class="dh-lang" role="group" aria-label="' . esc_attr( $label ) . '">';
 	foreach ( array( 'de' => array( 'DE', 'Deutsch' ), 'en' => array( 'EN', 'English' ) ) as $slug => $text ) {
 		$aktiv = ! empty( $sprachen[ $slug ]['current_lang'] );
-		$html .= '<a href="' . esc_url( $sprachen[ $slug ]['url'] ) . '" lang="' . esc_attr( $slug ) . '" hreflang="' . esc_attr( $slug ) . '" title="' . esc_attr( $text[1] ) . '"' . ( $aktiv ? ' aria-current="true"' : '' ) . '>' . esc_html( $text[0] ) . '</a>';
+		// Das Sprach-Cookie von Polylang vor dem Wechsel auf die Zielsprache setzen. Sonst
+		// schickt Polylang die deutsche Startseite mit dem alten Cookie „en“ zurück nach /en/
+		// (passiert v. a. in Safari auf dem iPhone, wo kein Referrer mitkommt).
+		$cookie = "document.cookie='pll_language=" . $slug . ";path=/;max-age=31536000;samesite=lax" . ( is_ssl() ? ';secure' : '' ) . "'";
+		$html  .= '<a href="' . esc_url( $sprachen[ $slug ]['url'] ) . '" lang="' . esc_attr( $slug ) . '" hreflang="' . esc_attr( $slug ) . '" title="' . esc_attr( $text[1] ) . '"' . ( $aktiv ? ' aria-current="true"' : '' ) . ' onclick="' . esc_attr( $cookie ) . '">' . esc_html( $text[0] ) . '</a>';
 	}
 	return $html . '<span class="dh-lang-knopf" aria-hidden="true"></span></div>';
 }
+
+/**
+ * Polylang darf nicht nach Browsersprache oder Cookie umleiten (so war es eingerichtet).
+ * Steht die Option doch auf an, leitet Polylang die deutsche Startseite für Besucher mit
+ * Sprach-Cookie „en“ nach /en/ um, und man kommt nicht mehr zurück auf Deutsch.
+ */
+add_action( 'init', function () {
+	$o = get_option( 'polylang' );
+	if ( is_array( $o ) && ! empty( $o['browser'] ) ) {
+		$o['browser'] = 0;
+		update_option( 'polylang', $o );
+	}
+} );
 
 /**
  * Welche gestaltete Seite gerade angezeigt wird: array( slug, hat_css ) oder null.

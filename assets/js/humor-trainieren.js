@@ -46,6 +46,6 @@
 		document.addEventListener('click', function () { tip.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); });
 		document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { tip.classList.remove('is-open'); btn.setAttribute('aria-expanded', 'false'); btn.blur(); } });
 	});
-	var io = new IntersectionObserver(function (entries) { entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: 0.15 });
+	var io = new IntersectionObserver(function (entries) { var k = 0; entries.forEach(function (e) { if (e.isIntersecting) { var el = e.target; if (k) { el.style.transitionDelay = Math.min(k, 4) * 60 + 'ms'; setTimeout(function () { el.style.transitionDelay = ''; }, 1000); } k++; el.classList.add('is-in'); io.unobserve(el); } }); }, { threshold: 0.15 });
 	document.querySelectorAll('.dh-rise').forEach(function (el) { if (reduce) el.classList.add('is-in'); else io.observe(el); });
 })();

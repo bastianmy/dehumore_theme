@@ -3,7 +3,7 @@ Theme Name: De:Humore
 Theme URI: https://dehumore.com
 Author: Dr. Bastian Mayerhofer
 Description: Block-Theme für De:Humore. Dark Teal, Soft White, Lime, Peach und Indigo, Montserrat und Nunito (lokal eingebunden). Aus dem freigegebenen Prototyp (Übergabe 22.11.2026) erzeugt.
-Version: 0.6.1
+Version: 0.6.2
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
@@ -102,15 +102,19 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 :root body .dh-lang { position: relative; display: inline-grid; grid-template-columns: 1fr 1fr; flex: none; padding: 3px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--paper); }
 :root body .dh-lang a { position: relative; z-index: 1; min-width: 34px; padding: 5px 7px; font-family: var(--display); font-weight: 700; font-size: 12px; letter-spacing: .08em; line-height: 1.2; text-align: center; text-decoration: none; color: var(--ink); border-radius: 999px; transition: color .25s; }
 :root body .dh-lang a[aria-current] { color: var(--paper); }
+/* Fitts: unsichtbar vergrößerte Tippfläche, 44 px hoch (optisch unverändert). */
+:root body .dh-lang a::before { content: ""; position: absolute; inset: -10px 0; }
+:root body .dh-lang a:first-of-type::before { left: -6px; }
+:root body .dh-lang a:last-of-type::before { right: -6px; }
 :root body .dh-lang a:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
 :root body .dh-lang-knopf { position: absolute; top: 3px; bottom: 3px; left: 3px; width: calc(50% - 3px); border-radius: 999px; background: var(--ink); transition: transform .25s ease; }
 :root body .dh-lang:has(a[lang="en"][aria-current]) .dh-lang-knopf { transform: translateX(100%); }
 :root body .dh-lang:hover a:not([aria-current]) { color: var(--indigo); }
 /* Mit Regler braucht die Kopfzeile mehr Platz: Burger bis 1260px, engere Navigation darüber. */
 @media (min-width: 1181px) and (max-width: 1260px) {
-	:root body .dh-header:has(.dh-lang) .dh-nav { position: fixed; inset: calc(var(--head-h) + env(safe-area-inset-top, 0px)) 0 auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--gutter) 24px; background: var(--paper); border-bottom: 1px solid var(--line); transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .2s, visibility .2s; }
+	:root body .dh-header:has(.dh-lang) .dh-nav { position: fixed; inset: calc(var(--head-h) + env(safe-area-inset-top, 0px)) 0 auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--gutter) 24px; background: var(--paper); border-bottom: 1px solid var(--line); transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .13s ease-in, transform .13s ease-in, visibility .13s; }
 	:root body .dh-header:has(.dh-lang) .dh-nav a { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
-	:root body .dh-header.is-open:has(.dh-lang) .dh-nav { opacity: 1; visibility: visible; transform: none; }
+	:root body .dh-header.is-open:has(.dh-lang) .dh-nav { opacity: 1; visibility: visible; transform: none; transition: opacity .2s cubic-bezier(.2,.7,.2,1), transform .2s cubic-bezier(.2,.7,.2,1), visibility .2s; }
 	:root body .dh-header:has(.dh-lang) .dh-burger { display: block; order: 4; }
 	:root body .dh-header:has(.dh-lang) .dh-lang { order: 3; }
 }
@@ -349,14 +353,15 @@ html:not(.js) .dh-demo, html:not(.js) .dh-solo { --s1: 1; --s2: 1; --s3: 1; --t:
 html:not(.js) .dh-demo .dh-model .new { opacity: 1; transform: none; }
 html:not(.js) .dh-steps li { opacity: 1; }
 html:not(.js) .dh-frog { --a: 1; --b: 1; --c: 1; --d: 1; }
-:root.js body .dh-rise { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+/* Einblenden: 0,5 s ease-out; Karten derselben Reihe kommen gestaffelt (60 ms, setzt das Seitenskript). */
+:root.js body .dh-rise { opacity: 0; transform: translateY(18px); transition: opacity .5s cubic-bezier(.2,.7,.2,1), transform .5s cubic-bezier(.2,.7,.2,1); }
 :root.js body .dh-rise.is-in { opacity: 1; transform: none; }
 
 /* ---------- Tablet und Handy ---------- */
 @media (max-width: 1180px) {
-	:root body .dh-nav { position: fixed; inset: calc(var(--head-h) + env(safe-area-inset-top, 0px)) 0 auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--gutter) 24px; background: var(--paper); border-bottom: 1px solid var(--line); transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .2s, transform .2s, visibility .2s; }
+	:root body .dh-nav { position: fixed; inset: calc(var(--head-h) + env(safe-area-inset-top, 0px)) 0 auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--gutter) 24px; background: var(--paper); border-bottom: 1px solid var(--line); transform: translateY(-8px); opacity: 0; visibility: hidden; transition: opacity .13s ease-in, transform .13s ease-in, visibility .13s; }
 	:root body .dh-nav a { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
-	:root body .dh-header.is-open .dh-nav { opacity: 1; visibility: visible; transform: none; }
+	:root body .dh-header.is-open .dh-nav { opacity: 1; visibility: visible; transform: none; transition: opacity .2s cubic-bezier(.2,.7,.2,1), transform .2s cubic-bezier(.2,.7,.2,1), visibility .2s; }
 	:root body .dh-burger { display: block; order: 4; }
 	:root body .dh-lang { order: 3; }
 }
@@ -445,8 +450,21 @@ html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-b
 	:root body .dh-bg-x { display: grid; place-items: center; position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid rgba(226, 237, 239, .5); background: none; color: var(--paper); font-size: 20px; line-height: 1; cursor: pointer; padding: 0; }
 	:root body .dh-bg-x:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
 }
+/* Öffnen: von 96 % auf 100 % aus Richtung des Begriffs; Schließen kürzer. Mobil: Karte fährt von unten ein. */
 @media (prefers-reduced-motion: no-preference) {
-	:root body .dh-bg-box:not([hidden]) { animation: dh-bg-auf .14s ease-out; }
-	@keyframes dh-bg-auf { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+	:root body .dh-bg-box { transform-origin: 24px 0; }
+	:root body .dh-bg-box.is-rechts { transform-origin: calc(100% - 24px) 0; }
+	:root body .dh-bg-box.is-oben { transform-origin: 24px 100%; }
+	:root body .dh-bg-box.is-rechts.is-oben { transform-origin: calc(100% - 24px) 100%; }
+	:root body .dh-bg-box:not([hidden]) { animation: dh-bg-auf .16s cubic-bezier(.2,.7,.2,1); }
+	:root body .dh-bg-box.is-weg:not([hidden]) { animation: dh-bg-zu .1s ease-in forwards; }
+	@keyframes dh-bg-auf { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+	@keyframes dh-bg-zu { to { opacity: 0; transform: scale(.98); } }
+	@media (max-width: 720px) {
+		:root body .dh-bg-box:not([hidden]) { animation: dh-bg-hoch .2s cubic-bezier(.2,.7,.2,1); }
+		:root body .dh-bg-box.is-weg:not([hidden]) { animation: dh-bg-runter .12s ease-in forwards; }
+		@keyframes dh-bg-hoch { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+		@keyframes dh-bg-runter { to { opacity: 0; transform: translateY(12px); } }
+	}
 }
 @media print { :root body .dh-bg-box { display: none !important; } }

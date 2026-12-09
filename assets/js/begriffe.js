@@ -13,13 +13,16 @@
 
 	function zu(fokus) {
 		if (!offen) return;
-		offen.box.hidden = true;
+		var box = offen.box;
+		box.classList.add('is-weg'); // kurzes Ausblenden (CSS), danach verstecken
+		box._weg = setTimeout(function () { box.hidden = true; box.classList.remove('is-weg'); }, 110);
 		offen.btn.setAttribute('aria-expanded', 'false');
 		if (fokus) offen.btn.focus();
 		offen = null;
 	}
 	function auf(o) {
 		if (offen && offen !== o) zu(false);
+		clearTimeout(o.box._weg); o.box.classList.remove('is-weg');
 		o.box.hidden = false;
 		o.btn.setAttribute('aria-expanded', 'true');
 		offen = o;
@@ -65,7 +68,7 @@
 		huelle.appendChild(hinweis);
 		a.replaceWith(huelle);
 		var o = { btn: btn, box: box }, t;
-		btn.addEventListener('click', function (ev) { ev.stopPropagation(); clearTimeout(t); if (box.hidden) auf(o); else zu(false); });
+		btn.addEventListener('click', function (ev) { ev.stopPropagation(); clearTimeout(t); if (offen !== o) auf(o); else zu(false); });
 		huelle.addEventListener('mouseenter', function () { if (!hover.matches || schmal.matches) return; clearTimeout(t); t = setTimeout(function () { auf(o); }, 250); });
 		huelle.addEventListener('mouseleave', function () { if (!hover.matches || schmal.matches) return; clearTimeout(t); t = setTimeout(function () { if (offen === o) zu(false); }, 200); });
 		box.addEventListener('click', function (ev) { ev.stopPropagation(); });

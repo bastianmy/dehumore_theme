@@ -40,6 +40,6 @@
 		if (next) next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }); });
 		track.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
 	});
-	var io = new IntersectionObserver(function (entries) { entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: 0.15 });
+	var io = new IntersectionObserver(function (entries) { var k = 0; entries.forEach(function (e) { if (e.isIntersecting) { var el = e.target; if (k) { el.style.transitionDelay = Math.min(k, 4) * 60 + 'ms'; setTimeout(function () { el.style.transitionDelay = ''; }, 1000); } k++; el.classList.add('is-in'); io.unobserve(el); } }); }, { threshold: 0.15 });
 	document.querySelectorAll('.dh-rise').forEach(function (el) { if (reduce) el.classList.add('is-in'); else io.observe(el); });
 })();

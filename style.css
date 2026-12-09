@@ -3,7 +3,7 @@ Theme Name: De:Humore
 Theme URI: https://dehumore.com
 Author: Dr. Bastian Mayerhofer
 Description: Block-Theme für De:Humore. Dark Teal, Soft White, Lime, Peach und Indigo, Montserrat und Nunito (lokal eingebunden). Aus dem freigegebenen Prototyp (Übergabe 22.11.2026) erzeugt.
-Version: 0.6.2
+Version: 0.6.3
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
@@ -426,6 +426,7 @@ html:not(.js) .dh-frog { --a: 1; --b: 1; --c: 1; --d: 1; }
 html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-bottom"]) { padding-bottom: var(--section); }
 
 /* ---------- Glossar-Begriffe im Text (Popover, mobil als Karte unten) ---------- */
+/* Mobil: Karte 84 px über dem Rand, damit sie nicht unter Cookie-Knopf und Safari-Leiste liegt. */
 :root body .dh-begriff { color: inherit; text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--peach); }
 :root body .dh-bg { position: relative; display: inline; }
 :root body .dh-bg-btn { font: inherit; color: inherit; letter-spacing: inherit; background: none; border: 0; padding: 0 1px; margin: 0 -1px; cursor: help; text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--peach); border-radius: 3px; text-align: inherit; }
@@ -445,7 +446,7 @@ html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-b
 :root body .dh-bg-box a:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
 :root body .dh-bg-x { display: none; }
 @media (max-width: 720px) {
-	:root body .dh-bg-box, :root body .dh-bg-box.is-rechts, :root body .dh-bg-box.is-oben { position: fixed; top: auto; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: auto; z-index: 1000; padding: 18px 18px 16px; border-radius: 16px; font-size: 16px; box-shadow: 0 -2px 0 var(--lime), 4px 4px 0 var(--lime); }
+	:root body .dh-bg-box, :root body .dh-bg-box.is-rechts, :root body .dh-bg-box.is-oben { position: fixed; top: auto; left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(84px + env(safe-area-inset-bottom, 0px)); max-height: calc(100dvh - var(--head-h) - 108px); overflow-y: auto; width: auto; z-index: 2147483000; padding: 18px 18px 16px; border-radius: 16px; font-size: 16px; box-shadow: 0 -2px 0 var(--lime), 4px 4px 0 var(--lime); }
 	:root body .dh-bg-kopf { padding-right: 40px; }
 	:root body .dh-bg-x { display: grid; place-items: center; position: absolute; top: 12px; right: 12px; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid rgba(226, 237, 239, .5); background: none; color: var(--paper); font-size: 20px; line-height: 1; cursor: pointer; padding: 0; }
 	:root body .dh-bg-x:focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }

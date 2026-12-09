@@ -13,7 +13,7 @@
 	window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 	var els = document.querySelectorAll('.dh-rise');
 	if (reduce || !('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('is-in'); }); return; }
-	var io = new IntersectionObserver(function (entries) { entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: 0.15 });
+	var io = new IntersectionObserver(function (entries) { var k = 0; entries.forEach(function (e) { if (e.isIntersecting) { var el = e.target; if (k) { el.style.transitionDelay = Math.min(k, 4) * 60 + 'ms'; setTimeout(function () { el.style.transitionDelay = ''; }, 1000); } k++; el.classList.add('is-in'); io.unobserve(el); } }); }, { threshold: 0.15 });
 	els.forEach(function (el) { io.observe(el); });
 })();
 

@@ -200,10 +200,6 @@ function dehumore_sprachregler() {
 	}
 	$en    = dehumore_en();
 	$label = $en ? 'Language' : 'Sprache';
-	if ( isset( $_GET['dhdebug'] ) ) { // vorübergehende Fehlersuche Sprachregler
-		$qid    = get_queried_object_id();
-		$label .= ' dbg q=' . $qid . ' sing=' . ( is_singular() ? 1 : 0 ) . ' wp=' . did_action( 'wp' ) . ' de=' . ( function_exists( 'pll_get_post' ) ? (int) pll_get_post( $qid, 'de' ) : -1 ) . ' en=' . ( function_exists( 'pll_get_post' ) ? (int) pll_get_post( $qid, 'en' ) : -1 ) . ' lang=' . ( function_exists( 'pll_get_post_language' ) ? pll_get_post_language( $qid ) : '' ) . ' paare=' . get_option( 'dehumore_en_paare' ) . ' ver=' . wp_get_theme()->get( 'Version' );
-	}
 	$html  = '<div class="dh-lang" role="group" aria-label="' . esc_attr( $label ) . '">';
 	$hier = $en ? 'en' : 'de';
 	foreach ( array( 'de' => array( 'DE', 'Deutsch' ), 'en' => array( 'EN', 'English' ) ) as $slug => $text ) {
@@ -213,7 +209,7 @@ function dehumore_sprachregler() {
 		// schickt Polylang die deutsche Startseite mit dem alten Cookie „en“ zurück nach /en/
 		// (passiert v. a. in Safari auf dem iPhone, wo kein Referrer mitkommt).
 		$cookie = "document.cookie='pll_language=" . $slug . ";path=/;max-age=31536000;samesite=lax" . ( is_ssl() ? ';secure' : '' ) . "'";
-		$html  .= '<a href="' . esc_url( $sprachen[ $slug ]['url'] ) . '" lang="' . esc_attr( $slug ) . '" hreflang="' . esc_attr( $slug ) . '" title="' . esc_attr( $text[1] ) . '"' . ( $aktiv ? ' aria-current="true"' : '' ) . ' onclick="' . esc_attr( $cookie ) . '">' . esc_html( $text[0] ) . '</a>';
+		$html  .= '<a href="' . esc_url( $sprachen[ $slug ]['url'] ) . '" lang="' . esc_attr( $slug ) . '" hreflang="' . esc_attr( $slug ) . '" title="' . esc_attr( $text[1] ) . '"' . ( $aktiv ? ' aria-current="true"' : '' ) . ' data-dh-sprache onclick="' . esc_attr( $cookie ) . '">' . esc_html( $text[0] ) . '</a>';
 	}
 	return $html . '<span class="dh-lang-knopf" aria-hidden="true"></span></div>';
 }
@@ -888,7 +884,9 @@ function dehumore_links_en( $html ) {
 	if ( ! dehumore_en() || false === strpos( $html, 'href=' ) ) {
 		return $html;
 	}
-	return preg_replace_callback( '#href="(?:https?://(?:www\.)?dehumore\.com)?(/[^"\#?]*)(\#[^"]*)?"#i', function ( $m ) {
+	// Links des Sprachreglers (data-dh-sprache) nie umbiegen: Sonst zeigt „DE“ auf englischen
+	// Seiten auf die englische Fassung, und man kommt nicht zurück auf Deutsch.
+	return preg_replace_callback( '#href="(?:https?://(?:www\.)?dehumore\.com)?(/[^"\#?]*)(\#[^"]*)?"(?![^>]*data-dh-sprache)#i', function ( $m ) {
 		if ( 0 === strpos( $m[1], '/en/' ) || '/en' === $m[1] || 0 === strpos( $m[1], '/wp-' ) ) {
 			return $m[0];
 		}

@@ -200,6 +200,10 @@ function dehumore_sprachregler() {
 	}
 	$en    = dehumore_en();
 	$label = $en ? 'Language' : 'Sprache';
+	if ( isset( $_GET['dhdebug'] ) ) { // vorübergehende Fehlersuche Sprachregler
+		$qid    = get_queried_object_id();
+		$label .= ' dbg q=' . $qid . ' sing=' . ( is_singular() ? 1 : 0 ) . ' wp=' . did_action( 'wp' ) . ' de=' . ( function_exists( 'pll_get_post' ) ? (int) pll_get_post( $qid, 'de' ) : -1 ) . ' en=' . ( function_exists( 'pll_get_post' ) ? (int) pll_get_post( $qid, 'en' ) : -1 ) . ' lang=' . ( function_exists( 'pll_get_post_language' ) ? pll_get_post_language( $qid ) : '' ) . ' paare=' . get_option( 'dehumore_en_paare' ) . ' ver=' . wp_get_theme()->get( 'Version' );
+	}
 	$html  = '<div class="dh-lang" role="group" aria-label="' . esc_attr( $label ) . '">';
 	$hier = $en ? 'en' : 'de';
 	foreach ( array( 'de' => array( 'DE', 'Deutsch' ), 'en' => array( 'EN', 'English' ) ) as $slug => $text ) {

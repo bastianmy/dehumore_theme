@@ -117,6 +117,13 @@ add_filter( 'page_template_hierarchy', function ( $vorlagen ) {
 	return $vorlagen;
 } );
 
+add_filter( 'render_block', function ( $html ) {
+	if ( false !== strpos( $html, '<!--dehumore-sprachregler-->' ) && did_action( 'wp' ) ) {
+		$html = str_replace( '<!--dehumore-sprachregler-->', dehumore_sprachregler(), $html );
+	}
+	return $html;
+} );
+
 /**
  * Ziel-URL für den Sprachregler. Polylang lieferte auf englischen Seiten für DE
  * dieselbe Adresse wie für EN (Dezember 2026), man kam nicht mehr zurück auf Deutsch.
@@ -141,6 +148,12 @@ function dehumore_sprach_url( $ziel, $pll_url, $hier_url ) {
  * und Englisch angelegt wurde. Ohne Übersetzung führt EN zur englischen Startseite.
  */
 function dehumore_sprachregler() {
+	// Muster-Dateien können ausgewertet werden, bevor WordPress weiß, welche Seite angezeigt
+	// wird (dann fehlt die Übersetzung und DE zeigt auf die aktuelle Seite). Darum hier nur
+	// einen Platzhalter ausgeben und ihn beim Ausgeben des Blocks ersetzen.
+	if ( ! did_action( 'wp' ) ) {
+		return '<!--dehumore-sprachregler-->';
+	}
 	if ( ! function_exists( 'pll_the_languages' ) ) {
 		return '';
 	}

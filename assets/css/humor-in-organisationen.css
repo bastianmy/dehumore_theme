@@ -43,12 +43,12 @@
 /* Was Teilnehmende erarbeiten */
 :root body .og-learn { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
 :root body .og-learn-list { list-style: none; margin: 0; padding: 0; counter-reset: l; border-top: 2px solid var(--ink); }
-:root body .og-learn-list li { counter-increment: l; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.5; }
-:root body .og-learn-list li::before { content: counter(l, decimal-leading-zero); font-family: var(--display); font-weight: 800; font-size: 14px; color: var(--muted); padding-top: 3px; }
+:root body .og-learn-list li { counter-increment: l; display: block; position: relative; padding: 16px 0 16px 58px; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.5; }
+:root body .og-learn-list li::before { content: counter(l, decimal-leading-zero); position: absolute; left: 0; top: 19px; font-family: var(--display); font-weight: 800; font-size: 14px; color: var(--muted); }
 :root body .og-note { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; font-size: 16px; line-height: 1.55; }
 :root body .og-note b { font-family: var(--display); }
 :root body .og-lenses { display: flex; flex-wrap: wrap; gap: 8px; }
-:root body .og-lenses span { font-family: var(--display); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); }
+:root body .og-lenses > span { font-family: var(--display); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); }
 :root body .og-lenses .own { border: 2px dashed var(--ink); background: var(--lime); }
 :root body .og-research .og-explain { margin: 0; color: var(--paper); font-size: 15px; line-height: 1.55; border-left: 4px solid var(--lime); padding: 4px 0 4px 16px; }
 :root body .og-research .og-explain b { font-family: var(--display); }
@@ -115,7 +115,7 @@ html:not(.js) .dh-voice .mk { --s1: 1; --s2: 1; }
 }
 @media (max-width: 600px) {
 	:root body .og-situ, :root body .og-formats, :root body .og-fields, :root body .og-steps, :root body .og-form { grid-template-columns: minmax(0, 1fr); }
-	:root body .og-learn-list li { grid-template-columns: 36px 1fr; font-size: 17px; }
+	:root body .og-learn-list li { padding-left: 50px; font-size: 17px; }
 	:root body .og-research .dh-effects { grid-template-columns: minmax(0, 1fr); }
 	:root body .og-hero .dh-actions .dh-btn { width: 100%; }
 }

@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "hinweis": "Startbestand des Glossars. Wird einmalig in WordPress angelegt (Inhaltstyp dh_begriff); danach wird in WordPress gepflegt.",
  "begriffe": [
   {
@@ -1380,6 +1380,21 @@
     "titel": "Morphification",
     "slug": "morphification",
     "kurz": "A working term coined by De:Humore, not an established technical term: the active shaping of perception, meaning and patterns of action by a system, for example when a team shapes space."
+   }
+  },
+  {
+   "schluessel": "phonologisches-bewusstsein",
+   "status": "fachbegriff",
+   "quelle": "",
+   "de": {
+    "titel": "Phonologisches Bewusstsein",
+    "slug": "phonologisches-bewusstsein",
+    "kurz": "Die Fähigkeit, die Lautstruktur der Sprache bewusst wahrzunehmen und mit ihr zu arbeiten: Wörter in Silben, Reime und einzelne Laute zerlegen, Laute vergleichen und neu zusammensetzen."
+   },
+   "en": {
+    "titel": "Phonological awareness",
+    "slug": "phonological-awareness",
+    "kurz": "The ability to consciously perceive and work with the sound structure of language: breaking words into syllables, rhymes and individual sounds, comparing sounds and putting them back together."
    }
   }
  ]

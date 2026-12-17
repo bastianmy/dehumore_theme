@@ -118,6 +118,25 @@ add_filter( 'page_template_hierarchy', function ( $vorlagen ) {
 } );
 
 /**
+ * Ziel-URL für den Sprachregler. Polylang lieferte auf englischen Seiten für DE
+ * dieselbe Adresse wie für EN (Dezember 2026), man kam nicht mehr zurück auf Deutsch.
+ * Darum: bei Seiten und Beiträgen die verknüpfte Übersetzung direkt nachschlagen,
+ * und nie auf die Adresse der aktuellen Sprache verlinken (dann Startseite der Zielsprache).
+ */
+function dehumore_sprach_url( $ziel, $pll_url, $hier_url ) {
+	if ( is_singular() && function_exists( 'pll_get_post' ) ) {
+		$t = pll_get_post( get_queried_object_id(), $ziel );
+		if ( $t && 'publish' === get_post_status( $t ) ) {
+			return get_permalink( $t );
+		}
+	}
+	if ( is_front_page() || ( $pll_url === $hier_url && ( $ziel === 'en' ) !== dehumore_en() ) ) {
+		return function_exists( 'pll_home_url' ) ? pll_home_url( $ziel ) : home_url( '/' );
+	}
+	return $pll_url;
+}
+
+/**
  * Sprachregler DE/EN für die Kopfzeile. Erscheint nur, wenn Polylang aktiv ist
  * und Englisch angelegt wurde. Ohne Übersetzung führt EN zur englischen Startseite.
  */
@@ -132,8 +151,10 @@ function dehumore_sprachregler() {
 	$en    = dehumore_en();
 	$label = $en ? 'Language' : 'Sprache';
 	$html  = '<div class="dh-lang" role="group" aria-label="' . esc_attr( $label ) . '">';
+	$hier = $en ? 'en' : 'de';
 	foreach ( array( 'de' => array( 'DE', 'Deutsch' ), 'en' => array( 'EN', 'English' ) ) as $slug => $text ) {
 		$aktiv = ! empty( $sprachen[ $slug ]['current_lang'] );
+		$sprachen[ $slug ]['url'] = dehumore_sprach_url( $slug, $sprachen[ $slug ]['url'], $sprachen[ $hier ]['url'] );
 		// Das Sprach-Cookie von Polylang vor dem Wechsel auf die Zielsprache setzen. Sonst
 		// schickt Polylang die deutsche Startseite mit dem alten Cookie „en“ zurück nach /en/
 		// (passiert v. a. in Safari auf dem iPhone, wo kein Referrer mitkommt).

@@ -101,8 +101,8 @@
 						</div>
 					</details>
 					<div class="wk-grenze">
-						<p class="wk-grenze-k">What the exercise doesn't promise</p>
-						<p>While playing, you practise comparing sounds, taking words apart, coming up with different ideas, choosing between them and putting yourself in the guessers' shoes. Whether playing regularly improves these skills in the long run or carries over to other tasks has not been studied. So we don't claim it.</p>
+						<p class="wk-grenze-k">What this trains</p>
+						<p>Wordplay Kung Fu is a workout for your <a class="dh-begriff" href="<?php dehumore_href( '/glossar/#phonologisches-bewusstsein' ); ?>" data-begriff="phonologisches-bewusstsein">phonological awareness</a>. Every riddle demands exactly that: breaking words into syllables, rhymes and sounds, sounding out similar candidates and hearing whether the twist works. On top of that comes finding ideas, choosing between them and putting yourself in the guessers' shoes. Whether this carries over to other tasks in the long run has not been studied for this exercise.</p>
 					</div>
 					<p class="dh-voice wk-frosch">Anyone who dissects a joke this carefully knows the consequences. <span class="pt">Snip … and another frog dies.</span></p>
 				</div>

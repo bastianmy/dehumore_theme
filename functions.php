@@ -117,6 +117,23 @@ add_filter( 'page_template_hierarchy', function ( $vorlagen ) {
 	return $vorlagen;
 } );
 
+/* Einmalig: Polylang-Verknüpfung der festen Seitenpaare neu setzen (DE zeigte auf EN). */
+add_action( 'init', function () {
+	if ( '2' === get_option( 'dehumore_en_paare' ) || ! function_exists( 'pll_save_post_translations' ) || ! function_exists( 'pll_languages_list' ) || ! pll_languages_list() ) {
+		return;
+	}
+	foreach ( dehumore_en_seiten() as $en_slug => $de_slug ) {
+		$en = dehumore_seite_nach_slug( $en_slug );
+		$de = dehumore_seite_nach_slug( $de_slug );
+		if ( $en && $de ) {
+			pll_set_post_language( $de->ID, 'de' );
+			pll_set_post_language( $en->ID, 'en' );
+			pll_save_post_translations( array( 'de' => $de->ID, 'en' => $en->ID ) );
+		}
+	}
+	update_option( 'dehumore_en_paare', '2', false );
+}, 120 );
+
 add_filter( 'render_block', function ( $html ) {
 	if ( false !== strpos( $html, '<!--dehumore-sprachregler-->' ) && did_action( 'wp' ) ) {
 		$html = str_replace( '<!--dehumore-sprachregler-->', dehumore_sprachregler(), $html );
@@ -132,8 +149,28 @@ add_filter( 'render_block', function ( $html ) {
  */
 function dehumore_sprach_url( $ziel, $pll_url, $hier_url ) {
 	if ( is_singular() && function_exists( 'pll_get_post' ) ) {
-		$t = pll_get_post( get_queried_object_id(), $ziel );
-		if ( $t && 'publish' === get_post_status( $t ) ) {
+		$id = get_queried_object_id();
+		$t  = pll_get_post( $id, $ziel );
+		$ok = $t && 'publish' === get_post_status( $t ) && ( (int) $t !== (int) $id || ( 'en' === $ziel ) === dehumore_en() );
+		if ( ! $ok && is_page() ) {
+			// Feste Seitenpaare als Rückfallebene (Polylang-Verknüpfung war kaputt).
+			$slug  = (string) get_post_field( 'post_name', $id );
+			$paare = dehumore_en_seiten();
+			$ziel_slug = 'de' === $ziel ? ( $paare[ $slug ] ?? '' ) : ( array_search( $slug, $paare, true ) ?: '' );
+			$seite = $ziel_slug ? dehumore_seite_nach_slug( $ziel_slug ) : null;
+			if ( $seite && 'publish' === $seite->post_status ) {
+				$t  = $seite->ID;
+				$ok = true;
+			}
+		}
+		if ( ! $ok && 'de' === $ziel ) {
+			$de = (int) get_post_meta( $id, 'dh_uebersetzung_von', true );
+			if ( $de && 'publish' === get_post_status( $de ) ) {
+				$t  = $de;
+				$ok = true;
+			}
+		}
+		if ( $ok ) {
 			return get_permalink( $t );
 		}
 	}

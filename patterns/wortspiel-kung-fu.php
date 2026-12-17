@@ -107,8 +107,8 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'wortspiel-k
 						</div>
 					</details>
 					<div class="wk-grenze">
-						<p class="wk-grenze-k">Was die Übung nicht verspricht</p>
-						<p>Beim Spielen übt man, Laute zu vergleichen, Wörter zu zerlegen, verschiedene Ideen zu entwickeln, auszuwählen und sich in die Ratenden hineinzuversetzen. Ob regelmäßiges Spielen solche Fähigkeiten langfristig verbessert oder auf andere Aufgaben überträgt, ist nicht untersucht. Wir behaupten es deshalb auch nicht.</p>
+						<p class="wk-grenze-k">Was hier trainiert wird</p>
+						<p>Wortspiel-Kung-Fu ist Training für dein <a class="dh-begriff" href="/glossar/#phonologisches-bewusstsein" data-begriff="phonologisches-bewusstsein">phonologisches Bewusstsein</a>. Jedes Rätsel verlangt genau das: Wörter in Silben, Reime und Laute zerlegen, ähnlich klingende Kandidaten abklopfen und hören, ob der Dreh trägt. Dazu kommen Ideen finden, auswählen und sich in die Ratenden hineinversetzen. Ob sich das langfristig auf andere Aufgaben überträgt, ist für diese Übung nicht untersucht.</p>
 					</div>
 					<p class="dh-voice wk-frosch">Wer einen Witz so genau zerlegt, kennt die Folgen. <span class="pt">Zack … und wieder stirbt ein Frosch.</span></p>
 				</div>

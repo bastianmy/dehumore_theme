@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const DEHUMORE_GLOSSAR_SETUP = '3';
+const DEHUMORE_GLOSSAR_SETUP = '4';
 
 /* ---------- Inhaltstyp und Felder ---------- */
 

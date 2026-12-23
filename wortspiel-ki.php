@@ -218,9 +218,15 @@ function dehumore_ki_anfrage( WP_REST_Request $req ) {
 	return new WP_REST_Response( $sauber, 200 );
 }
 
-/* Seite: Adresse der Schnittstelle nur ausgeben, wenn die KI eingeschaltet ist. */
+/*
+ * Seite: Adresse der Schnittstelle nur ausgeben, wenn die KI eingeschaltet ist.
+ * Seit 0.6.8 aus (Bastian, 23.12.2026: lenkt in der Übung ab). Wieder an: Konstante auf true.
+ */
+if ( ! defined( 'DEHUMORE_KI_IN_UEBUNG' ) ) {
+	define( 'DEHUMORE_KI_IN_UEBUNG', false );
+}
 add_action( 'wp_enqueue_scripts', function () {
-	if ( ! function_exists( 'dehumore_ist_seite' ) || ! dehumore_ist_seite( 'wortspiel-kung-fu' ) || ! dehumore_ki_aktiv() ) {
+	if ( ! DEHUMORE_KI_IN_UEBUNG || ! function_exists( 'dehumore_ist_seite' ) || ! dehumore_ist_seite( 'wortspiel-kung-fu' ) || ! dehumore_ki_aktiv() ) {
 		return;
 	}
 	wp_add_inline_script( 'dehumore-wortspiel-kung-fu', 'window.DH_WKF_KI=' . wp_json_encode( array( 'url' => esc_url_raw( rest_url( 'dehumore/v1/wortspiel-ki' ) ), 'lang' => dehumore_en() ? 'en' : 'de' ) ) . ';', 'before' );

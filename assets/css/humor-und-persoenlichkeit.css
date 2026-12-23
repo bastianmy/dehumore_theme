@@ -45,7 +45,7 @@
 :root body .hp-level .n { font-family: var(--display); font-weight: 800; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 :root body .hp-level h3 { font-size: 24px; }
 :root body .hp-level p { font-size: 17px; line-height: 1.6; }
-:root body .hp-note { margin-top: 20px; display: inline-flex; gap: 10px; align-items: center; background: var(--lime); border-radius: 999px; padding: 10px 18px; font-family: var(--display); font-weight: 700; font-size: 15px; line-height: 1.4; }
+:root body .hp-note { margin-top: 20px; display: inline-flex; gap: 10px; align-items: center; background: var(--lime); border-radius: 16px; padding: 14px 20px; font-family: var(--display); font-weight: 700; font-size: 15px; line-height: 1.4; }
 
 /* 4: Humorstile 2x2 */
 :root body .hp-styles-wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 64px); align-items: start; }

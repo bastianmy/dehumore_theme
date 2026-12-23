@@ -59,7 +59,7 @@
 		<div class="wkf" data-wkf>
 			<noscript><p class="wk-noscript">The exercise needs JavaScript. You can also play without it: take an animal with a two-part name, change as few sounds as possible (grizzly bear → drizzly bear) and think about what this new animal would do. Then turn it into a riddle.</p></noscript>
 		</div>
-		<p class="wk-privat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Runs entirely in your browser. Nothing is saved or sent, no account, no tracking. Only if you ask for an AI take do the animal and your new word go to the AI service. When you reload, everything is gone.</p>
+		<p class="wk-privat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Runs entirely in your browser. Nothing is saved or sent, no account, no tracking. When you reload, everything is gone.</p>
 	</section>
 
 	<section class="dh-wrap wk-tipps" aria-labelledby="h-tipps">

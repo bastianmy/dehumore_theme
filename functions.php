@@ -326,7 +326,7 @@ add_filter( 'render_block_core/html', function ( $content ) {
 function dehumore_meta_beschreibung() {
 	$texte = array(
 		'startseite'                => 'De:Humore macht Humorforschung verständlich: warum wir lachen, wann Humor verletzt und wie du ihn im Alltag und im Team bewusst einsetzt.',
-		'humor-risk-check'          => 'Wann verbindet ein Witz, wann verletzt er? Der Humor Risk Check hilft dir, einen konkreten Scherz anhand von fünf Dimensionen einzuschätzen.',
+		'humor-risk-check'          => 'Wie riskant ist dieser Witz? Prüfe ihn online in fünf Dimensionen, von Thema bis Machtverhältnis, als Quick-Check oder Deep Dive.',
 		'humor-trainieren'          => 'Humor lässt sich trainieren: mit drei kurzen Reflexionsimpulsen für jeden Tag. Perspektivwechsel üben, Mehrdeutigkeiten entdecken, Situationen umdeuten.',
 		'humor-und-persoenlichkeit' => 'Was sagt unser Humor über uns aus? Erfahre, wie Humorstile, Humorpräferenzen und Persönlichkeit zusammenhängen – und warum Humor keine festen Persönlichkeitstypen verrät.',
 		'humor-in-organisationen'   => 'Trainings, Workshops und Keynotes zu Humor in Führung, Kommunikation und Teams: forschungsbasiert, praxisnah, mit Dr. Bastian Mayerhofer.',
@@ -343,7 +343,7 @@ function dehumore_meta_beschreibung() {
 		$texte = array(
 			'startseite'                => 'De:Humore makes humour research accessible: why we laugh, when humour hurts and how to use it deliberately in everyday life and at work.',
 			'humor-verstehen'           => 'Understanding humour: what happens when we laugh? Key perspectives from humour research, clearly explained, with findings, theories and open questions kept apart.',
-			'humor-risk-check'          => 'When does a joke connect, and when does it hurt? The Humour Risk Check helps you assess a specific joke across five dimensions.',
+			'humor-risk-check'          => 'How risky is this joke? Check it online across five dimensions, from topic to power relations, as a Quick Check or a Deep Dive.',
 			'humor-trainieren'          => 'Humour can be trained: three short daily prompts for reflection. Practise switching perspectives, spot ambiguity and reframe situations.',
 			'humor-und-persoenlichkeit' => 'What does our humour say about us? How humour styles, humour preferences and personality are related, and why humour does not reveal fixed personality types.',
 			'humor-in-organisationen'   => 'Training, workshops and keynotes on humour in leadership, communication and teams: research-based and practical, with Dr Bastian Mayerhofer.',
@@ -574,6 +574,11 @@ foreach ( array( 'wpseo_title', 'wpseo_opengraph_title' ) as $dehumore_filter ) 
 	add_filter( $dehumore_filter, function ( $title ) {
 		if ( is_category() && ! is_paged() ) {
 			return single_cat_title( '', false ) . ': Beiträge auf Humor-Wissen | De:Humore';
+		}
+		/* Suchtitel des Risk Checks nah an der Suchfrage; ein eigener Yoast-Titel hat Vorrang. */
+		$seite = is_page() ? dehumore_seite() : null;
+		if ( $seite && 'humor-risk-check' === $seite[0] && '' === trim( (string) get_post_meta( get_queried_object_id(), '_yoast_wpseo_title', true ) ) ) {
+			return dehumore_en() ? 'Humour Risk Check: How Risky Is My Joke? | De:Humore' : 'Humor Risk Check: Wie riskant ist mein Witz? | De:Humore';
 		}
 		return $title;
 	} );

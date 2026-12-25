@@ -223,7 +223,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'startseite'
 			<a class="dh-post" href="/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/">
 				<?php echo dehumore_beitragsbild( "/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/", "var(--peach)", "#c9c9f4" ); ?>
 				<span class="meta"><i style="background: var(--peach)"></i>Humor trainieren</span>
-				<h3>Humor trainieren: Warum dein Gehirn dabei mehr lernt als beim nächsten Mindset-Seminar</h3>
+				<h3>Humor und Gehirn: Warum dein Gehirn beim Humor mehr lernt als im nächsten Mindset-Seminar</h3>
 				<p>Humor ist keine fixe Persönlichkeitseigenschaft, sondern ein kognitiver Prozess.</p>
 				<span class="use">Für dich, wenn du Humor üben möchtest.</span>
 			</a>

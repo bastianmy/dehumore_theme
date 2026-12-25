@@ -222,3 +222,4 @@ html:not(.js) .dh-voice .mk { --s1: 1; --s2: 1; }
 :root body .tr-intro .dh-lead { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.55; font-weight: 700; }
 :root body .tr-frage { font-family: var(--display); font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2; letter-spacing: -0.01em; margin: 4px 0 0; }
 :root body .tr-intro .tr-claim { font-size: clamp(20px, 2vw, 25px); line-height: 1.35; margin-top: 6px; }
+:root body .tr-intro .tr-cta-frueh { margin: 6px 0 10px; }

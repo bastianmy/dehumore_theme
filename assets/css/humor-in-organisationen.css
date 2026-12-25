@@ -119,3 +119,11 @@ html:not(.js) .dh-voice .mk { --s1: 1; --s2: 1; }
 	:root body .og-research .dh-effects { grid-template-columns: minmax(0, 1fr); }
 	:root body .og-hero .dh-actions .dh-btn { width: 100%; }
 }
+/* Bewertungen (ProvenExpert) */
+:root body .og-stimmen .dh-link { margin-top: 16px; display: inline-flex; }
+:root body .og-situ--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+:root body .og-score { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; font-family: var(--display); font-weight: 700; font-size: 17px; }
+:root body .og-score b { font-size: 44px; font-weight: 800; line-height: 1; }
+:root body .og-score-sep { color: var(--peach); }
+:root body .og-score-src { width: 100%; font-family: var(--text); font-weight: 400; font-size: 15px; color: var(--muted); }
+@media (max-width: 900px) { :root body .og-situ--3 { grid-template-columns: minmax(0, 1fr); } }

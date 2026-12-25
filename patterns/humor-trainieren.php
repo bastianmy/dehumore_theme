@@ -16,8 +16,15 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<div class="dh-stack" style="gap:24px">
 				<p class="dh-kicker">Humor im Alltag entwickeln</p>
 				<h1 id="h-tr">Humor trainieren heißt, den <span class="hl">Blickwinkel</span> zu erweitern.</h1>
-				<p class="dh-lead">Wer übt, Situationen aus einer anderen Perspektive zu betrachten, entdeckt eher überraschende, leichte oder humorvolle Seiten des Alltags. So wächst ein Repertoire, auf das du in Gesprächen und im Beruf zurückgreifen kannst.</p>
-				<p class="tr-lead2">Nicht, um ständig witzig sein zu müssen. Sondern um mehr Möglichkeiten zu sehen.</p>
+				<div class="tr-intro">
+					<h2 class="tr-frage" id="h-frage">Kann man Humor trainieren?</h2>
+					<p class="dh-lead">Ja, Humor kann man trainieren. Und dabei geht es um weit mehr als darum, lustiger oder schlagfertiger zu werden.</p>
+					<p>Humor beginnt bereits bei der Art und Weise, wie wir die Welt wahrnehmen, Situationen interpretieren und uns von unseren eigenen Denkmustern lösen.</p>
+					<p>Wer seinen Humor trainiert, kann lernen, das Absurde im Alltäglichen zu entdecken, die eigenen Unzulänglichkeiten mit mehr Gelassenheit zu betrachten und selbst in herausfordernden Situationen neue Perspektiven einzunehmen.</p>
+					<p>Darin liegt das psychologische Potenzial von Humor: als Ressource für Resilienz, Kreativität und zwischenmenschliche Kommunikation.</p>
+					<p>Auf dieser Seite erfährst du, welche Aspekte von Humor trainierbar sind, was die Wissenschaft dazu sagt und mit welchen Übungen du deinen Humor gezielt entwickeln kannst.</p>
+					<p class="tr-claim dh-voice">Denn Humor trainieren heißt auch, die eigene Art zu denken zu trainieren.</p>
+				</div>
 				<div class="dh-actions">
 					<a class="dh-btn" href="#impulse">Impulse für heute</a>
 					<a class="dh-link" href="#angebote">Humortraining für Alltag und Beruf</a>
@@ -238,7 +245,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<a class="dh-post" href="/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/">
 				<?php echo dehumore_beitragsbild( "/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/", "var(--peach)", "var(--lime)" ); ?>
 				<span class="meta"><i style="background: var(--peach)"></i>Humor trainieren</span>
-				<h3>Humor trainieren: Warum dein Gehirn dabei mehr lernt als beim nächsten Mindset-Seminar</h3>
+				<h3>Humor und Gehirn: Warum dein Gehirn beim Humor mehr lernt als im nächsten Mindset-Seminar</h3>
 				<p>Humor ist keine fixe Persönlichkeitseigenschaft, sondern ein kognitiver Prozess.</p>
 				<span class="use">Für dich, wenn du Humor üben möchtest.</span>
 			</a>

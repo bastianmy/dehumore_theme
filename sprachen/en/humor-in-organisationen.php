@@ -9,9 +9,9 @@
 	<section class="og-hero dh-wrap" id="hero" aria-labelledby="h-org">
 		<div class="og-hero-grid">
 			<div class="dh-stack" style="gap:24px">
-				<p class="dh-kicker">For organisations</p>
+				<p class="dh-kicker">Humour training for companies</p>
 				<h1 id="h-org">Using humour at work <span class="hl">deliberately</span>.</h1>
-				<p class="dh-lead">Science-based training, workshops and keynotes for leaders and teams on humour, communication and collaboration.</p>
+				<p class="dh-lead">Science-based humour training for leaders and teams: workshops, keynotes and coaching on humour, communication and collaboration.</p>
 				<div class="dh-actions">
 					<a class="dh-btn" href="#anfrage">Request an initial call</a>
 					<a class="dh-link" href="#themen">See topics and formats</a>
@@ -19,6 +19,14 @@
 				<p class="og-sender"><img src="<?php echo esc_url( get_theme_file_uri( "assets/img/portraet.jpg" ) ); ?>" alt="" width="1400" height="934">De:Humore is Dr Bastian Mayerhofer’s platform for humour research and its practical application.</p>
 			</div>
 			<div class="og-photo"><img src="<?php echo esc_url( get_theme_file_uri( "assets/img/training-flipchart.jpg" ) ); ?>" alt="Dr Bastian Mayerhofer explaining something on a flip chart during a training session" width="1400" height="934"></div>
+		</div>
+	</section>
+
+	<section class="dh-section dh-wrap" aria-labelledby="h-kurz" style="padding-top:0">
+		<div class="og-head">
+			<p class="dh-kicker dh-rise">In short</p>
+			<h2 class="dh-h2 dh-rise" id="h-kurz">What is humour training for companies?</h2>
+			<p class="dh-lead dh-rise">It does not teach leaders and teams to be funnier. It is about understanding what humour does in a situation: whether it connects, relieves tension, signals status or hurts. That leads to more deliberate decisions, sometimes for humour and sometimes against it. It is grounded in humour research, not comedy.</p>
 		</div>
 	</section>
 
@@ -124,7 +132,7 @@
 		<div class="og-learn">
 			<div class="dh-stack" style="gap:22px">
 				<p class="dh-kicker dh-rise">Learning objectives</p>
-				<h2 class="dh-h2 dh-rise" id="h-learn">What participants can work on in the training</h2>
+				<h2 class="dh-h2 dh-rise" id="h-learn">What participants can work on in humour training</h2>
 				<p class="dh-lead dh-rise">Not simply making more jokes. Understanding better what humour does in a situation.</p>
 				<p class="dh-small dh-muted dh-rise">Which objectives take centre stage depends on the format and on what you need.</p>
 			</div>
@@ -143,7 +151,8 @@
 	<section class="dh-wrap" aria-labelledby="h-weise">
 		<div class="og-head">
 			<p class="dh-kicker dh-rise">How we work</p>
-			<h2 class="dh-h2 dh-rise" id="h-weise">Understand the science. Try it out. Take it into everyday work.</h2>
+			<h2 class="dh-h2 dh-rise" id="h-weise">How humour training works</h2>
+			<p class="dh-lead dh-rise"><b>Understand the science. Try it out. Take it into everyday work.</b></p>
 		</div>
 		<ol class="og-steps">
 			<li class="dh-rise"><b>Clarify needs and context</b><span>What is going on in your organisation, who is taking part, and what should be possible afterwards that was not before?</span></li>
@@ -157,12 +166,12 @@
 	<section class="dh-section dh-wrap" id="formate" aria-labelledby="h-formate">
 		<div class="og-head">
 			<p class="dh-kicker dh-rise">Formats</p>
-			<h2 class="dh-h2 dh-rise" id="h-formate">From a single talk to ongoing support</h2>
+			<h2 class="dh-h2 dh-rise" id="h-formate">Formats: keynote, humour workshop, training and coaching</h2>
 		</div>
 		<div class="og-formats">
-			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Keynote or short talk</h3><p>A sharp introduction to the topic of humour for conferences, leadership meetings or internal events.</p></div>
-			<div class="og-format dh-rise"><span class="ic" style="--c: var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><h3>Workshop or team training</h3><p>Working together on a team situation: exercises, reflection and transfer into everyday work.</p></div>
-			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span><h3>Tailor-made business training</h3><p>Training designed around your goals, your target group and your organisational culture.</p></div>
+			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Keynote on humour or short talk</h3><p>A sharp introduction to the topic of humour for conferences, leadership meetings or internal events.</p></div>
+			<div class="og-format dh-rise"><span class="ic" style="--c: var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><h3>Humour workshop or team training</h3><p>Working together on a team situation: exercises, reflection and transfer into everyday work.</p></div>
+			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span><h3>Tailor-made humour training for your organisation</h3><p>Training designed around your goals, your target group and your organisational culture.</p></div>
 			<div class="og-format dh-rise"><span class="ic" style="--c: var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Coaching</h3><p>One-to-one support that starts with how you yourself handle humour.</p><p class="meta">For leaders and individuals, and can also be booked through your organisation.</p></div>
 		</div>
 		<p class="og-tailor dh-rise">Online or in person, preferably in person. We agree duration, group size and structure to suit your needs and the format.</p>
@@ -185,7 +194,7 @@
 	<section class="dh-section dh-wrap" aria-labelledby="h-faq">
 		<div class="og-head">
 			<p class="dh-kicker dh-rise">Frequently asked questions</p>
-			<h2 class="dh-h2 dh-rise" id="h-faq">Good to know</h2>
+			<h2 class="dh-h2 dh-rise" id="h-faq">Frequently asked questions about humour training at work</h2>
 		</div>
 		<div class="og-faq">
 			<details><summary>Does a team have to be particularly funny?</summary><div>No. It is not about who is the funniest. It is about understanding how humour works in your own team. That includes taking reticence and different preferences seriously.</div></details>

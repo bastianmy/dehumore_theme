@@ -40,7 +40,7 @@
 			<div class="tr-imp-head">
 				<div class="dh-stack" style="gap:18px">
 					<p class="dh-kicker">Prompts for reflection · a few minutes a day</p>
-					<h2 class="dh-h2" id="h-imp">Three prompts for your notebook.</h2>
+					<h2 class="dh-h2" id="h-imp">How to train your sense of humour: three exercises for your notebook.</h2>
 				</div>
 				<p>You do not need a programme, just a notebook or your notes app. Take a few minutes in the evening and write a line on one of the prompts. The point is not to produce punchlines but to look more closely.</p>
 			</div>
@@ -48,7 +48,7 @@
 				<li class="tr-imp-card">
 					<span class="tr-imp-nr n1" aria-hidden="true">1</span>
 					<p class="tr-imp-tag">Observing</p>
-					<h3>Train your inner <span class="tr-tip tr-tip--ende"><button type="button" class="tr-tip-btn" aria-expanded="false" aria-controls="tip-seinfeld">Seinfeld</button><span class="tr-tip-box" id="tip-seinfeld" role="note"><b>Seinfeld</b> Popular US sitcom from the 1990s that turned small everyday observations into great comedy. A classic of observational humour.</span></span></h3>
+					<div class="tr-tip tr-tip--titel"><h3>Train your inner <button type="button" class="tr-tip-btn" aria-expanded="false" aria-controls="tip-seinfeld">Seinfeld</button></h3><span class="tr-tip-box" id="tip-seinfeld" role="note"><b>Seinfeld</b> Popular US sitcom from the 1990s that turned small everyday observations into great comedy. A classic of observational humour.</span></div>
 					<p>Observational humour often starts with “You know when …?”. It is about things that are actually absurd but seem perfectly normal to us out of habit, or moments that lots of other people recognise too. If you develop a feel for this, you will find it easier to spot something you can laugh about together.</p>
 					<div class="tr-imp-note"><b><svg class="tr-pen" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 7l3 3" stroke="currentColor" stroke-width="2"/></svg>Write down</b>A moment from today that could start with “You know when …?”.<i class="tr-lines" aria-hidden="true"></i></div>
 					<p class="tr-imp-bsp dh-voice" data-voice><span class="mk">“You know when you make yourself a cup of tea in the morning and two hours later it is still exactly where you left it?</span> <span class="mk pt">Now at room temperature.”</span></p>
@@ -80,8 +80,9 @@
 
 	<section class="dh-section dh-wrap" aria-labelledby="h-was">
 		<div class="tr-head">
-			<p class="dh-kicker dh-rise">What does humour training mean?</p>
-			<h2 class="dh-h2 dh-rise" id="h-was">Not being funny on command. Discovering more possibilities in everyday life.</h2>
+			<p class="dh-kicker dh-rise">Humour training</p>
+			<h2 class="dh-h2 dh-rise" id="h-was">What does humour training mean?</h2>
+			<p class="dh-lead dh-rise"><b>Not being funny on command. Discovering more possibilities in everyday life.</b></p>
 		</div>
 		<div class="tr-what">
 			<div class="tr-prose dh-rise">
@@ -97,8 +98,9 @@
 	<section class="dh-wrap" aria-labelledby="h-logik">
 		<div class="tr-daily">
 			<div class="dh-stack" style="gap:20px">
-				<p class="dh-kicker dh-rise">How the training works</p>
-				<h2 class="dh-h2 dh-rise" id="h-logik">Observe. Collect possibilities. Draw on them when the moment comes.</h2>
+				<p class="dh-kicker dh-rise">The process</p>
+				<h2 class="dh-h2 dh-rise" id="h-logik">How humour training works in everyday life</h2>
+				<p class="dh-lead dh-rise"><b>Observe. Collect possibilities. Draw on them when the moment comes.</b></p>
 				<p class="dh-rise">If you practise this regularly, over time you will have more ideas to choose from. It is no guarantee of quick wit, but a way to have more options available, in everyday life, in presentations and in your team.</p>
 				<a class="dh-link dh-rise" href="<?php dehumore_href( '/humor-in-organisationen/' ); ?>">Bring humour training into your team</a>
 			</div>
@@ -188,12 +190,12 @@
 	<section class="dh-section dh-wrap" aria-labelledby="h-faq">
 		<div class="tr-head">
 			<p class="dh-kicker dh-rise">Frequently asked questions</p>
-			<h2 class="dh-h2 dh-rise" id="h-faq">Good to know</h2>
+			<h2 class="dh-h2 dh-rise" id="h-faq">Frequently asked questions: can humour be trained?</h2>
 		</div>
 		<div class="tr-faq">
+			<details><summary>Can humour really be trained?</summary><div>What can be trained includes perception, switching perspectives, developing alternative readings and reflecting on your own impact. That does not mean humour can be planned or guaranteed at any time.</div></details>
 			<details><summary>Do I have to be funny already to train my humour?</summary><div>No. You do not need to be able to come up with punchlines on the spot. A good start can be to perceive everyday situations more closely, develop other perspectives and get to know your own sense of humour better.</div></details>
 			<details><summary>Does humour training mean always having the right joke ready?</summary><div>No. It is not about being funny in every situation. Regular practice can broaden your repertoire of observations and perspectives. Whether and when you share any of it is something you decide in each context.</div></details>
-			<details><summary>Can humour really be trained?</summary><div>What can be trained includes perception, switching perspectives, developing alternative readings and reflecting on your own impact. That does not mean humour can be planned or guaranteed at any time.</div></details>
 			<details><summary>Does humour help against stress?</summary><div>For some people, humour can be a way to gain distance or see a situation differently. Studies on interventions that trigger laughter and lab studies on humorous <a class="dh-begriff" href="/glossar/#neubewertung" data-begriff="neubewertung">reappraisal</a> provide indications of short-term relief. <span class="ref">(<a href="#q1">van der Wal &amp; Kok, 2019</a>; <a href="#q2">Kramer &amp; Leitão, 2023</a>; <a href="#q6">Samson &amp; Gross, 2012</a>)</span> But it does not follow that every humour training reduces stress or that humour replaces necessary support.</div></details>
 			<details><summary>Does humour make you resilient?</summary><div>Humour is being studied as one possible resource for dealing with pressure. Resilience, however, is complex and depends on many factors. This page therefore does not promise that humour training automatically increases resilience.</div></details>
 			<details><summary>Is it about seeing problems positively?</summary><div>No. Switching perspectives does not mean playing problems down or skipping over difficult feelings. It can open up an additional point of view when that suits the situation.</div></details>

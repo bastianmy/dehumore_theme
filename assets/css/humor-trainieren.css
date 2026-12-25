@@ -212,3 +212,7 @@ html:not(.js) .dh-voice .mk { --s1: 1; --s2: 1; }
 	:root body .tr-wkf .nw { white-space: normal; }
 	:root body .tr-wkf-card { transform: rotate(-1deg); margin-right: 8px; }
 }
+/* Erklärbox steht hinter der Überschrift, damit Suchmaschinen sie nicht als Teil der H3 lesen. Öffnet nur über den Begriff. */
+:root body .tr-tip--titel { display: block; }
+:root body .tr-tip--titel .tr-tip-box { left: 0; right: auto; top: calc(100% + 6px); width: min(280px, 100%); }
+:root body .tr-tip--titel:hover:not(:focus-within):not(.is-open):not(:has(.tr-tip-btn:hover)) .tr-tip-box { opacity: 0; visibility: hidden; }

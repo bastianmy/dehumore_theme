@@ -45,7 +45,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 			<div class="tr-imp-head">
 				<div class="dh-stack" style="gap:18px">
 					<p class="dh-kicker">Reflexionsimpulse · ein paar Minuten am Tag</p>
-					<h2 class="dh-h2" id="h-imp">Drei Impulse für dein Notizbuch.</h2>
+					<h2 class="dh-h2" id="h-imp">Humor trainieren: drei Übungen für dein Notizbuch.</h2>
 				</div>
 				<p>Du brauchst kein Programm, nur ein Notizbuch oder deine Notiz-App. Nimm dir am Abend ein paar Minuten und schreib zu einem der Impulse eine Zeile auf. Es geht nicht darum, Pointen zu produzieren, sondern darum, genauer hinzuschauen.</p>
 			</div>
@@ -53,7 +53,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 				<li class="tr-imp-card">
 					<span class="tr-imp-nr n1" aria-hidden="true">1</span>
 					<p class="tr-imp-tag">Beobachten</p>
-					<h3>Den inneren <span class="tr-tip"><button type="button" class="tr-tip-btn" aria-expanded="false" aria-controls="tip-seinfeld">Seinfeld</button><span class="tr-tip-box" id="tip-seinfeld" role="note"><b>Seinfeld</b> Populäre US-Sitcom der 1990er-Jahre, die aus kleinen Alltagsbeobachtungen große Komik gemacht hat. Ein Klassiker des Observational Humor.</span></span> trainieren</h3>
+					<div class="tr-tip tr-tip--titel"><h3>Den inneren <button type="button" class="tr-tip-btn" aria-expanded="false" aria-controls="tip-seinfeld">Seinfeld</button> trainieren</h3><span class="tr-tip-box" id="tip-seinfeld" role="note"><b>Seinfeld</b> Populäre US-Sitcom der 1990er-Jahre, die aus kleinen Alltagsbeobachtungen große Komik gemacht hat. Ein Klassiker des Observational Humor.</span></div>
 					<p>Beobachtungshumor beginnt oft mit „Kennst du das, wenn …?“. Gemeint sind Dinge, die eigentlich absurd sind, uns aus Gewohnheit aber ganz normal vorkommen, oder Momente, die viele andere auch kennen. Wer dafür ein Gespür entwickelt, findet leichter etwas, worüber man gemeinsam lachen kann.</p>
 					<div class="tr-imp-note"><b><svg class="tr-pen" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 7l3 3" stroke="currentColor" stroke-width="2"/></svg>Notier dir</b>Einen Moment von heute, der mit „Kennst du das, wenn …?“ beginnen könnte.<i class="tr-lines" aria-hidden="true"></i></div>
 					<p class="tr-imp-bsp dh-voice" data-voice><span class="mk">„Kennst du das, wenn du dir morgens einen Tee machst und er zwei Stunden später noch genau da steht, wo du ihn hingestellt hast?</span> <span class="mk pt">Inzwischen auf Raumtemperatur.“</span></p>
@@ -102,8 +102,9 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 
 	<section class="dh-section dh-wrap" aria-labelledby="h-was">
 		<div class="tr-head">
-			<p class="dh-kicker dh-rise">Was bedeutet Humortraining?</p>
-			<h2 class="dh-h2 dh-rise" id="h-was">Nicht auf Kommando witzig sein. Im Alltag mehr Möglichkeiten entdecken.</h2>
+			<p class="dh-kicker dh-rise">Humortraining</p>
+			<h2 class="dh-h2 dh-rise" id="h-was">Was bedeutet Humortraining?</h2>
+			<p class="dh-lead dh-rise"><b>Nicht auf Kommando witzig sein. Im Alltag mehr Möglichkeiten entdecken.</b></p>
 		</div>
 		<div class="tr-what">
 			<div class="tr-prose dh-rise">
@@ -119,8 +120,9 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 	<section class="dh-wrap" aria-labelledby="h-logik">
 		<div class="tr-daily">
 			<div class="dh-stack" style="gap:20px">
-				<p class="dh-kicker dh-rise">So funktioniert das Training</p>
-				<h2 class="dh-h2 dh-rise" id="h-logik">Beobachten. Möglichkeiten sammeln. Bei Gelegenheit darauf zurückgreifen.</h2>
+				<p class="dh-kicker dh-rise">Der Ablauf</p>
+				<h2 class="dh-h2 dh-rise" id="h-logik">So funktioniert Humortraining im Alltag</h2>
+				<p class="dh-lead dh-rise"><b>Beobachten. Möglichkeiten sammeln. Bei Gelegenheit darauf zurückgreifen.</b></p>
 				<p class="dh-rise">Wer das regelmäßig übt, hat mit der Zeit mehr Ideen zur Auswahl. Das ist keine Garantie für spontane Schlagfertigkeit, aber eine Möglichkeit, mehr Optionen verfügbar zu haben – im Alltag, in Präsentationen und im Team.</p>
 				<a class="dh-link dh-rise" href="/humor-in-organisationen/">Humortraining ins Team übertragen</a>
 			</div>
@@ -210,12 +212,12 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 	<section class="dh-section dh-wrap" aria-labelledby="h-faq">
 		<div class="tr-head">
 			<p class="dh-kicker dh-rise">Häufige Fragen</p>
-			<h2 class="dh-h2 dh-rise" id="h-faq">Gut zu wissen</h2>
+			<h2 class="dh-h2 dh-rise" id="h-faq">Häufige Fragen: Kann man Humor trainieren?</h2>
 		</div>
 		<div class="tr-faq">
+			<details><summary>Kann man Humor wirklich trainieren?</summary><div>Trainieren lassen sich unter anderem Wahrnehmung, Perspektivwechsel, das Entwickeln alternativer Lesarten und die Reflexion der eigenen Wirkung. Das bedeutet nicht, dass sich Humor jederzeit planen oder garantieren lässt.</div></details>
 			<details><summary>Muss ich schon witzig sein, um Humor zu trainieren?</summary><div>Nein. Du musst nicht spontan Pointen erzählen können. Ein Einstieg kann sein, alltägliche Situationen genauer wahrzunehmen, andere Perspektiven zu entwickeln und deinen eigenen Humor besser kennenzulernen.</div></details>
 			<details><summary>Bedeutet Humortraining, immer einen passenden Witz parat zu haben?</summary><div>Nein. Es geht nicht darum, in jeder Situation lustig zu sein. Regelmäßiges Üben kann dein Repertoire an Beobachtungen und Perspektiven erweitern. Ob und wann du etwas davon teilst, entscheidest du im jeweiligen Kontext.</div></details>
-			<details><summary>Kann man Humor wirklich trainieren?</summary><div>Trainieren lassen sich unter anderem Wahrnehmung, Perspektivwechsel, das Entwickeln alternativer Lesarten und die Reflexion der eigenen Wirkung. Das bedeutet nicht, dass sich Humor jederzeit planen oder garantieren lässt.</div></details>
 			<details><summary>Hilft Humor gegen Stress?</summary><div>Humor kann für manche Menschen eine Möglichkeit sein, Abstand zu gewinnen oder eine Situation anders zu betrachten. Studien zu Interventionen, die Lachen auslösen, und Laborstudien zur humorvollen <a class="dh-begriff" href="/glossar/#neubewertung" data-begriff="neubewertung">Neubewertung</a> liefern Hinweise auf kurzfristige Entlastung. <span class="ref">(<a href="#q1">van der Wal &amp; Kok, 2019</a>; <a href="#q2">Kramer &amp; Leitão, 2023</a>; <a href="#q6">Samson &amp; Gross, 2012</a>)</span> Daraus folgt aber nicht, dass jedes Humortraining Stress reduziert oder Humor eine notwendige Unterstützung ersetzt.</div></details>
 			<details><summary>Macht Humor resilient?</summary><div>Humor wird als eine mögliche Ressource im Umgang mit Belastungen untersucht. Resilienz ist jedoch komplex und hängt von vielen Faktoren ab. Die Seite verspricht deshalb nicht, dass Humortraining Resilienz automatisch steigert.</div></details>
 			<details><summary>Geht es darum, Probleme positiv zu sehen?</summary><div>Nein. Perspektivwechsel bedeutet nicht, Probleme kleinzureden oder schwierige Gefühle zu übergehen. Er kann eine zusätzliche Sichtweise eröffnen, wenn sie zur Situation passt.</div></details>

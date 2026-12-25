@@ -14,15 +14,15 @@
 				<div class="tr-intro">
 					<h2 class="tr-frage" id="h-frage">Can you train your sense of humour?</h2>
 					<p class="dh-lead">Yes, you can train your sense of humour. And it is about far more than becoming funnier or quicker-witted.</p>
+					<div class="dh-actions tr-cta-frueh">
+						<a class="dh-btn" href="#impulse">Prompts for today</a>
+						<a class="dh-link" href="<?php dehumore_href( '/humor-in-organisationen/' ); ?>">Humour training for teams</a>
+					</div>
 					<p>Humour starts with the way we perceive the world, interpret situations and step back from our own patterns of thinking.</p>
 					<p>If you train your sense of humour, you can learn to spot the absurd in the everyday, look at your own shortcomings with more composure and take on new perspectives even in challenging situations.</p>
 					<p>That is where the psychological potential of humour lies: as a resource for resilience, creativity and communication between people.</p>
 					<p>On this page you will find out which aspects of humour can be trained, what the research says and which exercises can help you develop your sense of humour deliberately.</p>
 					<p class="tr-claim dh-voice">Because training your humour also means training the way you think.</p>
-				</div>
-				<div class="dh-actions">
-					<a class="dh-btn" href="#impulse">Prompts for today</a>
-					<a class="dh-link" href="#angebote">Humour training for everyday life and work</a>
 				</div>
 			</div>
 			<div class="tr-illu" aria-hidden="true"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">

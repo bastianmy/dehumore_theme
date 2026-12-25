@@ -169,6 +169,10 @@
 		</div>
 	</section>
 
+	<section class="dh-wrap" style="padding-top:var(--section)">
+		<div class="dh-bewertung dh-rise" role="group" aria-label="Reviews"><p class="dh-bewertung-note"><b>4.85</b><span>out of 5 · 18 reviews · 100&nbsp;% recommend</span></p><figure class="dh-bewertung-zitat"><blockquote>“Went into the seminar with an open mind and came out lastingly inspired.”</blockquote><figcaption>Anonymous review on ProvenExpert, translated from German, 14 December 2021 · <a href="https://www.provenexpert.com/dr-bastian-mayerhofer/" target="_blank" rel="noopener">All reviews on ProvenExpert</a></figcaption></figure></div>
+	</section>
+
 	<section class="dh-section dh-wrap" id="angebote" aria-labelledby="h-offers">
 		<div class="tr-head">
 			<p class="dh-kicker dh-rise">What we offer</p>

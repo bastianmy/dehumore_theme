@@ -3,7 +3,7 @@ Theme Name: De:Humore
 Theme URI: https://dehumore.com
 Author: Dr. Bastian Mayerhofer
 Description: Block-Theme für De:Humore. Dark Teal, Soft White, Lime, Peach und Indigo, Montserrat und Nunito (lokal eingebunden). Aus dem freigegebenen Prototyp (Übergabe 22.11.2026) erzeugt.
-Version: 0.6.16
+Version: 0.6.17
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
@@ -469,7 +469,17 @@ html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-b
 	}
 }
 @media print { :root body .dh-bg-box { display: none !important; } }
-/* ProvenExpert-Zeile im Organisationsblock der Startseite */
-:root body .dh-proven { margin: 4px 0 0; font-size: 15px; }
-:root body .dh-proven a { color: var(--paper); text-decoration: underline; text-decoration-color: var(--peach); text-underline-offset: 4px; }
-:root body .dh-proven b { font-family: var(--display); }
+/* ProvenExpert: kompakter Bewertungsblock (Humor trainieren, Startseite) */
+:root body .dh-bewertung { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px 40px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 28px 32px; }
+:root body .dh-bewertung-note { margin: 0; display: flex; flex-direction: column; gap: 4px; font-family: var(--display); font-weight: 700; font-size: 15px; }
+:root body .dh-bewertung-note b { font-size: 48px; font-weight: 800; line-height: 1; }
+:root body .dh-bewertung-zitat { margin: 0; }
+:root body .dh-bewertung-zitat blockquote { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.4; }
+:root body .dh-bewertung-zitat figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+:root body .dh-bewertung-zitat a { color: inherit; text-decoration: underline; text-decoration-color: var(--peach); text-underline-offset: 3px; }
+:root body .dh-bewertung--dunkel { background: transparent; border-color: rgba(254, 244, 238, .25); padding: 22px 24px; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+:root body .dh-bewertung--dunkel .dh-bewertung-note { flex-direction: row; align-items: baseline; gap: 10px; }
+:root body .dh-bewertung--dunkel .dh-bewertung-note b { font-size: 36px; }
+:root body .dh-bewertung--dunkel .dh-bewertung-zitat blockquote { font-size: 17px; }
+:root body .dh-bewertung--dunkel .dh-bewertung-zitat figcaption { color: rgba(254, 244, 238, .75); }
+@media (max-width: 700px) { :root body .dh-bewertung { grid-template-columns: minmax(0, 1fr); padding: 22px; } }

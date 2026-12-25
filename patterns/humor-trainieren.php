@@ -191,6 +191,10 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-train
 		</div>
 	</section>
 
+	<section class="dh-wrap" style="padding-top:var(--section)">
+		<div class="dh-bewertung dh-rise" role="group" aria-label="Bewertungen"><p class="dh-bewertung-note"><b>4,85</b><span>von 5 · 18 Bewertungen · 100&nbsp;% Empfehlung</span></p><figure class="dh-bewertung-zitat"><blockquote>„Unvoreingenommen ins Seminar gegangen und nachhaltig begeistert raus.“</blockquote><figcaption>Anonyme Bewertung auf ProvenExpert, 14.12.2021 · <a href="https://www.provenexpert.com/dr-bastian-mayerhofer/" target="_blank" rel="noopener">Alle Bewertungen auf ProvenExpert</a></figcaption></figure></div>
+	</section>
+
 	<section class="dh-section dh-wrap" id="angebote" aria-labelledby="h-offers">
 		<div class="tr-head">
 			<p class="dh-kicker dh-rise">Angebote</p>

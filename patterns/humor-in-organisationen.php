@@ -183,6 +183,21 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 		<div class="dh-actions dh-rise" style="margin-top:24px"><a class="dh-btn" href="#anfrage">Format für Ihre Organisation besprechen</a></div>
 	</section>
 
+	<section class="dh-wrap og-stimmen" aria-labelledby="h-stimmen">
+		<div class="og-head">
+			<p class="dh-kicker dh-rise">Bewertungen</p>
+			<h2 class="dh-h2 dh-rise" id="h-stimmen">Was Teilnehmende sagen</h2>
+		</div>
+		<p class="og-score dh-rise"><b>4,85</b><span>von 5</span><span class="og-score-sep" aria-hidden="true">·</span><span>18 Bewertungen</span><span class="og-score-sep" aria-hidden="true">·</span><span>100&nbsp;% Empfehlung</span><span class="og-score-src">auf ProvenExpert</span></p>
+		<ul class="og-situ og-situ--3" style="padding:0">
+			<li class="dh-rise">Unvoreingenommen ins Seminar gegangen und nachhaltig begeistert raus.<small>Bewertung vom 14.12.2021</small></li>
+			<li class="dh-rise">Sehr nettes Seminar, welches sich auf einer ganz anderen Ebene mit Humor beschäftigt.<small>Bewertung vom 21.01.2024</small></li>
+			<li class="dh-rise">Besonders gut hat mir gefallen, dass viele praktische Teile auf die theoretischen Teile kamen.<small>Bewertung vom 27.01.2022</small></li>
+		</ul>
+		<p class="og-situ-note dh-small dh-muted dh-rise">Anonyme Bewertungen auf ProvenExpert, überwiegend zum Seminar „Humor in der therapeutischen Kommunikation“ (2021 bis 2024). Stand: Dezember 2026.</p>
+		<a class="dh-link dh-rise" href="https://www.provenexpert.com/dr-bastian-mayerhofer/" target="_blank" rel="noopener">Alle Bewertungen auf ProvenExpert</a>
+	</section>
+
 	<section class="dh-wrap" aria-labelledby="h-about">
 		<div class="og-about">
 			<div class="og-photo dh-rise"><img src="<?php echo esc_url( get_theme_file_uri( "assets/img/dr-bastian-mayerhofer-zwei-finger-1600.jpg" ) ); ?>" srcset="<?php echo esc_url( get_theme_file_uri( "assets/img/dr-bastian-mayerhofer-zwei-finger-900.jpg" ) ); ?> 900w, <?php echo esc_url( get_theme_file_uri( "assets/img/dr-bastian-mayerhofer-zwei-finger-1600.jpg" ) ); ?> 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Dr. Bastian Mayerhofer lächelt und zeigt mit beiden Zeigefingern nach oben" width="1600" height="1068" loading="lazy"></div>

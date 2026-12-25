@@ -166,6 +166,7 @@
 				</ul>
 				<p>Which effect it has depends on the people, the relationship, the aim, the situation and the organisational culture.</p>
 				<div class="dh-formats"><span>Business training</span><span>Workshops</span><span>Keynotes</span><span>Coaching</span></div>
+				<p class="dh-proven"><a href="https://www.provenexpert.com/dr-bastian-mayerhofer/" target="_blank" rel="noopener"><b>4.85 out of 5</b> · 18 reviews on ProvenExpert</a></p>
 				<div class="dh-actions">
 					<a class="dh-btn dh-btn--light" href="<?php dehumore_href( '/humor-in-organisationen/' ); ?>">See the formats</a>
 					<a class="dh-link" href="mailto:bastian@dehumore.com" style="color: var(--paper)">Send an enquiry</a>

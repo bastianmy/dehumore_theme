@@ -171,6 +171,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'startseite'
 				</ul>
 				<p>Welche Wirkung entsteht, hängt von Personen, Beziehung, Ziel, Situation und Organisationskultur ab.</p>
 				<div class="dh-formats"><span>Business-Trainings</span><span>Workshops</span><span>Keynotes</span><span>Coaching</span></div>
+				<p class="dh-proven"><a href="https://www.provenexpert.com/dr-bastian-mayerhofer/" target="_blank" rel="noopener"><b>4,85 von 5</b> · 18 Bewertungen auf ProvenExpert</a></p>
 				<div class="dh-actions">
 					<a class="dh-btn dh-btn--light" href="/humor-in-organisationen/">Formate ansehen</a>
 					<a class="dh-link" href="/kontakt/" style="color: var(--paper)">Anfrage stellen</a>

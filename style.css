@@ -3,7 +3,7 @@ Theme Name: De:Humore
 Theme URI: https://dehumore.com
 Author: Dr. Bastian Mayerhofer
 Description: Block-Theme für De:Humore. Dark Teal, Soft White, Lime, Peach und Indigo, Montserrat und Nunito (lokal eingebunden). Aus dem freigegebenen Prototyp (Übergabe 22.11.2026) erzeugt.
-Version: 0.6.14
+Version: 0.6.15
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
@@ -469,3 +469,7 @@ html:root body main > .dh-wrap:last-child:not(.dh-section):not([style*="margin-b
 	}
 }
 @media print { :root body .dh-bg-box { display: none !important; } }
+/* ProvenExpert-Zeile im Organisationsblock der Startseite */
+:root body .dh-proven { margin: 4px 0 0; font-size: 15px; }
+:root body .dh-proven a { color: var(--paper); text-decoration: underline; text-decoration-color: var(--peach); text-underline-offset: 4px; }
+:root body .dh-proven b { font-family: var(--display); }

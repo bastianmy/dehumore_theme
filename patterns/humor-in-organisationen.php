@@ -14,9 +14,9 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 	<section class="og-hero dh-wrap" id="hero" aria-labelledby="h-org">
 		<div class="og-hero-grid">
 			<div class="dh-stack" style="gap:24px">
-				<p class="dh-kicker">Für Organisationen</p>
+				<p class="dh-kicker">Humortraining für Unternehmen</p>
 				<h1 id="h-org">Humor im Unternehmen <span class="hl">bewusst</span> einsetzen.</h1>
-				<p class="dh-lead">Wissenschaftlich fundierte Trainings, Workshops und Keynotes für Führungskräfte und Teams – zu Humor, Kommunikation und Zusammenarbeit.</p>
+				<p class="dh-lead">Wissenschaftlich fundiertes Humortraining für Führungskräfte und Teams: Workshops, Keynotes und Coaching zu Humor, Kommunikation und Zusammenarbeit.</p>
 				<div class="dh-actions">
 					<a class="dh-btn" href="#anfrage">Vorgespräch anfragen</a>
 					<a class="dh-link" href="#themen">Themen und Formate ansehen</a>
@@ -24,6 +24,14 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 				<p class="og-sender"><img src="<?php echo esc_url( get_theme_file_uri( "assets/img/portraet.jpg" ) ); ?>" alt="" width="1400" height="934">De:Humore ist die Plattform von Dr. Bastian Mayerhofer für Humorforschung und praktische Anwendung.</p>
 			</div>
 			<div class="og-photo"><img src="<?php echo esc_url( get_theme_file_uri( "assets/img/training-flipchart.jpg" ) ); ?>" alt="Dr. Bastian Mayerhofer erklärt im Training an einem Flipchart" width="1400" height="934"></div>
+		</div>
+	</section>
+
+	<section class="dh-section dh-wrap" aria-labelledby="h-kurz" style="padding-top:0">
+		<div class="og-head">
+			<p class="dh-kicker dh-rise">Kurz erklärt</p>
+			<h2 class="dh-h2 dh-rise" id="h-kurz">Was ist ein Humortraining für Unternehmen?</h2>
+			<p class="dh-lead dh-rise">Es bringt Führungskräften und Teams nicht bei, lustiger zu sein. Es geht darum zu verstehen, was Humor in einer Situation tut: ob er verbindet, entlastet, Status markiert oder verletzt. Daraus entstehen bewusstere Entscheidungen, mal für Humor und mal dagegen. Grundlage ist die Humorforschung, nicht Comedy.</p>
 		</div>
 	</section>
 
@@ -129,7 +137,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 		<div class="og-learn">
 			<div class="dh-stack" style="gap:22px">
 				<p class="dh-kicker dh-rise">Lernziele</p>
-				<h2 class="dh-h2 dh-rise" id="h-learn">Was Teilnehmende im Training erarbeiten können</h2>
+				<h2 class="dh-h2 dh-rise" id="h-learn">Was Teilnehmende im Humortraining erarbeiten können</h2>
 				<p class="dh-lead dh-rise">Nicht einfach mehr Witze machen. Besser verstehen, was Humor in einer Situation tut.</p>
 				<p class="dh-small dh-muted dh-rise">Welche Ziele im Mittelpunkt stehen, hängt vom Format und von Ihrem Anliegen ab.</p>
 			</div>
@@ -148,7 +156,8 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 	<section class="dh-wrap" aria-labelledby="h-weise">
 		<div class="og-head">
 			<p class="dh-kicker dh-rise">Arbeitsweise</p>
-			<h2 class="dh-h2 dh-rise" id="h-weise">Wissenschaft verstehen. Ausprobieren. In den Alltag übertragen.</h2>
+			<h2 class="dh-h2 dh-rise" id="h-weise">So läuft ein Humortraining ab</h2>
+			<p class="dh-lead dh-rise"><b>Wissenschaft verstehen. Ausprobieren. In den Alltag übertragen.</b></p>
 		</div>
 		<ol class="og-steps">
 			<li class="dh-rise"><b>Anliegen und Kontext klären</b><span>Worum geht es in Ihrer Organisation, wer nimmt teil, und was soll danach anders möglich sein?</span></li>
@@ -162,12 +171,12 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 	<section class="dh-section dh-wrap" id="formate" aria-labelledby="h-formate">
 		<div class="og-head">
 			<p class="dh-kicker dh-rise">Formate</p>
-			<h2 class="dh-h2 dh-rise" id="h-formate">Vom Impuls bis zur Begleitung</h2>
+			<h2 class="dh-h2 dh-rise" id="h-formate">Formate: Keynote, Humor-Workshop, Training und Coaching</h2>
 		</div>
 		<div class="og-formats">
-			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Keynote oder Impulsvortrag</h3><p>Ein pointierter Einstieg in das Thema Humor für Konferenzen, Führungstreffen oder interne Events.</p></div>
-			<div class="og-format dh-rise"><span class="ic" style="--c: var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><h3>Workshop oder Teamtraining</h3><p>Gemeinsam an einer Teamsituation arbeiten: Übungen, Reflexion und Transfer in den Alltag.</p></div>
-			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span><h3>Maßgeschneidertes Business-Training</h3><p>Ein Training, das auf Ihre Ziele, Zielgruppe und Organisationskultur zugeschnitten ist.</p></div>
+			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Keynote zu Humor oder Impulsvortrag</h3><p>Ein pointierter Einstieg in das Thema Humor für Konferenzen, Führungstreffen oder interne Events.</p></div>
+			<div class="og-format dh-rise"><span class="ic" style="--c: var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M3 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5M11 19c.8-3 2.8-4.5 5-4.5s4.2 1.5 5 4.5"/></svg></span><h3>Humor-Workshop oder Teamtraining</h3><p>Gemeinsam an einer Teamsituation arbeiten: Übungen, Reflexion und Transfer in den Alltag.</p></div>
+			<div class="og-format dh-rise"><span class="ic" style="--c: var(--peach)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></span><h3>Maßgeschneidertes Humortraining für Ihr Unternehmen</h3><p>Ein Training, das auf Ihre Ziele, Zielgruppe und Organisationskultur zugeschnitten ist.</p></div>
 			<div class="og-format dh-rise"><span class="ic" style="--c: var(--lime)"><svg viewBox="0 0 24 24" fill="none" stroke="#0b303b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Coaching</h3><p>Einzelbegleitung, die an Ihrem eigenen Umgang mit Humor ansetzt.</p><p class="meta">Für Führungskräfte und Einzelpersonen, auch über Ihre Organisation buchbar.</p></div>
 		</div>
 		<p class="og-tailor dh-rise">Online oder in Präsenz, bevorzugt in Präsenz. Dauer, Gruppengröße und Ablauf stimmen wir passend zu Ihrem Anliegen und Format ab.</p>
@@ -190,7 +199,7 @@ if ( function_exists( 'dehumore_muster_en' ) && dehumore_muster_en( 'humor-in-or
 	<section class="dh-section dh-wrap" aria-labelledby="h-faq">
 		<div class="og-head">
 			<p class="dh-kicker dh-rise">Häufige Fragen</p>
-			<h2 class="dh-h2 dh-rise" id="h-faq">Gut zu wissen</h2>
+			<h2 class="dh-h2 dh-rise" id="h-faq">Häufige Fragen zum Humortraining im Unternehmen</h2>
 		</div>
 		<div class="og-faq">
 			<details><summary>Muss ein Team besonders humorvoll sein?</summary><div>Nein. Es geht nicht darum, wer am lustigsten ist. Es geht darum zu verstehen, wie Humor im eigenen Team wirkt. Dazu gehört auch, Zurückhaltung und unterschiedliche Vorlieben ernst zu nehmen.</div></details>

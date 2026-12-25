@@ -327,9 +327,9 @@ function dehumore_meta_beschreibung() {
 	$texte = array(
 		'startseite'                => 'De:Humore macht Humorforschung verständlich: warum wir lachen, wann Humor verletzt und wie du ihn im Alltag und im Team bewusst einsetzt.',
 		'humor-risk-check'          => 'Wie riskant ist dieser Witz? Prüfe ihn online in fünf Dimensionen, von Thema bis Machtverhältnis, als Quick-Check oder Deep Dive.',
-		'humor-trainieren'          => 'Humor lässt sich trainieren: mit drei kurzen Reflexionsimpulsen für jeden Tag. Perspektivwechsel üben, Mehrdeutigkeiten entdecken, Situationen umdeuten.',
+		'humor-trainieren'          => 'Kann man Humor trainieren? In Grenzen, ja. Drei kurze Übungen für jeden Tag: beobachten, Mehrdeutigkeiten entdecken, Situationen umdeuten.',
 		'humor-und-persoenlichkeit' => 'Was sagt unser Humor über uns aus? Erfahre, wie Humorstile, Humorpräferenzen und Persönlichkeit zusammenhängen – und warum Humor keine festen Persönlichkeitstypen verrät.',
-		'humor-in-organisationen'   => 'Trainings, Workshops und Keynotes zu Humor in Führung, Kommunikation und Teams: forschungsbasiert, praxisnah, mit Dr. Bastian Mayerhofer.',
+		'humor-in-organisationen'   => 'Humortraining für Unternehmen und Teams: Workshops, Keynotes und Coaching vom Humorforscher Dr. Bastian Mayerhofer. Forschungsbasiert, ohne Comedy-Zwang.',
 		'ueber'                     => 'De:Humore ist die Plattform von Dr. Bastian Mayerhofer für Humorforschung und ihre Anwendung: verständlich, differenziert und zum Ausprobieren.',
 		'ueber-mich'                => 'Dr. Bastian Mayerhofer ist promovierter Kognitionspsychologe, Humorforscher und Trainer. Wie er Humorforschung, Bühne und Markenkommunikation verbindet.',
 		'kontakt'                   => 'Kontakt zu Dr. Bastian Mayerhofer und De:Humore: Anfragen zu Workshops, Keynotes und Humortraining per E-Mail oder im kostenlosen 15-Minuten-Gespräch.',
@@ -344,9 +344,9 @@ function dehumore_meta_beschreibung() {
 			'startseite'                => 'De:Humore makes humour research accessible: why we laugh, when humour hurts and how to use it deliberately in everyday life and at work.',
 			'humor-verstehen'           => 'Understanding humour: what happens when we laugh? Key perspectives from humour research, clearly explained, with findings, theories and open questions kept apart.',
 			'humor-risk-check'          => 'How risky is this joke? Check it online across five dimensions, from topic to power relations, as a Quick Check or a Deep Dive.',
-			'humor-trainieren'          => 'Humour can be trained: three short daily prompts for reflection. Practise switching perspectives, spot ambiguity and reframe situations.',
+			'humor-trainieren'          => 'Can you train your sense of humour? Within limits, yes. Three short daily exercises: observe, spot ambiguity and reframe situations.',
 			'humor-und-persoenlichkeit' => 'What does our humour say about us? How humour styles, humour preferences and personality are related, and why humour does not reveal fixed personality types.',
-			'humor-in-organisationen'   => 'Training, workshops and keynotes on humour in leadership, communication and teams: research-based and practical, with Dr Bastian Mayerhofer.',
+			'humor-in-organisationen'   => 'Humour training for companies and teams: workshops, keynotes and coaching from humour researcher Dr Bastian Mayerhofer. Research-based, no comedy required.',
 			'blog'                      => 'Humour Insights from De:Humore: articles on humour research and cognitive science, clearly explained, with ideas for communication and everyday life.',
 			'glossar'                   => 'The De:Humore humour glossary: terms from humour research and psychology such as incongruity, humour styles or effect size, explained briefly and clearly.',
 			'wortspiel-kung-fu'         => 'Wordplay Kung Fu: play with language and invent animal riddles together, where one changed sound turns a word into a punchline. An exercise for families and schools.',
@@ -575,10 +575,15 @@ foreach ( array( 'wpseo_title', 'wpseo_opengraph_title' ) as $dehumore_filter ) 
 		if ( is_category() && ! is_paged() ) {
 			return single_cat_title( '', false ) . ': Beiträge auf Humor-Wissen | De:Humore';
 		}
-		/* Suchtitel des Risk Checks nah an der Suchfrage; ein eigener Yoast-Titel hat Vorrang. */
+		/* Suchtitel nah an der Suchfrage; ein eigener Yoast-Titel hat Vorrang. */
+		$suchtitel = array(
+			'humor-risk-check'        => array( 'Humor Risk Check: Wie riskant ist mein Witz? | De:Humore', 'Humour Risk Check: How Risky Is My Joke? | De:Humore' ),
+			'humor-in-organisationen' => array( 'Humortraining für Unternehmen & Teams | De:Humore', 'Humour Training for Companies & Teams | De:Humore' ),
+			'humor-trainieren'        => array( 'Humor trainieren: 3 Übungen für jeden Tag | De:Humore', 'Train Your Sense of Humour: 3 Daily Exercises | De:Humore' ),
+		);
 		$seite = is_page() ? dehumore_seite() : null;
-		if ( $seite && 'humor-risk-check' === $seite[0] && '' === trim( (string) get_post_meta( get_queried_object_id(), '_yoast_wpseo_title', true ) ) ) {
-			return dehumore_en() ? 'Humour Risk Check: How Risky Is My Joke? | De:Humore' : 'Humor Risk Check: Wie riskant ist mein Witz? | De:Humore';
+		if ( $seite && isset( $suchtitel[ $seite[0] ] ) && '' === trim( (string) get_post_meta( get_queried_object_id(), '_yoast_wpseo_title', true ) ) ) {
+			return $suchtitel[ $seite[0] ][ dehumore_en() ? 1 : 0 ];
 		}
 		return $title;
 	} );

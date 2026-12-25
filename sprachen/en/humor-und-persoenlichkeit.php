@@ -235,7 +235,7 @@
 			<a class="dh-post" href="<?php dehumore_href( '/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/' ); ?>">
 				<?php echo dehumore_beitragsbild( "/2026/05/21/humor-trainieren-warum-dein-gehirn-dabei-mehr-lernt-als-beim-naechsten-mindset-seminar/", "var(--peach)", "var(--lime)" ); ?>
 				<span class="meta"><i style="background: var(--peach)"></i>Training humour</span>
-				<h3>Training humour: why your brain learns more from it than from the next mindset seminar</h3>
+				<h3>Humour and the brain: why your brain learns more from humour than from the next mindset seminar</h3>
 				<p>Humour is not a fixed personality trait but a cognitive process.</p>
 				<span class="use">For you if you want to develop your humour further.</span>
 			</a>

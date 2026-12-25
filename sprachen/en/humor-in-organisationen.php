@@ -178,6 +178,21 @@
 		<div class="dh-actions dh-rise" style="margin-top:24px"><a class="dh-btn" href="#anfrage">Discuss a format for your organisation</a></div>
 	</section>
 
+	<section class="dh-wrap og-stimmen" aria-labelledby="h-stimmen">
+		<div class="og-head">
+			<p class="dh-kicker dh-rise">Reviews</p>
+			<h2 class="dh-h2 dh-rise" id="h-stimmen">What participants say</h2>
+		</div>
+		<p class="og-score dh-rise"><b>4.85</b><span>out of 5</span><span class="og-score-sep" aria-hidden="true">·</span><span>18 reviews</span><span class="og-score-sep" aria-hidden="true">·</span><span>100&nbsp;% recommend</span><span class="og-score-src">on ProvenExpert</span></p>
+		<ul class="og-situ og-situ--3" style="padding:0">
+			<li class="dh-rise">Went into the seminar with an open mind and came out lastingly inspired.<small>Review from 14 December 2021</small></li>
+			<li class="dh-rise">A very pleasant seminar that looks at humour on a completely different level.<small>Review from 21 January 2024</small></li>
+			<li class="dh-rise">What I particularly liked was that the theoretical parts were followed by plenty of practical ones.<small>Review from 27 January 2022</small></li>
+		</ul>
+		<p class="og-situ-note dh-small dh-muted dh-rise">Anonymous reviews on ProvenExpert, translated from German, mostly about the seminar “Humour in therapeutic communication” (2021 to 2024). As of December 2026.</p>
+		<a class="dh-link dh-rise" href="https://www.provenexpert.com/dr-bastian-mayerhofer/" target="_blank" rel="noopener">All reviews on ProvenExpert</a>
+	</section>
+
 	<section class="dh-wrap" aria-labelledby="h-about">
 		<div class="og-about">
 			<div class="og-photo dh-rise"><img src="<?php echo esc_url( get_theme_file_uri( "assets/img/dr-bastian-mayerhofer-zwei-finger-1600.jpg" ) ); ?>" srcset="<?php echo esc_url( get_theme_file_uri( "assets/img/dr-bastian-mayerhofer-zwei-finger-900.jpg" ) ); ?> 900w, <?php echo esc_url( get_theme_file_uri( "assets/img/dr-bastian-mayerhofer-zwei-finger-1600.jpg" ) ); ?> 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Dr Bastian Mayerhofer smiling and pointing upwards with both index fingers" width="1600" height="1068" loading="lazy"></div>

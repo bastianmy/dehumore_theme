@@ -446,6 +446,14 @@ add_action( 'template_redirect', function () {
 		wp_safe_redirect( home_url( $ziele[ $pfad ] ), 301 );
 		exit;
 	}
+	// Ziele auf der Personal-Site: feste Adressen, daher wp_redirect statt wp_safe_redirect.
+	$extern = array(
+		'brand-communication-strategy' => 'https://bastianmayerhofer.com/markenkommunikation/',
+	);
+	if ( isset( $extern[ $pfad ] ) ) {
+		wp_redirect( $extern[ $pfad ], 301 );
+		exit;
+	}
 }, 0 );
 
 /**
